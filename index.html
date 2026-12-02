@@ -39,7 +39,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap"
     rel="stylesheet">
 
   <!-- Tailwind CSS CDN -->
@@ -63,8 +63,8 @@
             }
           },
           fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
-            bengali: ['"Hind Siliguri"', 'sans-serif']
+            sans: ['"Plus Jakarta Sans"', 'Inter', '"Hind Siliguri"', 'sans-serif'],
+            bengali: ['"Hind Siliguri"', 'sans-serif'],
           },
           animation: {
             'marquee': 'marquee 30s linear infinite',
@@ -252,41 +252,6 @@
 </head>
 
 <body class="bg-[#F8FAF9] text-slate-800 antialiased selection:bg-brand-emerald selection:text-white font-sans">
-
-  <!-- ========================================================================= -->
-  <!-- 0. TOP URGENT ANNOUNCEMENT & HOTLINE BANNER                                -->
-  <!-- ========================================================================= -->
-  <div class="bg-brand-night text-white text-xs sm:text-sm py-2 px-4 border-b border-white/10 relative z-50">
-    <div class="max-w-[1380px] mx-auto flex flex-col md:flex-row items-center justify-between gap-2">
-      <!-- Left: Batch Admission Deadline Countdown -->
-      <div class="flex items-center gap-2 flex-wrap justify-center">
-        <span
-          class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-bold bg-brand-gold text-brand-night animate-pulse">
-          LIMITED SEATS
-        </span>
-        <span class="text-slate-300">Govt. Subsidized Batch 42 Admission Closes In:</span>
-        <div id="countdown-timer"
-          class="font-mono font-bold text-brand-gold bg-black/40 px-2.5 py-0.5 rounded border border-white/10 flex gap-1">
-          <span id="cd-days">04</span>d : <span id="cd-hours">16</span>h : <span id="cd-mins">32</span>m : <span
-            id="cd-secs">45</span>s
-        </div>
-      </div>
-
-      <!-- Right: Direct Phone Hotline & 64-District Link -->
-      <div class="flex items-center gap-4 text-slate-300 text-xs">
-        <a href="tel:01791111890" class="flex items-center gap-1.5 hover:text-white transition">
-          <i data-lucide="phone-call" class="w-3.5 h-3.5 text-brand-emerald"></i>
-          <span>Central Hotline: <strong class="text-white">01791-111890</strong></span>
-        </a>
-        <span class="hidden sm:inline text-white/20">|</span>
-        <button onclick="openDistrictModal()"
-          class="hidden sm:flex items-center gap-1 text-brand-emerald hover:text-emerald-300 font-semibold underline underline-offset-2">
-          <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
-          Find 64 District Campuses
-        </button>
-      </div>
-    </div>
-  </div>
 
   <!-- ========================================================================= -->
   <!-- 1. ENTERPRISE INC. 1000 NAVIGATION BAR (STICKY + GLASS)                    -->
@@ -970,7 +935,7 @@
                   <span class="counter-number" data-target="64">0</span>
                 </div>
                 <div class="text-sm font-bold text-slate-200 mt-1">District Campuses</div>
-                <p class="text-xs text-slate-400 mt-1">Physical computer labs in every single district of Bangladesh</p>
+                <p class="text-sm text-slate-400 mt-1">Physical computer labs in every single district of Bangladesh</p>
               </div>
             </div>
 
@@ -985,7 +950,7 @@
                   <span class="counter-number" data-target="100000" data-format="comma">0</span><span>+</span>
                 </div>
                 <div class="text-sm font-bold text-slate-200 mt-1">Graduates Trained</div>
-                <p class="text-xs text-slate-400 mt-1">Equipped with career-ready digital &amp; coding competencies</p>
+                <p class="text-sm text-slate-400 mt-1">Equipped with career-ready digital &amp; coding competencies</p>
               </div>
             </div>
 
@@ -1000,7 +965,7 @@
                   <span class="counter-number" data-target="18000" data-format="comma">0</span><span>+</span>
                 </div>
                 <div class="text-sm font-bold text-slate-200 mt-1">Active Freelancers</div>
-                <p class="text-xs text-slate-400 mt-1">Earning on Upwork, Fiverr, and global remote contracts</p>
+                <p class="text-sm text-slate-400 mt-1">Earning on Upwork, Fiverr, and global remote contracts</p>
               </div>
             </div>
 
@@ -1015,7 +980,7 @@
                   <span>৳&nbsp;</span><span class="counter-number" data-target="120">0</span><span>M+</span>
                 </div>
                 <div class="text-sm font-bold text-slate-200 mt-1">Remittance Generated</div>
-                <p class="text-xs text-slate-400 mt-1">In foreign currency inflows powering rural youth independence</p>
+                <p class="text-sm text-slate-400 mt-1">In foreign currency inflows powering rural youth independence</p>
               </div>
             </div>
 
@@ -1075,7 +1040,7 @@
             <h3 class="text-base font-black text-slate-900 group-hover:text-brand-forest transition">
               Web &amp; Software Development
             </h3>
-            <p class="text-xs text-slate-500 mt-1.5 line-clamp-2">
+            <p class="text-sm text-slate-500 mt-1.5 line-clamp-2">
               Full-Stack MERN, Next.js 19, PHP Laravel, Python &amp; modern frontend engineering.
             </p>
           </div>
@@ -1104,7 +1069,7 @@
             <h3 class="text-base font-black text-slate-900 group-hover:text-brand-forest transition">
               Graphics &amp; Multimedia
             </h3>
-            <p class="text-xs text-slate-500 mt-1.5 line-clamp-2">
+            <p class="text-sm text-slate-500 mt-1.5 line-clamp-2">
               UI/UX Figma product design, Photoshop, Illustrator, 3D animation &amp; commercial video.
             </p>
           </div>
@@ -1133,7 +1098,7 @@
             <h3 class="text-base font-black text-slate-900 group-hover:text-brand-forest transition">
               Digital Marketing &amp; AI
             </h3>
-            <p class="text-xs text-slate-500 mt-1.5 line-clamp-2">
+            <p class="text-sm text-slate-500 mt-1.5 line-clamp-2">
               Advanced technical SEO, Meta Ads CAPI, GA4 server-side analytics &amp; AI automation.
             </p>
           </div>
@@ -1162,7 +1127,7 @@
             <h3 class="text-base font-black text-slate-900 group-hover:text-brand-forest transition">
               Networking &amp; Server Admin
             </h3>
-            <p class="text-xs text-slate-500 mt-1.5 line-clamp-2">
+            <p class="text-sm text-slate-500 mt-1.5 line-clamp-2">
               CCNA routing &amp; switching, MikroTik MTCNA, Linux servers &amp; hardware lab access.
             </p>
           </div>
@@ -1190,7 +1155,7 @@
             <h3 class="text-base font-black text-slate-900 group-hover:text-brand-forest transition">
               Cyber Security &amp; Defense
             </h3>
-            <p class="text-xs text-slate-500 mt-1.5 line-clamp-2">
+            <p class="text-sm text-slate-500 mt-1.5 line-clamp-2">
               Ethical hacking, threat intelligence, SOC operations, vulnerability assessment &amp; defense.
             </p>
           </div>
@@ -1219,7 +1184,7 @@
             <h3 class="text-base font-black text-slate-900 group-hover:text-brand-forest transition">
               Govt. CBT&amp;A (NSDA Aligned)
             </h3>
-            <p class="text-xs text-slate-500 mt-1.5 line-clamp-2">
+            <p class="text-sm text-slate-500 mt-1.5 line-clamp-2">
               National Skills Development Authority certified IT support &amp; graphics assessment program.
             </p>
           </div>
@@ -1247,7 +1212,7 @@
             <h3 class="text-base font-black text-slate-900 group-hover:text-brand-forest transition">
               Basic IT &amp; Office Applications
             </h3>
-            <p class="text-xs text-slate-500 mt-1.5 line-clamp-2">
+            <p class="text-sm text-slate-500 mt-1.5 line-clamp-2">
               Computer fundamentals, Advanced Excel, Microsoft Office Suite &amp; corporate typing.
             </p>
           </div>
@@ -1276,7 +1241,7 @@
             <h3 class="text-base font-black text-slate-900 group-hover:text-brand-forest transition">
               Institute Programs &amp; AI
             </h3>
-            <p class="text-xs text-slate-500 mt-1.5 line-clamp-2">
+            <p class="text-sm text-slate-500 mt-1.5 line-clamp-2">
               AI prompt engineering, international lead generation &amp; custom institutional workforce training.
             </p>
           </div>
@@ -1409,7 +1374,7 @@
               </h3>
 
               <!-- Row 3: Short Description -->
-              <p class="text-xs text-slate-500 mt-2 line-clamp-2 leading-relaxed">
+              <p class="text-sm text-slate-500 mt-2 line-clamp-2 leading-relaxed">
                 Build modern, production-grade web applications. Master React 19, Next.js, Node.js, Express, MongoDB,
                 Tailwind, and REST APIs.
               </p>
@@ -1536,7 +1501,7 @@
               </h3>
 
               <!-- Row 3: Short Description -->
-              <p class="text-xs text-slate-500 mt-2 line-clamp-2 leading-relaxed">
+              <p class="text-sm text-slate-500 mt-2 line-clamp-2 leading-relaxed">
                 Master advanced SEO, Google Ads, Meta Ads Manager, GA4 Server-Side tracking, and AI content automation
                 for international agency scaling.
               </p>
@@ -1663,7 +1628,7 @@
               </h3>
 
               <!-- Row 3: Short Description -->
-              <p class="text-xs text-slate-500 mt-2 line-clamp-2 leading-relaxed">
+              <p class="text-sm text-slate-500 mt-2 line-clamp-2 leading-relaxed">
                 Create conversion-focused brand identities, commercial packaging, mobile app UI in Figma, and
                 high-impact marketplace assets.
               </p>
@@ -1789,7 +1754,7 @@
               </h3>
 
               <!-- Row 3: Short Description -->
-              <p class="text-xs text-slate-500 mt-2 line-clamp-2 leading-relaxed">
+              <p class="text-sm text-slate-500 mt-2 line-clamp-2 leading-relaxed">
                 Hands-on practical training in hardware routing, Linux server administration, vulnerability assessment,
                 and enterprise network defense.
               </p>
@@ -1915,7 +1880,7 @@
               </h3>
 
               <!-- Row 3: Short Description -->
-              <p class="text-xs text-slate-500 mt-2 line-clamp-2 leading-relaxed">
+              <p class="text-sm text-slate-500 mt-2 line-clamp-2 leading-relaxed">
                 Learn Premiere Pro, After Effects, and Blender 3D animation for YouTube creators, commercial
                 advertisements, and high-paying overseas clients.
               </p>
@@ -2042,7 +2007,7 @@
               </h3>
 
               <!-- Row 3: Short Description -->
-              <p class="text-xs text-slate-500 mt-2 line-clamp-2 leading-relaxed">
+              <p class="text-sm text-slate-500 mt-2 line-clamp-2 leading-relaxed">
                 Official National Skills Development Authority (NSDA) Level 3 &amp; 4 qualification for IT Support and
                 Graphic Design. Employer-recognized national credential.
               </p>
@@ -2195,7 +2160,7 @@
           <div class="p-4 flex-1 flex flex-col justify-between">
             <div>
               <h3 class="text-base font-black text-slate-900">Bogura Campus</h3>
-              <p class="text-xs text-slate-600 mt-1.5 flex items-start gap-1.5">
+              <p class="text-sm text-slate-600 mt-1.5 flex items-start gap-1.5">
                 <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-emerald flex-shrink-0 mt-0.5"></i>
                 <span>Suborna Tower (2nd Floor), Khandar Bazar, East Side of Shaheed Chandu Stadium, Bogura</span>
               </p>
@@ -2244,7 +2209,7 @@
           <div class="p-4 flex-1 flex flex-col justify-between">
             <div>
               <h3 class="text-base font-black text-slate-900">Gopalganj Campus</h3>
-              <p class="text-xs text-slate-600 mt-1.5 flex items-start gap-1.5">
+              <p class="text-sm text-slate-600 mt-1.5 flex items-start gap-1.5">
                 <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-emerald flex-shrink-0 mt-0.5"></i>
                 <span>Dr. Layek Uddin Shopping Complex (4th Floor), 246 Notun Kacha Bazar, Gopalganj</span>
               </p>
@@ -2293,7 +2258,7 @@
           <div class="p-4 flex-1 flex flex-col justify-between">
             <div>
               <h3 class="text-base font-black text-slate-900">Sylhet Campus</h3>
-              <p class="text-xs text-slate-600 mt-1.5 flex items-start gap-1.5">
+              <p class="text-sm text-slate-600 mt-1.5 flex items-start gap-1.5">
                 <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-emerald flex-shrink-0 mt-0.5"></i>
                 <span>Bholananda-Uttaran Technical Training Center (1st-2nd Fl), Chouhatta, Sylhet</span>
               </p>
@@ -2342,7 +2307,7 @@
           <div class="p-4 flex-1 flex flex-col justify-between">
             <div>
               <h3 class="text-base font-black text-slate-900">Cumilla Campus</h3>
-              <p class="text-xs text-slate-600 mt-1.5 flex items-start gap-1.5">
+              <p class="text-sm text-slate-600 mt-1.5 flex items-start gap-1.5">
                 <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-emerald flex-shrink-0 mt-0.5"></i>
                 <span>Al Amin Bhawan (3rd Floor), (Opposite Haji Akram Uddin School), Paduar Bazar, Cumilla</span>
               </p>
@@ -2391,7 +2356,7 @@
           <div class="p-4 flex-1 flex flex-col justify-between">
             <div>
               <h3 class="text-base font-black text-slate-900">Chattogram Campus</h3>
-              <p class="text-xs text-slate-600 mt-1.5 flex items-start gap-1.5">
+              <p class="text-sm text-slate-600 mt-1.5 flex items-start gap-1.5">
                 <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-emerald flex-shrink-0 mt-0.5"></i>
                 <span>RF Johura Tower (Lift-5), Sheikh Mujib Road, Double Mooring, Agrabad, Chattogram</span>
               </p>
@@ -2440,7 +2405,7 @@
           <div class="p-4 flex-1 flex flex-col justify-between">
             <div>
               <h3 class="text-base font-black text-slate-900">Rangpur Campus</h3>
-              <p class="text-xs text-slate-600 mt-1.5 flex items-start gap-1.5">
+              <p class="text-sm text-slate-600 mt-1.5 flex items-start gap-1.5">
                 <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-emerald flex-shrink-0 mt-0.5"></i>
                 <span>Mobarak Complex Bhaban (2nd Floor), Shaheed Abu Said Chattar, Kurigram Road, Rangpur</span>
               </p>
@@ -2489,7 +2454,7 @@
           <div class="p-4 flex-1 flex flex-col justify-between">
             <div>
               <h3 class="text-base font-black text-slate-900">Khulna Campus</h3>
-              <p class="text-xs text-slate-600 mt-1.5 flex items-start gap-1.5">
+              <p class="text-sm text-slate-600 mt-1.5 flex items-start gap-1.5">
                 <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-emerald flex-shrink-0 mt-0.5"></i>
                 <span>IT Training &amp; Incubation Center, Road No-6, KUET, Yogipole, Dighalia, Khulna</span>
               </p>
@@ -2538,7 +2503,7 @@
           <div class="p-4 flex-1 flex flex-col justify-between">
             <div>
               <h3 class="text-base font-black text-slate-900">Dhaka Central Campus (HQ)</h3>
-              <p class="text-xs text-slate-600 mt-1.5 flex items-start gap-1.5">
+              <p class="text-sm text-slate-600 mt-1.5 flex items-start gap-1.5">
                 <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-emerald flex-shrink-0 mt-0.5"></i>
                 <span>Khaja IT Park (2nd - 6th Floor), 07 South Kallyanpur, Mirpur Road, Dhaka-1207</span>
               </p>
@@ -2564,7 +2529,7 @@
 
       <!-- District Modal Trigger -->
       <div class="mt-8 text-center">
-        <p class="text-xs text-slate-500">
+        <p class="text-sm text-slate-500">
           Showing 8 of 64 districts.
           <button onclick="openDistrictModal()" class="text-brand-emerald font-bold hover:underline">
             Click here to view full directory for all 64 districts &rarr;
@@ -2608,7 +2573,7 @@
                 <span>The Daily Star</span>
                 <i data-lucide="external-link" class="w-3 h-3 text-slate-400"></i>
               </div>
-              <p class="text-[11px] text-slate-400 mt-1">Featured national coverage on district tech transformation.</p>
+              <p class="text-[13px] text-slate-400 mt-1">Featured national coverage on district tech transformation.</p>
             </a>
 
             <a href="https://www.bssnews.net" target="_blank"
@@ -2617,14 +2582,14 @@
                 <span>BSS News</span>
                 <i data-lucide="external-link" class="w-3 h-3 text-slate-400"></i>
               </div>
-              <p class="text-[11px] text-slate-400 mt-1">Youth Ministry's AI partnership with e-LAE Ltd.</p>
+              <p class="text-[13px] text-slate-400 mt-1">Youth Ministry's AI partnership with e-LAE Ltd.</p>
             </a>
 
             <div class="p-3 rounded-xl bg-white/5 border border-white/10">
               <div class="text-xs font-bold text-brand-gold flex items-center gap-1">
                 <span>ASA University</span>
               </div>
-              <p class="text-[11px] text-slate-400 mt-1">Joint IT &amp; Freelancing Career Guidance Seminars.</p>
+              <p class="text-[13px] text-slate-400 mt-1">Joint IT &amp; Freelancing Career Guidance Seminars.</p>
             </div>
           </div>
         </div>
@@ -2667,7 +2632,7 @@
           <h2 class="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
             Not Sure Which Course is Right for You?
           </h2>
-          <p class="text-xs text-slate-500 mt-1">
+          <p class="text-sm text-slate-500 mt-1">
             Answer 3 simple questions to find your matched program, discount &amp; 0% installment options.
           </p>
         </div>
@@ -2798,7 +2763,7 @@
               <h3 id="result-course-title" class="text-lg sm:text-xl font-black text-slate-900 tracking-tight">
                 Full-Stack MERN &amp; Next.js 16 Professional
               </h3>
-              <p id="result-course-desc" class="text-xs text-slate-600 max-w-xl">
+              <p id="result-course-desc" class="text-sm text-slate-600 max-w-xl">
                 Master React 19, Next.js 16, Node.js, Express, MongoDB with 1-on-1 marketplace account approval.
               </p>
               <div
@@ -2940,7 +2905,7 @@
               </span>
             </div>
 
-            <p class="text-[11px] text-slate-500 mt-2.5 line-clamp-2 leading-relaxed">
+            <p class="text-[13px] text-slate-500 mt-2.5 line-clamp-2 leading-relaxed">
               Strategic Digital Marketing Specialist expert in driving brand growth through data-backed SEO, PPC, and
               social media campaigns.
             </p>
@@ -3023,7 +2988,7 @@
               </span>
             </div>
 
-            <p class="text-[11px] text-slate-500 mt-2.5 line-clamp-2 leading-relaxed">
+            <p class="text-[13px] text-slate-500 mt-2.5 line-clamp-2 leading-relaxed">
               Data-driven Digital Marketing professional focused on scaling brand reach and ROI through innovative
               multi-channel strategies.
             </p>
@@ -3106,7 +3071,7 @@
               </span>
             </div>
 
-            <p class="text-[11px] text-slate-500 mt-2.5 line-clamp-2 leading-relaxed">
+            <p class="text-[13px] text-slate-500 mt-2.5 line-clamp-2 leading-relaxed">
               Dynamic specialist in AI automation workflows, high-ROI paid media algorithms, and enterprise digital
               marketing solutions.
             </p>
@@ -3189,7 +3154,7 @@
               </span>
             </div>
 
-            <p class="text-[11px] text-slate-500 mt-2.5 line-clamp-2 leading-relaxed">
+            <p class="text-[13px] text-slate-500 mt-2.5 line-clamp-2 leading-relaxed">
               Creative Graphic Design expert specializing in high-impact visual storytelling, packaging, and commercial
               brand identities.
             </p>
@@ -3231,7 +3196,7 @@
           <h3 class="text-xl sm:text-2xl font-black text-white tracking-tight">
             Want to Meet All 500+ Industry Mentors &amp; Specialists?
           </h3>
-          <p class="text-slate-300 text-xs sm:text-sm mt-1 max-w-xl leading-relaxed">
+          <p class="text-slate-300 text-sm sm:text-[15px] mt-1 max-w-xl leading-relaxed">
             Browse our complete faculty directory across all 64 districts — compare mentor portfolios, live practical
             batches, student success ratings, and physical lab sessions.
           </p>
@@ -3376,7 +3341,7 @@
                 </div>
                 <div>
                   <h4 class="font-bold text-slate-900 text-sm">Tanvir Ahmed</h4>
-                  <p class="text-xs text-slate-500">MERN Stack Graduate</p>
+                  <p class="text-sm text-slate-500">MERN Stack Graduate</p>
                 </div>
               </div>
               <button onclick="openSuccessVideoModal('https://www.youtube.com/embed/Wu9Y8QfWP8w?autoplay=1')"
@@ -3410,7 +3375,7 @@
               <h4 class="text-sm sm:text-[15px] font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-1 mb-1">
                 মুকতাদির হাসান ফুহাদ
               </h4>
-              <p class="text-xs text-slate-500 line-clamp-2 mb-2 leading-relaxed">
+              <p class="text-sm text-slate-500 line-clamp-2 mb-2 leading-relaxed">
                 “বগুড়া শাখা থেকে গ্রাফিক ডিজাইন শিখে আন্তর্জাতিক মার্কেটপ্লেসে লেভেল ২ সেলার হয়েছি।”
               </p>
               <div class="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-md border border-emerald-100">
@@ -3439,7 +3404,7 @@
               <h4 class="text-sm sm:text-[15px] font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-1 mb-1">
                 নাসরিন আক্তার
               </h4>
-              <p class="text-xs text-slate-500 line-clamp-2 mb-2 leading-relaxed">
+              <p class="text-sm text-slate-500 line-clamp-2 mb-2 leading-relaxed">
                 “গৃহিণী থেকে স্বাবলম্বী হওয়ার এই যাত্রায় ঘরে বসেই বিদেশি ব্র্যান্ডের রিমোট ক্যাম্পেইন হ্যান্ডেল করছি।”
               </p>
               <div class="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-md border border-emerald-100">
@@ -3468,7 +3433,7 @@
               <h4 class="text-sm sm:text-[15px] font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-1 mb-1">
                 সাব্বির রহমান
               </h4>
-              <p class="text-xs text-slate-500 line-clamp-2 mb-2 leading-relaxed">
+              <p class="text-sm text-slate-500 line-clamp-2 mb-2 leading-relaxed">
                 “ল্যাবভিত্তিক প্র্যাকটিক্যাল ট্রেনিং আমাকে আন্তর্জাতিক বাগ বাউন্টি প্ল্যাটফর্মে এনে দিয়েছে সাফল্য।”
               </p>
               <div class="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-md border border-emerald-100">
@@ -3497,7 +3462,7 @@
               <h4 class="text-sm sm:text-[15px] font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-1 mb-1">
                 আয়েশা সিদ্দিকা
               </h4>
-              <p class="text-xs text-slate-500 line-clamp-2 mb-2 leading-relaxed">
+              <p class="text-sm text-slate-500 line-clamp-2 mb-2 leading-relaxed">
                 “Figma ডিজাইন সিস্টেম শিখে আজ আমি দুটি আন্তর্জাতিক স্টার্টআপের প্রোডাক্ট ডিজাইন করছি।”
               </p>
               <div class="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-md border border-emerald-100">
@@ -3597,7 +3562,7 @@
             <div class="text-xs sm:text-sm font-bold text-slate-800">
               Overall Student Rating · <span class="text-brand-forest font-black">14,800+ Verified Reviews</span>
             </div>
-            <p class="text-[11px] text-slate-500 mt-0.5">Verified across 64 physical district campuses &amp; live online interactive cohorts.</p>
+            <p class="text-[13px] text-slate-500 mt-0.5">Verified across 64 physical district campuses &amp; live online interactive cohorts.</p>
           </div>
         </div>
 
@@ -3643,7 +3608,7 @@
                     <h4 class="font-bold text-slate-900 text-base group-hover:text-emerald-700 transition-colors">
                       ফারহান তানভীর
                     </h4>
-                    <p class="text-xs text-slate-500">MERN Stack · Dhaka Central Campus</p>
+                    <p class="text-sm text-slate-500">MERN Stack · Dhaka Central Campus</p>
                   </div>
                 </div>
                 <i data-lucide="quote" class="w-6 h-6 text-slate-200 group-hover:text-emerald-400 group-hover:scale-110 transition-all shrink-0"></i>
@@ -3687,7 +3652,7 @@
                     <h4 class="font-bold text-slate-900 text-base group-hover:text-emerald-700 transition-colors">
                       সাদিয়া আফরোজ
                     </h4>
-                    <p class="text-xs text-slate-500">Digital Marketing · Bogura Campus</p>
+                    <p class="text-sm text-slate-500">Digital Marketing · Bogura Campus</p>
                   </div>
                 </div>
                 <i data-lucide="quote" class="w-6 h-6 text-slate-200 group-hover:text-emerald-400 group-hover:scale-110 transition-all shrink-0"></i>
@@ -3728,7 +3693,7 @@
                     <h4 class="font-bold text-slate-900 text-base group-hover:text-emerald-700 transition-colors">
                       মাহমুদুল হাসান
                     </h4>
-                    <p class="text-xs text-slate-500">Cyber Security · Chattogram Campus</p>
+                    <p class="text-sm text-slate-500">Cyber Security · Chattogram Campus</p>
                   </div>
                 </div>
                 <i data-lucide="quote" class="w-6 h-6 text-slate-200 group-hover:text-emerald-400 group-hover:scale-110 transition-all shrink-0"></i>
@@ -3769,7 +3734,7 @@
                     <h4 class="font-bold text-slate-900 text-base group-hover:text-emerald-700 transition-colors">
                       নিশাত তাসনিম
                     </h4>
-                    <p class="text-xs text-slate-500">UI/UX &amp; Product Design · Sylhet</p>
+                    <p class="text-sm text-slate-500">UI/UX &amp; Product Design · Sylhet</p>
                   </div>
                 </div>
                 <i data-lucide="quote" class="w-6 h-6 text-slate-200 group-hover:text-emerald-400 group-hover:scale-110 transition-all shrink-0"></i>
@@ -3810,7 +3775,7 @@
                     <h4 class="font-bold text-slate-900 text-base group-hover:text-emerald-700 transition-colors">
                       রাকিবুল ইসলাম
                     </h4>
-                    <p class="text-xs text-slate-500">Graphic Design · Khulna Campus</p>
+                    <p class="text-sm text-slate-500">Graphic Design · Khulna Campus</p>
                   </div>
                 </div>
                 <i data-lucide="quote" class="w-6 h-6 text-slate-200 group-hover:text-emerald-400 group-hover:scale-110 transition-all shrink-0"></i>
@@ -3851,7 +3816,7 @@
                     <h4 class="font-bold text-slate-900 text-base group-hover:text-emerald-700 transition-colors">
                       অনন্যা চৌধুরী
                     </h4>
-                    <p class="text-xs text-slate-500">Python &amp; AI · Cumilla Campus</p>
+                    <p class="text-sm text-slate-500">Python &amp; AI · Cumilla Campus</p>
                   </div>
                 </div>
                 <i data-lucide="quote" class="w-6 h-6 text-slate-200 group-hover:text-emerald-400 group-hover:scale-110 transition-all shrink-0"></i>
@@ -3893,7 +3858,7 @@
                     <h4 class="font-bold text-slate-900 text-base group-hover:text-emerald-700 transition-colors">
                       ফারহান তানভীর
                     </h4>
-                    <p class="text-xs text-slate-500">MERN Stack · Dhaka Central Campus</p>
+                    <p class="text-sm text-slate-500">MERN Stack · Dhaka Central Campus</p>
                   </div>
                 </div>
                 <i data-lucide="quote" class="w-6 h-6 text-slate-200 group-hover:text-emerald-400 group-hover:scale-110 transition-all shrink-0"></i>
@@ -3931,7 +3896,7 @@
                     <h4 class="font-bold text-slate-900 text-base group-hover:text-emerald-700 transition-colors">
                       সাদিয়া আফরোজ
                     </h4>
-                    <p class="text-xs text-slate-500">Digital Marketing · Bogura Campus</p>
+                    <p class="text-sm text-slate-500">Digital Marketing · Bogura Campus</p>
                   </div>
                 </div>
                 <i data-lucide="quote" class="w-6 h-6 text-slate-200 group-hover:text-emerald-400 group-hover:scale-110 transition-all shrink-0"></i>
@@ -3969,7 +3934,7 @@
                     <h4 class="font-bold text-slate-900 text-base group-hover:text-emerald-700 transition-colors">
                       মাহমুদুল হাসান
                     </h4>
-                    <p class="text-xs text-slate-500">Cyber Security · Chattogram Campus</p>
+                    <p class="text-sm text-slate-500">Cyber Security · Chattogram Campus</p>
                   </div>
                 </div>
                 <i data-lucide="quote" class="w-6 h-6 text-slate-200 group-hover:text-emerald-400 group-hover:scale-110 transition-all shrink-0"></i>
@@ -4148,7 +4113,7 @@
                   <h3 class="text-base sm:text-lg font-bold text-slate-900 group-hover:text-brand-emerald transition-colors leading-[1.4] line-clamp-2 mb-2">
                     এআই ভিত্তিক প্রশিক্ষণ কর্মশালা উদ্বোধন করলেন ক্রীড়া প্রতিমন্ত্রী
                   </h3>
-                  <p class="text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-2 font-normal">
+                  <p class="text-slate-600 text-sm sm:text-[15px] leading-relaxed line-clamp-2 font-normal">
                     দেশের তরুণ প্রজন্মকে আধুনিক কৃত্রিম বুদ্ধিমত্তা (AI) ও ফ্রিল্যান্সিং দক্ষতায় গড়ে তুলতে ই-লার্নিং অ্যান্ড আর্নিং লিমিটেডের দেশব্যাপী এআই প্রশিক্ষণ কর্মশালার আনুষ্ঠানিক উদ্বোধন।
                   </p>
                 </div>
@@ -4206,7 +4171,7 @@
                   <h3 class="text-base sm:text-lg font-bold text-slate-900 group-hover:text-brand-emerald transition-colors leading-[1.4] line-clamp-2 mb-2">
                     বগুড়া থেকে দেশব্যাপী এআই প্রশিক্ষণের যাত্রা শুরু
                   </h3>
-                  <p class="text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-2 font-normal">
+                  <p class="text-slate-600 text-sm sm:text-[15px] leading-relaxed line-clamp-2 font-normal">
                     জেলা পর্যায়ে তরুণদের প্রযুক্তিগত কর্মসংস্থান সৃষ্টিতে বিশেষ এআই বুটক্যাম্প।
                   </p>
                 </div>
@@ -4264,7 +4229,7 @@
                   <h3 class="text-base sm:text-lg font-bold text-slate-900 group-hover:text-brand-emerald transition-colors leading-[1.4] line-clamp-2 mb-2">
                     দেশব্যাপী এআই প্রশিক্ষণ: দক্ষ মানবসম্পদ তৈরির নতুন উদ্যোগ
                   </h3>
-                  <p class="text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-2 font-normal">
+                  <p class="text-slate-600 text-sm sm:text-[15px] leading-relaxed line-clamp-2 font-normal">
                     ৬৪ জেলায় আধুনিক কম্পিউটার ল্যাব ও মেন্টরশিপের মাধ্যমে প্রশিক্ষণ কর্মসূচি।
                   </p>
                 </div>
@@ -4322,7 +4287,7 @@
                   <h3 class="text-base sm:text-lg font-bold text-slate-900 group-hover:text-brand-emerald transition-colors leading-[1.4] line-clamp-2 mb-2">
                     বগুড়ার উন্নয়নে একবিন্দু ছাড় দিতে রাজি নই: প্রতিমন্ত্রী শাহে আলম
                   </h3>
-                  <p class="text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-2 font-normal">
+                  <p class="text-slate-600 text-sm sm:text-[15px] leading-relaxed line-clamp-2 font-normal">
                     তথ্যপ্রযুক্তি ও যুব দক্ষতা উন্নয়ন কেন্দ্রের আঞ্চলিক সম্প্রসারণ প্রসঙ্গ।
                   </p>
                 </div>
@@ -4380,7 +4345,7 @@
                   <h3 class="text-base sm:text-lg font-bold text-slate-900 group-hover:text-brand-emerald transition-colors leading-[1.4] line-clamp-2 mb-2">
                     কৃত্রিম বুদ্ধিমত্তায় দক্ষ হবে তরুণরা, দেশব্যাপী এআই প্রশিক্ষণ
                   </h3>
-                  <p class="text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-2 font-normal">
+                  <p class="text-slate-600 text-sm sm:text-[15px] leading-relaxed line-clamp-2 font-normal">
                     বাংলাদেশ সংবাদ সংস্থায় প্রকাশিত যুব উন্নয়ন বিষয়ক জাতীয় প্রতিবেদন।
                   </p>
                 </div>
@@ -4438,7 +4403,7 @@
                   <h3 class="text-base sm:text-lg font-bold text-slate-900 group-hover:text-brand-emerald transition-colors leading-[1.4] line-clamp-2 mb-2">
                     এআই ভিত্তিক প্রশিক্ষণ কর্মশালা উদ্বোধন করলেন ক্রীড়া প্রতিমন্ত্রী
                   </h3>
-                  <p class="text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-2 font-normal">
+                  <p class="text-slate-600 text-sm sm:text-[15px] leading-relaxed line-clamp-2 font-normal">
                     দেশের তরুণ প্রজন্মকে আধুনিক কৃত্রিম বুদ্ধিমত্তা (AI) ও ফ্রিল্যান্সিং দক্ষতায় গড়ে তুলতে ই-লার্নিং অ্যান্ড আর্নিং লিমিটেডের দেশব্যাপী এআই প্রশিক্ষণ কর্মশালার আনুষ্ঠানিক উদ্বোধন।
                   </p>
                 </div>
@@ -4496,7 +4461,7 @@
                   <h3 class="text-base sm:text-lg font-bold text-slate-900 group-hover:text-brand-emerald transition-colors leading-[1.4] line-clamp-2 mb-2">
                     বগুড়া থেকে দেশব্যাপী এআই প্রশিক্ষণের যাত্রা শুরু
                   </h3>
-                  <p class="text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-2 font-normal">
+                  <p class="text-slate-600 text-sm sm:text-[15px] leading-relaxed line-clamp-2 font-normal">
                     জেলা পর্যায়ে তরুণদের প্রযুক্তিগত কর্মসংস্থান সৃষ্টিতে বিশেষ এআই বুটক্যাম্প।
                   </p>
                 </div>
@@ -4554,7 +4519,7 @@
                   <h3 class="text-base sm:text-lg font-bold text-slate-900 group-hover:text-brand-emerald transition-colors leading-[1.4] line-clamp-2 mb-2">
                     দেশব্যাপী এআই প্রশিক্ষণ: দক্ষ মানবসম্পদ তৈরির নতুন উদ্যোগ
                   </h3>
-                  <p class="text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-2 font-normal">
+                  <p class="text-slate-600 text-sm sm:text-[15px] leading-relaxed line-clamp-2 font-normal">
                     ৬৪ জেলায় আধুনিক কম্পিউটার ল্যাব ও মেন্টরশিপের মাধ্যমে প্রশিক্ষণ কর্মসূচি।
                   </p>
                 </div>
@@ -4612,7 +4577,7 @@
                   <h3 class="text-base sm:text-lg font-bold text-slate-900 group-hover:text-brand-emerald transition-colors leading-[1.4] line-clamp-2 mb-2">
                     বগুড়ার উন্নয়নে একবিন্দু ছাড় দিতে রাজি নই: প্রতিমন্ত্রী শাহে আলম
                   </h3>
-                  <p class="text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-2 font-normal">
+                  <p class="text-slate-600 text-sm sm:text-[15px] leading-relaxed line-clamp-2 font-normal">
                     তথ্যপ্রযুক্তি ও যুব দক্ষতা উন্নয়ন কেন্দ্রের আঞ্চলিক সম্প্রসারণ প্রসঙ্গ।
                   </p>
                 </div>
@@ -4670,7 +4635,7 @@
                   <h3 class="text-base sm:text-lg font-bold text-slate-900 group-hover:text-brand-emerald transition-colors leading-[1.4] line-clamp-2 mb-2">
                     কৃত্রিম বুদ্ধিমত্তায় দক্ষ হবে তরুণরা, দেশব্যাপী এআই প্রশিক্ষণ
                   </h3>
-                  <p class="text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-2 font-normal">
+                  <p class="text-slate-600 text-sm sm:text-[15px] leading-relaxed line-clamp-2 font-normal">
                     বাংলাদেশ সংবাদ সংস্থায় প্রকাশিত যুব উন্নয়ন বিষয়ক জাতীয় প্রতিবেদন।
                   </p>
                 </div>
@@ -4836,7 +4801,7 @@
             <h3 class="text-lg font-bold text-slate-900 hover:text-brand-forest transition">
               E-E-A-T in the AI Era: A Practical Guide for Freelancers in 2026
             </h3>
-            <p class="text-xs text-slate-600 mt-2 line-clamp-3">
+            <p class="text-sm text-slate-600 mt-2 line-clamp-3">
               Why generic AI content is getting de-indexed, and how freelancers can build authentic experience and
               authority to win top-tier clients.
             </p>
@@ -4859,7 +4824,7 @@
             <h3 class="text-lg font-bold text-slate-900 hover:text-brand-forest transition">
               MERN Stack Mastery: 7 Architectural Truths Full-Stack Devs Need
             </h3>
-            <p class="text-xs text-slate-600 mt-2 line-clamp-3">
+            <p class="text-sm text-slate-600 mt-2 line-clamp-3">
               Deep dive into production deployment, caching strategies, and Next.js App Router integrations for
               commercial applications.
             </p>
@@ -4882,7 +4847,7 @@
             <h3 class="text-lg font-bold text-slate-900 hover:text-brand-forest transition">
               CCNA with MikroTik: Complete Career Roadmap &amp; Salary Expectations
             </h3>
-            <p class="text-xs text-slate-600 mt-2 line-clamp-3">
+            <p class="text-sm text-slate-600 mt-2 line-clamp-3">
               Everything you need to know about passing vendor certifications, hands-on lab prep, and landing remote
               network support roles.
             </p>
@@ -5131,7 +5096,7 @@
             <h3 class="text-base font-black text-slate-900 group-hover:text-emerald-700 transition-colors text-center tracking-tight mb-1.5">
               BASIS
             </h3>
-            <p class="text-xs text-slate-500 text-center leading-relaxed">
+            <p class="text-sm text-slate-500 text-center leading-relaxed">
               Bangladesh Association of Software &amp; Information Services
             </p>
           </div>
@@ -5157,7 +5122,7 @@
             <h3 class="text-base font-black text-slate-900 group-hover:text-emerald-700 transition-colors text-center tracking-tight mb-1.5">
               NSDA
             </h3>
-            <p class="text-xs text-slate-500 text-center leading-relaxed">
+            <p class="text-sm text-slate-500 text-center leading-relaxed">
               National Skills Development Authority · Prime Minister's Office
             </p>
           </div>
@@ -5183,7 +5148,7 @@
             <h3 class="text-base font-black text-slate-900 group-hover:text-emerald-700 transition-colors text-center tracking-tight mb-1.5">
               যুব উন্নয়ন অধিদপ্তর
             </h3>
-            <p class="text-xs text-slate-500 text-center leading-relaxed">
+            <p class="text-sm text-slate-500 text-center leading-relaxed">
               Department of Youth Development · Ministry of Youth &amp; Sports
             </p>
           </div>
@@ -5209,7 +5174,7 @@
             <h3 class="text-base font-black text-slate-900 group-hover:text-emerald-700 transition-colors text-center tracking-tight mb-1.5">
               BACCO
             </h3>
-            <p class="text-xs text-slate-500 text-center leading-relaxed">
+            <p class="text-sm text-slate-500 text-center leading-relaxed">
               Bangladesh Association of Contact Center &amp; Outsourcing
             </p>
           </div>
@@ -5235,7 +5200,7 @@
             <h3 class="text-base font-black text-slate-900 group-hover:text-emerald-700 transition-colors text-center tracking-tight mb-1.5">
               BCS
             </h3>
-            <p class="text-xs text-slate-500 text-center leading-relaxed">
+            <p class="text-sm text-slate-500 text-center leading-relaxed">
               Bangladesh Computer Samity · National ICT Apex Body
             </p>
           </div>
@@ -5257,7 +5222,7 @@
           </div>
           <div>
             <h4 class="text-sm font-bold text-slate-900">National Accreditation &amp; Government Certified Curriculum</h4>
-            <p class="text-xs text-slate-500 mt-0.5">All course syllabuses and assessments comply with NSDA CBT&amp;A Level 3 &amp; Level 4 standards.</p>
+            <p class="text-sm text-slate-500 mt-0.5">All course syllabuses and assessments comply with NSDA CBT&amp;A Level 3 &amp; Level 4 standards.</p>
           </div>
         </div>
         <div class="shrink-0 flex items-center gap-2 text-xs font-bold text-emerald-700">
