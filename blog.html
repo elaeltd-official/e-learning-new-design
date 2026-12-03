@@ -156,6 +156,13 @@
       max-height: 1400px;
       opacity: 1;
     }
+  
+    /* Mobile Optimization: Sticky-Safe Horizontal Overflow Guard */
+    html, body {
+      overflow-x: clip;
+      max-width: 100%;
+      -webkit-text-size-adjust: 100%;
+    }
   </style>
 </head>
 
@@ -754,7 +761,7 @@
   <!-- ========================================================================= -->
   <!-- MAIN BLOG SECTION: SPOTLIGHT ARTICLE, FILTER BAR & ARTICLES GRID          -->
   <!-- ========================================================================= -->
-  <section class="py-12 sm:py-16 bg-[#F8FAF9]">
+  <section class="py-12 sm:py-16 bg-[#F8FAF9] overflow-x-clip">
     <div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
 
         <!-- Spotlight Featured Article Card (Bento Master) -->

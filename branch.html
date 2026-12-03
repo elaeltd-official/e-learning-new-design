@@ -38,6 +38,26 @@
       --color-brand-dark: #0A1C16;
       --color-brand-night: #05140F;
     }
+  
+    /* Mobile Optimization: Sticky-Safe Horizontal Overflow Guard */
+    html, body {
+      overflow-x: clip;
+      max-width: 100%;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    /* Mobile Optimization: Stack Horizontal Split Branch Cards on Narrow Phones (<=440px) */
+    @media (max-width: 440px) {
+      .branch-card {
+        flex-direction: column !important;
+        min-height: auto !important;
+      }
+      .branch-card > a:first-child {
+        width: 100% !important;
+        min-width: 100% !important;
+        height: 150px !important;
+      }
+    }
   </style>
 
   <!-- Lucide Icons -->
@@ -686,7 +706,7 @@
   <!-- ========================================================================= -->
   <!-- MAIN CAMPUS DIRECTORY: UNIFIED SEARCH & DIVISION FILTER SECTION          -->
   <!-- ========================================================================= -->
-  <section class="py-8 sm:py-12 bg-[#F8FAF9]">
+  <section class="py-8 sm:py-12 bg-[#F8FAF9] overflow-x-clip">
     <div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
 
       <!-- Unified Mobile-Friendly Search & Division Filter Card -->

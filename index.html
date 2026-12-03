@@ -107,7 +107,37 @@
     }
 
     .hero-glow {
-      background: radial-gradient(circle at 50% 20%, rgba(0, 159, 65, 0.15) 0%, rgba(11, 91, 40, 0.05) 50%, transparent 80%);
+      background:
+        radial-gradient(ellipse 65% 55% at 15% 18%, rgba(16, 185, 129, 0.16) 0%, transparent 65%),
+        radial-gradient(ellipse 55% 50% at 85% 22%, rgba(20, 184, 166, 0.14) 0%, transparent 65%),
+        radial-gradient(ellipse 60% 45% at 50% 85%, rgba(11, 91, 40, 0.08) 0%, transparent 70%),
+        linear-gradient(160deg, #f1f9f4 0%, #f9fcfb 48%, #ebf6f0 100%);
+    }
+
+    /* Trendy Risograph / Archival Cotton Paper Texture for Light Hero */
+    .home-paper-folds {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='680' height='680' viewBox='0 0 680 680'%3E%3Cfilter id='hfolds'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.012' numOctaves='5' seed='11' stitchTiles='stitch' result='noise'/%3E%3CfeDiffuseLighting in='noise' lighting-color='%23ffffff' surfaceScale='4.2'%3E%3CfeDistantLight azimuth='135' elevation='55'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='680' height='680' filter='url(%23hfolds)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+      background-size: 680px 680px;
+      mix-blend-mode: multiply;
+      opacity: 0.22;
+    }
+
+    .home-paper-grain {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240'%3E%3Cfilter id='hgrain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='4' seed='4' stitchTiles='stitch' result='noise'/%3E%3CfeDiffuseLighting in='noise' lighting-color='%23ffffff' surfaceScale='2.4'%3E%3CfeDistantLight azimuth='45' elevation='58'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23hgrain)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+      background-size: 240px 240px;
+      mix-blend-mode: multiply;
+      opacity: 0.34;
+    }
+
+    @keyframes homeMeshFloat {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(18px, -14px, 0) scale(1.06); }
+    }
+
+    .home-mesh-orb {
+      animation: homeMeshFloat 14s ease-in-out infinite;
     }
 
     .badge-gradient {
@@ -135,6 +165,26 @@
     .no-scrollbar {
       -ms-overflow-style: none;
       scrollbar-width: none;
+    }
+  
+    /* Mobile Optimization: Sticky-Safe Horizontal Overflow Guard */
+    html, body {
+      overflow-x: clip;
+      max-width: 100%;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    /* Mobile Optimization: Stack Horizontal Split Branch Cards on Narrow Phones (<=440px) */
+    @media (max-width: 440px) {
+      .branch-card {
+        flex-direction: column !important;
+        min-height: auto !important;
+      }
+      .branch-card > a:first-child {
+        width: 100% !important;
+        min-width: 100% !important;
+        height: 150px !important;
+      }
     }
   </style>
 
@@ -764,14 +814,26 @@
   </header>
 
   <!-- ========================================================================= -->
-  <!-- 2. HIGH-CONVERSION INC. 1000 HERO SECTION                                  -->
+  <!-- 2. HIGH-CONVERSION INC. 1000 HERO SECTION (TACTILE PAPER + MESH AURA)      -->
   <!-- ========================================================================= -->
-  <section class="relative pt-8 pb-0 lg:pt-16 lg:pb-0 hero-glow z-20">
-    <!-- Decorative Ambient Grid Background -->
-    <div class="absolute inset-0 overflow-hidden pointer-events-none">
+  <section class="relative pt-8 pb-0 lg:pt-16 lg:pb-0 bg-white z-20">
+    <!-- Decorative Tactile Cotton Paper + Soft Emerald Mesh Backdrop (Cuts Through Middle of Impact Card) -->
+    <div class="absolute top-0 inset-x-0 bottom-[100px] sm:bottom-[104px] lg:bottom-[105px] hero-glow overflow-hidden pointer-events-none select-none">
+      <!-- Soft Animated Mesh Orbs -->
+      <div class="home-mesh-orb absolute -top-24 -left-20 w-[440px] h-[440px] rounded-full bg-emerald-300/25 blur-[95px]"></div>
+      <div class="home-mesh-orb absolute top-8 right-0 w-[460px] h-[420px] rounded-full bg-teal-200/30 blur-[100px]" style="animation-delay: -5s;"></div>
+      <div class="home-mesh-orb absolute bottom-10 left-1/3 w-[380px] h-[300px] rounded-full bg-lime-200/20 blur-[90px]" style="animation-delay: -9s;"></div>
+      <!-- Radial-Masked Subtle Architectural Grid -->
       <div
-        class="absolute inset-0 bg-[linear-gradient(to_right,#0b5b280a_1px,transparent_1px),linear-gradient(to_bottom,#0b5b280a_1px,transparent_1px)] bg-[size:3rem_3rem]">
+        class="absolute inset-0 bg-[linear-gradient(to_right,#0b5b280d_1px,transparent_1px),linear-gradient(to_bottom,#0b5b280d_1px,transparent_1px)] bg-[size:3rem_3rem] [mask-image:radial-gradient(ellipse_80%_70%_at_50%_35%,#000_30%,transparent_100%)]">
       </div>
+      <!-- Handcrafted Cotton Paper Relief & Fine Tactile Grain -->
+      <div class="absolute inset-0 home-paper-folds"></div>
+      <div class="absolute inset-0 home-paper-grain"></div>
+      <!-- Organic Torn / Deckled Paper Bottom Seam -->
+      <svg class="absolute bottom-0 inset-x-0 w-full h-[18px] block" viewBox="0 0 1440 18" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#ffffff" d="M0,18 L0,9 L32,12 L64,7 L98,13 L134,8 L170,12 L208,6 L246,13 L284,8 L322,12 L360,7 L398,11 L436,8 L474,13 L512,6 L550,12 L588,9 L626,13 L664,7 L702,11 L740,8 L778,14 L816,7 L854,12 L892,9 L930,13 L968,6 L1006,11 L1044,8 L1082,13 L1120,7 L1158,12 L1196,8 L1234,13 L1272,7 L1310,11 L1348,8 L1386,12 L1440,8 L1440,18 Z"></path>
+      </svg>
     </div>
 
     <div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -788,19 +850,19 @@
           </div>
 
           <!-- Main Bold Headline -->
-          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-[1.12]">
+          <h1 class="text-[30px] sm:text-5xl lg:text-6xl font-black text-slate-950 tracking-tight leading-[1.14]">
             Transform Your Skills Into
             <span
-              class="text-transparent bg-clip-text bg-gradient-to-r from-brand-forest via-brand-emerald to-emerald-500">
+              class="text-transparent bg-clip-text bg-gradient-to-r from-brand-dark via-brand-forest to-brand-emerald">
               Global Freelance Earnings
             </span>
           </h1>
 
           <!-- Subtitle / Value Proposition -->
-          <p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
+          <p class="text-base sm:text-lg text-slate-800 max-w-2xl mx-auto lg:mx-0 font-medium leading-relaxed">
             Master high-demand tech skills from industry leaders. Learn full-stack development, AI automation, UI/UX, or
             cybersecurity with
-            <strong class="text-slate-900 font-semibold">100% in-person lab training in your district</strong> or
+            <strong class="text-slate-950 font-bold">100% in-person lab training in your district</strong> or
             interactive live online classes.
           </p>
 
@@ -813,17 +875,17 @@
             </a>
 
             <button onclick="openVideoModal()"
-              class="w-full sm:w-auto px-6 py-4 rounded-xl text-slate-800 font-bold bg-white hover:bg-slate-50 border border-slate-200 shadow-sm transition flex items-center justify-center gap-3 group text-base">
+              class="w-full sm:w-auto px-6 py-4 rounded-xl text-slate-900 font-bold bg-white hover:bg-slate-50 border border-slate-300/80 shadow-sm transition flex items-center justify-center gap-3 group text-base">
               <div
-                class="w-8 h-8 rounded-full bg-brand-subtle flex items-center justify-center text-brand-emerald group-hover:scale-110 transition">
-                <i data-lucide="play" class="w-4 h-4 fill-brand-emerald"></i>
+                class="w-8 h-8 rounded-full bg-brand-subtle flex items-center justify-center text-brand-forest group-hover:scale-110 transition">
+                <i data-lucide="play" class="w-4 h-4 fill-brand-forest"></i>
               </div>
               <span>Watch Institute Tour</span>
             </button>
           </div>
 
           <!-- Micro-Trust Metric Strip -->
-          <div class="pt-4 grid grid-cols-3 gap-4 border-t border-slate-200/80 max-w-lg mx-auto lg:mx-0 text-left">
+          <div class="pt-4 grid grid-cols-3 gap-4 border-t border-emerald-950/15 max-w-lg mx-auto lg:mx-0 text-left">
             <div>
               <div class="flex items-center gap-1.5 mb-1">
                 <!-- Official 4-Color Google Logo -->
@@ -845,23 +907,23 @@
                   <i data-lucide="star" class="w-3.5 h-3.5 fill-brand-gold"></i>
                 </div>
               </div>
-              <div class="text-xs font-bold text-slate-900 flex items-center gap-1 mt-0.5">
+              <div class="text-xs font-bold text-slate-950 flex items-center gap-1 mt-0.5">
                 <span>Google Rating</span>
                 <span class="text-brand-forest font-extrabold">4.9 / 5</span>
               </div>
-              <div class="text-[11px] text-slate-500">12,500+ Reviews</div>
+              <div class="text-[11px] font-semibold text-slate-700">12,500+ Reviews</div>
             </div>
 
             <div>
-              <div class="text-lg font-black text-brand-forest">92%</div>
-              <div class="text-xs font-bold text-slate-900">Placement Support</div>
-              <div class="text-[11px] text-slate-500">Upwork &amp; Remote</div>
+              <div class="text-lg font-black text-brand-dark">92%</div>
+              <div class="text-xs font-bold text-slate-950">Placement Support</div>
+              <div class="text-[11px] font-semibold text-slate-700">Upwork &amp; Remote</div>
             </div>
 
             <div>
-              <div class="text-lg font-black text-brand-emerald">0% Interest</div>
-              <div class="text-xs font-bold text-slate-900">3 Installments</div>
-              <div class="text-[11px] text-slate-500">bKash &amp; Cards</div>
+              <div class="text-lg font-black text-brand-forest">0% Interest</div>
+              <div class="text-xs font-bold text-slate-950">3 Installments</div>
+              <div class="text-[11px] font-semibold text-slate-700">bKash &amp; Cards</div>
             </div>
           </div>
 
@@ -906,33 +968,6 @@
                 </div>
               </div>
             </div>
-
-            <!-- Floating Proof Pill (Top Right) -->
-            <div
-              class="absolute -top-4 -right-4 sm:-right-6 bg-white p-3 rounded-2xl shadow-xl border border-slate-100 flex items-center gap-3 animate-pulse-subtle">
-              <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center">
-                <i data-lucide="badge-dollar-sign" class="w-6 h-6"></i>
-              </div>
-              <div>
-                <div class="text-[11px] text-slate-500 font-medium">Verified Earning</div>
-                <div class="text-xs font-bold text-slate-900">$1,850/mo on Upwork</div>
-                <div class="text-[10px] text-brand-emerald font-semibold">Tanvir R. • Sylhet Branch</div>
-              </div>
-            </div>
-
-            <!-- Floating Proof Pill (Bottom Left) -->
-            <div
-              class="absolute -bottom-5 -left-4 sm:-left-6 bg-white p-3 rounded-2xl shadow-xl border border-slate-100 flex items-center gap-3">
-              <div
-                class="w-10 h-10 rounded-xl bg-brand-subtle text-brand-forest flex items-center justify-center font-black text-sm">
-                64
-              </div>
-              <div>
-                <div class="text-xs font-extrabold text-slate-900">All 64 Districts</div>
-                <div class="text-[10px] text-slate-500">Physical Labs + In-Person Support</div>
-              </div>
-            </div>
-
           </div>
         </div>
 
@@ -2157,399 +2192,542 @@
         </p>
       </div>
 
-      <!-- District Cards Grid (Real Data from e-laeltd.com) -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5" id="district-cards-grid">
+      <!-- 8 Divisional Campus Cards Grid (Exact branch.html Horizontal Split Card Design & Size) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 sm:gap-5" id="district-cards-grid">
 
-        <!-- 1. Bogura Campus -->
-        <div
-          class="district-item rounded-2xl bg-white border border-slate-200 hover:border-brand-emerald/60 transition card-hover overflow-hidden group flex flex-col justify-between"
-          data-name="bogura bogra">
-          <!-- Real District Map Image -->
-          <a href="https://www.google.com/maps/place/e+learning+and+earning+Ltd+-+Bogura/@24.8399974,89.3651907,17z"
-            target="_blank" class="block relative h-36 bg-slate-100 overflow-hidden group/map"
-            title="Click to open Bogura Campus location in Google Maps">
-            <img src="assets/maps/bogura.webp"
-              onerror="this.src='https://erp-back.e-laeltd.com/storage/images/branches/bogura-1791088939.webp'"
-              alt="Bogura Campus Map"
-              class="w-full h-full object-cover group-hover/map:scale-105 transition-transform duration-300">
-            <div
-              class="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent pointer-events-none">
-            </div>
-            <span
-              class="absolute top-2.5 left-2.5 text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-white/95 text-brand-forest shadow-sm backdrop-blur-sm">
-              Active Lab
-            </span>
-            <span
-              class="absolute bottom-2 right-2 text-[10px] font-semibold text-white/90 bg-black/60 px-2 py-0.5 rounded backdrop-blur-sm flex items-center gap-1 group-hover/map:bg-brand-forest transition">
-              <i data-lucide="map-pin" class="w-2.5 h-2.5 text-brand-emerald"></i>
-              <span>Google Maps &rarr;</span>
-            </span>
+        <!-- Branch Card: Dhaka -->
+        <div class="branch-card district-item rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 transition-all duration-300 card-hover overflow-hidden group flex flex-row items-stretch shadow-xs hover:shadow-md min-h-[175px] sm:min-h-[185px]"
+          data-id="8"
+          data-name="dhaka"
+          data-division="dhaka"
+          data-search="dhaka dhaka khaja it park (2nd - 6th floor), 07 south kallyanpur, kallyanpur bus stand, mirpur road, dhaka-1207 01550666800 - 01550666900 dhaka.elel@gmail.com">
+          
+          <!-- Left: Map Thumbnail (Clean with no active badge) -->
+          <a href="https://www.google.com/maps/search/Dhaka+e-learning+and+earning+limited" target="_blank" rel="noopener noreferrer" class="block relative w-[46%] sm:w-[46%] md:w-[48%] min-w-[145px] shrink-0 bg-slate-100 overflow-hidden group/map" title="Google Maps-এ Dhaka ক্যাম্পাসের লোকেশন দেখুন">
+            <img src="https://erp-back.e-laeltd.com/storage/images/branches/headoffice-1791092968.webp"
+              onerror="this.src='https://erp-back.e-laeltd.com/storage/images/branches/bogura-1791088939.webp'; this.onerror=null;"
+              alt="Dhaka Campus Map"
+              loading="lazy"
+              class="w-full h-full object-cover group-hover/map:scale-105 transition-transform duration-500">
           </a>
-          <div class="p-4 flex-1 flex flex-col justify-between">
+
+          <!-- Right: Content & Action Details (Full width text wrapping, no division pill badge) -->
+          <div class="p-2.5 sm:p-3 md:p-3.5 flex-1 min-w-0 flex flex-col justify-between">
             <div>
-              <h3 class="text-base font-black text-slate-900">Bogura Campus</h3>
-              <p class="text-sm text-slate-600 mt-1.5 flex items-start gap-1.5">
-                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-emerald flex-shrink-0 mt-0.5"></i>
-                <span>Suborna Tower (2nd Floor), Khandar Bazar, East Side of Shaheed Chandu Stadium, Bogura</span>
+              <div class="mb-1.5">
+                <a href="branch-gazipur.html" class="block group/title">
+                  <h3 class="text-sm sm:text-base font-black text-slate-900 tracking-tight group-hover:text-brand-forest group-hover/title:text-brand-forest group-hover/title:underline transition-colors truncate">
+                  Dhaka Campus
+                  </h3>
+                </a>
+              </div>
+
+              <!-- Address (Wrapped naturally across full width without dead space) -->
+              <p class="text-[13px] sm:text-[11.5px] text-slate-600 leading-snug flex items-start gap-1.5 mb-2.5 break-words" title="Khaja IT Park (2nd - 6th Floor), 07 South Kallyanpur, Kallyanpur Bus Stand, Mirpur Road, Dhaka-1207">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-emerald shrink-0 mt-0.5"></i>
+                <span class="break-words line-clamp-3 leading-snug">Khaja IT Park (2nd - 6th Floor), 07 South Kallyanpur, Kallyanpur Bus Stand, Mirpur Road, Dhaka-1207</span>
               </p>
-              <div class="mt-3 space-y-1 text-xs text-slate-600">
+
+              <!-- Phone & Email Info -->
+              <div class="space-y-1 text-[11px] sm:text-[11.5px] text-slate-600 pt-2 border-t border-slate-100">
                 <div class="flex items-center gap-1.5">
-                  <i data-lucide="phone" class="w-3.5 h-3.5 text-brand-emerald"></i>
-                  <span><strong>01332-852665</strong> / 01791-090477</span>
+                  <i data-lucide="phone" class="w-3.5 h-3.5 text-brand-emerald shrink-0"></i>
+                  <a href="tel:01550666800" class="font-bold text-slate-800 hover:text-brand-forest transition truncate" title="কল করতে ক্লিক করুন">
+                    01550666800 - 01550666900
+                  </a>
                 </div>
                 <div class="flex items-center gap-1.5">
-                  <i data-lucide="mail" class="w-3.5 h-3.5 text-brand-emerald"></i>
-                  <span>bogura@e-laeltd.com</span>
+                  <i data-lucide="mail" class="w-3.5 h-3.5 text-brand-emerald shrink-0"></i>
+                  <a href="mailto:dhaka.elel@gmail.com" class="text-slate-500 hover:text-brand-forest transition truncate text-[10.5px] sm:text-[11px]" title="ইমেইল পাঠাতে ক্লিক করুন">
+                    dhaka.elel@gmail.com
+                  </a>
                 </div>
               </div>
             </div>
-            <button onclick="openEnrollDrawer('Bogura District Lab')"
-              class="mt-4 w-full py-2 rounded-xl bg-brand-subtle text-brand-forest text-xs font-bold hover:bg-brand-forest hover:text-white transition">
-              Visit Lab &rarr;
-            </button>
+
+            <!-- Branch Page Link & Map Route Buttons -->
+            <div class="mt-2.5 pt-2 border-t border-slate-100 flex items-center gap-1.5">
+              <a href="branch-gazipur.html"
+                class="flex-1 py-1.5 px-2 rounded-xl bg-brand-forest hover:bg-emerald-900 text-white text-[11px] sm:text-xs font-bold transition-all duration-200 flex items-center justify-center gap-1 text-center shadow-xs" title="ক্যাম্পাসের বিস্তারিত পেজ দেখুন">
+                <span>ক্যাম্পাস পেজ</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-emerald-300"></i>
+              </a>
+              <a href="https://www.google.com/maps/search/Dhaka+e-learning+and+earning+limited" target="_blank" rel="noopener noreferrer"
+                class="py-1.5 px-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-[11px] sm:text-xs font-bold transition-all duration-200 flex items-center justify-center gap-1 border border-slate-200/80 active:scale-95 text-center shrink-0" title="গুগল ম্যাপ লোকেশন">
+                <i data-lucide="navigation" class="w-3 h-3 text-emerald-600"></i>
+                <span>ম্যাপ</span>
+              </a>
+            </div>
+
           </div>
         </div>
 
-        <!-- 2. Gopalganj Campus -->
-        <div
-          class="district-item rounded-2xl bg-white border border-slate-200 hover:border-brand-emerald/60 transition card-hover overflow-hidden group flex flex-col justify-between"
-          data-name="gopalganj gopalgonj">
-          <a href="https://www.google.com/maps/place/E-Learning+and+Earning+Limited,+Gopalganj/@23.0114574,89.8308168,17z"
-            target="_blank" class="block relative h-36 bg-slate-100 overflow-hidden group/map"
-            title="Click to open Gopalganj Campus location in Google Maps">
-            <img src="assets/maps/gopalganj.webp"
-              onerror="this.src='https://erp-back.e-laeltd.com/storage/images/branches/gopalganj-1791111313.webp'"
-              alt="Gopalganj Campus Map"
-              class="w-full h-full object-cover group-hover/map:scale-105 transition-transform duration-300">
-            <div
-              class="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent pointer-events-none">
-            </div>
-            <span
-              class="absolute top-2.5 left-2.5 text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-white/95 text-brand-forest shadow-sm backdrop-blur-sm">
-              Active Lab
-            </span>
-            <span
-              class="absolute bottom-2 right-2 text-[10px] font-semibold text-white/90 bg-black/60 px-2 py-0.5 rounded backdrop-blur-sm flex items-center gap-1 group-hover/map:bg-brand-forest transition">
-              <i data-lucide="map-pin" class="w-2.5 h-2.5 text-brand-emerald"></i>
-              <span>Google Maps &rarr;</span>
-            </span>
-          </a>
-          <div class="p-4 flex-1 flex flex-col justify-between">
-            <div>
-              <h3 class="text-base font-black text-slate-900">Gopalganj Campus</h3>
-              <p class="text-sm text-slate-600 mt-1.5 flex items-start gap-1.5">
-                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-emerald flex-shrink-0 mt-0.5"></i>
-                <span>Dr. Layek Uddin Shopping Complex (4th Floor), 246 Notun Kacha Bazar, Gopalganj</span>
-              </p>
-              <div class="mt-3 space-y-1 text-xs text-slate-600">
-                <div class="flex items-center gap-1.5">
-                  <i data-lucide="phone" class="w-3.5 h-3.5 text-brand-emerald"></i>
-                  <span><strong>01332-852786</strong></span>
-                </div>
-                <div class="flex items-center gap-1.5">
-                  <i data-lucide="mail" class="w-3.5 h-3.5 text-brand-emerald"></i>
-                  <span>gopalganj@e-laeltd.com</span>
-                </div>
-              </div>
-            </div>
-            <button onclick="openEnrollDrawer('Gopalganj District Lab')"
-              class="mt-4 w-full py-2 rounded-xl bg-brand-subtle text-brand-forest text-xs font-bold hover:bg-brand-forest hover:text-white transition">
-              Visit Lab &rarr;
-            </button>
-          </div>
-        </div>
-
-        <!-- 3. Sylhet Campus -->
-        <div
-          class="district-item rounded-2xl bg-white border border-slate-200 hover:border-brand-emerald/60 transition card-hover overflow-hidden group flex flex-col justify-between"
-          data-name="sylhet">
-          <a href="https://www.google.com/maps/place/Bholananda-Uttoron+Technical+Training+Center/@24.898401,91.8702613,17z"
-            target="_blank" class="block relative h-36 bg-slate-100 overflow-hidden group/map"
-            title="Click to open Sylhet Campus location in Google Maps">
-            <img src="assets/maps/sylhet.webp"
-              onerror="this.src='https://erp-back.e-laeltd.com/storage/images/branches/sylhet-1791099167.webp'"
-              alt="Sylhet Campus Map"
-              class="w-full h-full object-cover group-hover/map:scale-105 transition-transform duration-300">
-            <div
-              class="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent pointer-events-none">
-            </div>
-            <span
-              class="absolute top-2.5 left-2.5 text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-white/95 text-brand-forest shadow-sm backdrop-blur-sm">
-              Active Lab
-            </span>
-            <span
-              class="absolute bottom-2 right-2 text-[10px] font-semibold text-white/90 bg-black/60 px-2 py-0.5 rounded backdrop-blur-sm flex items-center gap-1 group-hover/map:bg-brand-forest transition">
-              <i data-lucide="map-pin" class="w-2.5 h-2.5 text-brand-emerald"></i>
-              <span>Google Maps &rarr;</span>
-            </span>
-          </a>
-          <div class="p-4 flex-1 flex flex-col justify-between">
-            <div>
-              <h3 class="text-base font-black text-slate-900">Sylhet Campus</h3>
-              <p class="text-sm text-slate-600 mt-1.5 flex items-start gap-1.5">
-                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-emerald flex-shrink-0 mt-0.5"></i>
-                <span>Bholananda-Uttaran Technical Training Center (1st-2nd Fl), Chouhatta, Sylhet</span>
-              </p>
-              <div class="mt-3 space-y-1 text-xs text-slate-600">
-                <div class="flex items-center gap-1.5">
-                  <i data-lucide="phone" class="w-3.5 h-3.5 text-brand-emerald"></i>
-                  <span><strong>01791-111890</strong></span>
-                </div>
-                <div class="flex items-center gap-1.5">
-                  <i data-lucide="mail" class="w-3.5 h-3.5 text-brand-emerald"></i>
-                  <span>sylhet@e-laeltd.com</span>
-                </div>
-              </div>
-            </div>
-            <button onclick="openEnrollDrawer('Sylhet District Lab')"
-              class="mt-4 w-full py-2 rounded-xl bg-brand-subtle text-brand-forest text-xs font-bold hover:bg-brand-forest hover:text-white transition">
-              Visit Lab &rarr;
-            </button>
-          </div>
-        </div>
-
-        <!-- 4. Cumilla Campus -->
-        <div
-          class="district-item rounded-2xl bg-white border border-slate-200 hover:border-brand-emerald/60 transition card-hover overflow-hidden group flex flex-col justify-between"
-          data-name="cumilla comilla">
-          <a href="https://www.google.com/maps/place/E-Learning+%26+Earning+Ltd+Cumilla/@23.4229063,91.1697791,17z"
-            target="_blank" class="block relative h-36 bg-slate-100 overflow-hidden group/map"
-            title="Click to open Cumilla Campus location in Google Maps">
-            <img src="assets/maps/cumilla.webp"
-              onerror="this.src='https://erp-back.e-laeltd.com/storage/images/branches/cumilla-1791111890.webp'"
-              alt="Cumilla Campus Map"
-              class="w-full h-full object-cover group-hover/map:scale-105 transition-transform duration-300">
-            <div
-              class="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent pointer-events-none">
-            </div>
-            <span
-              class="absolute top-2.5 left-2.5 text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-white/95 text-brand-forest shadow-sm backdrop-blur-sm">
-              Active Lab
-            </span>
-            <span
-              class="absolute bottom-2 right-2 text-[10px] font-semibold text-white/90 bg-black/60 px-2 py-0.5 rounded backdrop-blur-sm flex items-center gap-1 group-hover/map:bg-brand-forest transition">
-              <i data-lucide="map-pin" class="w-2.5 h-2.5 text-brand-emerald"></i>
-              <span>Google Maps &rarr;</span>
-            </span>
-          </a>
-          <div class="p-4 flex-1 flex flex-col justify-between">
-            <div>
-              <h3 class="text-base font-black text-slate-900">Cumilla Campus</h3>
-              <p class="text-sm text-slate-600 mt-1.5 flex items-start gap-1.5">
-                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-emerald flex-shrink-0 mt-0.5"></i>
-                <span>Al Amin Bhawan (3rd Floor), (Opposite Haji Akram Uddin School), Paduar Bazar, Cumilla</span>
-              </p>
-              <div class="mt-3 space-y-1 text-xs text-slate-600">
-                <div class="flex items-center gap-1.5">
-                  <i data-lucide="phone" class="w-3.5 h-3.5 text-brand-emerald"></i>
-                  <span><strong>01332-852570</strong></span>
-                </div>
-                <div class="flex items-center gap-1.5">
-                  <i data-lucide="mail" class="w-3.5 h-3.5 text-brand-emerald"></i>
-                  <span>cumilla@e-laeltd.com</span>
-                </div>
-              </div>
-            </div>
-            <button onclick="openEnrollDrawer('Cumilla District Lab')"
-              class="mt-4 w-full py-2 rounded-xl bg-brand-subtle text-brand-forest text-xs font-bold hover:bg-brand-forest hover:text-white transition">
-              Visit Lab &rarr;
-            </button>
-          </div>
-        </div>
-
-        <!-- 5. Chattogram Campus -->
-        <div
-          class="district-item rounded-2xl bg-white border border-slate-200 hover:border-brand-emerald/60 transition card-hover overflow-hidden group flex flex-col justify-between"
-          data-name="chattogram chittagong ctg">
-          <a href="https://www.google.com/maps/place/e-Learning+%26+Earning+Limited/@22.3344393,91.8095018,17z"
-            target="_blank" class="block relative h-36 bg-slate-100 overflow-hidden group/map"
-            title="Click to open Chattogram Campus location in Google Maps">
-            <img src="assets/maps/chattogram.webp"
-              onerror="this.src='https://erp-back.e-laeltd.com/storage/images/branches/chittagong-1791106741.webp'"
+        <!-- Branch Card: Chattogram -->
+        <div class="branch-card district-item rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 transition-all duration-300 card-hover overflow-hidden group flex flex-row items-stretch shadow-xs hover:shadow-md min-h-[175px] sm:min-h-[185px]"
+          data-id="19"
+          data-name="chattogram"
+          data-division="chattogram"
+          data-search="chattogram chattogram rf johura tower (lift-5), sheikh mujib road, double mooring, agrabad, chattogram 01332852610 - 01332852611 chattogram.elel@gmail.com">
+          
+          <!-- Left: Map Thumbnail (Clean with no active badge) -->
+          <a href="https://www.google.com/maps/search/Chattogram+e-learning+and+earning+limited" target="_blank" rel="noopener noreferrer" class="block relative w-[46%] sm:w-[46%] md:w-[48%] min-w-[145px] shrink-0 bg-slate-100 overflow-hidden group/map" title="Google Maps-এ Chattogram ক্যাম্পাসের লোকেশন দেখুন">
+            <img src="https://erp-back.e-laeltd.com/storage/images/branches/chittagong-1791106741.webp"
+              onerror="this.src='https://erp-back.e-laeltd.com/storage/images/branches/bogura-1791088939.webp'; this.onerror=null;"
               alt="Chattogram Campus Map"
-              class="w-full h-full object-cover group-hover/map:scale-105 transition-transform duration-300">
-            <div
-              class="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent pointer-events-none">
-            </div>
-            <span
-              class="absolute top-2.5 left-2.5 text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-white/95 text-brand-forest shadow-sm backdrop-blur-sm">
-              Active Lab
-            </span>
-            <span
-              class="absolute bottom-2 right-2 text-[10px] font-semibold text-white/90 bg-black/60 px-2 py-0.5 rounded backdrop-blur-sm flex items-center gap-1 group-hover/map:bg-brand-forest transition">
-              <i data-lucide="map-pin" class="w-2.5 h-2.5 text-brand-emerald"></i>
-              <span>Google Maps &rarr;</span>
-            </span>
+              loading="lazy"
+              class="w-full h-full object-cover group-hover/map:scale-105 transition-transform duration-500">
           </a>
-          <div class="p-4 flex-1 flex flex-col justify-between">
+
+          <!-- Right: Content & Action Details (Full width text wrapping, no division pill badge) -->
+          <div class="p-2.5 sm:p-3 md:p-3.5 flex-1 min-w-0 flex flex-col justify-between">
             <div>
-              <h3 class="text-base font-black text-slate-900">Chattogram Campus</h3>
-              <p class="text-sm text-slate-600 mt-1.5 flex items-start gap-1.5">
-                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-emerald flex-shrink-0 mt-0.5"></i>
-                <span>RF Johura Tower (Lift-5), Sheikh Mujib Road, Double Mooring, Agrabad, Chattogram</span>
+              <div class="mb-1.5">
+                <a href="branch-gazipur.html" class="block group/title">
+                  <h3 class="text-sm sm:text-base font-black text-slate-900 tracking-tight group-hover:text-brand-forest group-hover/title:text-brand-forest group-hover/title:underline transition-colors truncate">
+                  Chattogram Campus
+                  </h3>
+                </a>
+              </div>
+
+              <!-- Address (Wrapped naturally across full width without dead space) -->
+              <p class="text-[13px] sm:text-[11.5px] text-slate-600 leading-snug flex items-start gap-1.5 mb-2.5 break-words" title="RF Johura Tower (Lift-5), Sheikh Mujib Road, Double Mooring, Agrabad, Chattogram">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-emerald shrink-0 mt-0.5"></i>
+                <span class="break-words line-clamp-3 leading-snug">RF Johura Tower (Lift-5), Sheikh Mujib Road, Double Mooring, Agrabad, Chattogram</span>
               </p>
-              <div class="mt-3 space-y-1 text-xs text-slate-600">
+
+              <!-- Phone & Email Info -->
+              <div class="space-y-1 text-[11px] sm:text-[11.5px] text-slate-600 pt-2 border-t border-slate-100">
                 <div class="flex items-center gap-1.5">
-                  <i data-lucide="phone" class="w-3.5 h-3.5 text-brand-emerald"></i>
-                  <span><strong>01791-111890</strong></span>
+                  <i data-lucide="phone" class="w-3.5 h-3.5 text-brand-emerald shrink-0"></i>
+                  <a href="tel:01332852610" class="font-bold text-slate-800 hover:text-brand-forest transition truncate" title="কল করতে ক্লিক করুন">
+                    01332852610 - 01332852611
+                  </a>
                 </div>
                 <div class="flex items-center gap-1.5">
-                  <i data-lucide="mail" class="w-3.5 h-3.5 text-brand-emerald"></i>
-                  <span>chattogram@e-laeltd.com</span>
+                  <i data-lucide="mail" class="w-3.5 h-3.5 text-brand-emerald shrink-0"></i>
+                  <a href="mailto:chattogram.elel@gmail.com" class="text-slate-500 hover:text-brand-forest transition truncate text-[10.5px] sm:text-[11px]" title="ইমেইল পাঠাতে ক্লিক করুন">
+                    chattogram.elel@gmail.com
+                  </a>
                 </div>
               </div>
             </div>
-            <button onclick="openEnrollDrawer('Chattogram District Lab')"
-              class="mt-4 w-full py-2 rounded-xl bg-brand-subtle text-brand-forest text-xs font-bold hover:bg-brand-forest hover:text-white transition">
-              Visit Lab &rarr;
-            </button>
+
+            <!-- Branch Page Link & Map Route Buttons -->
+            <div class="mt-2.5 pt-2 border-t border-slate-100 flex items-center gap-1.5">
+              <a href="branch-gazipur.html"
+                class="flex-1 py-1.5 px-2 rounded-xl bg-brand-forest hover:bg-emerald-900 text-white text-[11px] sm:text-xs font-bold transition-all duration-200 flex items-center justify-center gap-1 text-center shadow-xs" title="ক্যাম্পাসের বিস্তারিত পেজ দেখুন">
+                <span>ক্যাম্পাস পেজ</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-emerald-300"></i>
+              </a>
+              <a href="https://www.google.com/maps/search/Chattogram+e-learning+and+earning+limited" target="_blank" rel="noopener noreferrer"
+                class="py-1.5 px-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-[11px] sm:text-xs font-bold transition-all duration-200 flex items-center justify-center gap-1 border border-slate-200/80 active:scale-95 text-center shrink-0" title="গুগল ম্যাপ লোকেশন">
+                <i data-lucide="navigation" class="w-3 h-3 text-emerald-600"></i>
+                <span>ম্যাপ</span>
+              </a>
+            </div>
+
           </div>
         </div>
 
-        <!-- 6. Rangpur Campus -->
-        <div
-          class="district-item rounded-2xl bg-white border border-slate-200 hover:border-brand-emerald/60 transition card-hover overflow-hidden group flex flex-col justify-between"
-          data-name="rangpur">
-          <a href="https://www.google.com/maps/place/E-Learning+%26+Earning+LTD,+Rangpur/@25.7171641,89.2641826,13z"
-            target="_blank" class="block relative h-36 bg-slate-100 overflow-hidden group/map"
-            title="Click to open Rangpur Campus location in Google Maps">
-            <img src="assets/maps/rangpur.webp"
-              onerror="this.src='https://erp-back.e-laeltd.com/storage/images/branches/rangpur-1791106010.webp'"
-              alt="Rangpur Campus Map"
-              class="w-full h-full object-cover group-hover/map:scale-105 transition-transform duration-300">
-            <div
-              class="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent pointer-events-none">
-            </div>
-            <span
-              class="absolute top-2.5 left-2.5 text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-white/95 text-brand-forest shadow-sm backdrop-blur-sm">
-              Active Lab
-            </span>
-            <span
-              class="absolute bottom-2 right-2 text-[10px] font-semibold text-white/90 bg-black/60 px-2 py-0.5 rounded backdrop-blur-sm flex items-center gap-1 group-hover/map:bg-brand-forest transition">
-              <i data-lucide="map-pin" class="w-2.5 h-2.5 text-brand-emerald"></i>
-              <span>Google Maps &rarr;</span>
-            </span>
+        <!-- Branch Card: Rajshahi -->
+        <div class="branch-card district-item rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 transition-all duration-300 card-hover overflow-hidden group flex flex-row items-stretch shadow-xs hover:shadow-md min-h-[175px] sm:min-h-[185px]"
+          data-id="37"
+          data-name="rajshahi"
+          data-division="rajshahi"
+          data-search="rajshahi rajshahi house no- 435 era complex (3rd floor), pubali bank bhabon, vodra mor,  boalia, rajshahi +8801842846939 rajshahi.elel@gmail.com">
+          
+          <!-- Left: Map Thumbnail (Clean with no active badge) -->
+          <a href="https://www.google.com/maps/search/Rajshahi+e-learning+and+earning+limited" target="_blank" rel="noopener noreferrer" class="block relative w-[46%] sm:w-[46%] md:w-[48%] min-w-[145px] shrink-0 bg-slate-100 overflow-hidden group/map" title="Google Maps-এ Rajshahi ক্যাম্পাসের লোকেশন দেখুন">
+            <img src="https://erp-back.e-laeltd.com/storage/images/branches/rajshahi-1791112207.webp"
+              onerror="this.src='https://erp-back.e-laeltd.com/storage/images/branches/bogura-1791088939.webp'; this.onerror=null;"
+              alt="Rajshahi Campus Map"
+              loading="lazy"
+              class="w-full h-full object-cover group-hover/map:scale-105 transition-transform duration-500">
           </a>
-          <div class="p-4 flex-1 flex flex-col justify-between">
+
+          <!-- Right: Content & Action Details (Full width text wrapping, no division pill badge) -->
+          <div class="p-2.5 sm:p-3 md:p-3.5 flex-1 min-w-0 flex flex-col justify-between">
             <div>
-              <h3 class="text-base font-black text-slate-900">Rangpur Campus</h3>
-              <p class="text-sm text-slate-600 mt-1.5 flex items-start gap-1.5">
-                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-emerald flex-shrink-0 mt-0.5"></i>
-                <span>Mobarak Complex Bhaban (2nd Floor), Shaheed Abu Said Chattar, Kurigram Road, Rangpur</span>
+              <div class="mb-1.5">
+                <a href="branch-gazipur.html" class="block group/title">
+                  <h3 class="text-sm sm:text-base font-black text-slate-900 tracking-tight group-hover:text-brand-forest group-hover/title:text-brand-forest group-hover/title:underline transition-colors truncate">
+                  Rajshahi Campus
+                  </h3>
+                </a>
+              </div>
+
+              <!-- Address (Wrapped naturally across full width without dead space) -->
+              <p class="text-[13px] sm:text-[11.5px] text-slate-600 leading-snug flex items-start gap-1.5 mb-2.5 break-words" title="House No- 435 Era Complex (3rd Floor), Pubali Bank Bhabon, Vodra Mor,  Boalia, Rajshahi">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-emerald shrink-0 mt-0.5"></i>
+                <span class="break-words line-clamp-3 leading-snug">House No- 435 Era Complex (3rd Floor), Pubali Bank Bhabon, Vodra Mor,  Boalia, Rajshahi</span>
               </p>
-              <div class="mt-3 space-y-1 text-xs text-slate-600">
+
+              <!-- Phone & Email Info -->
+              <div class="space-y-1 text-[11px] sm:text-[11.5px] text-slate-600 pt-2 border-t border-slate-100">
                 <div class="flex items-center gap-1.5">
-                  <i data-lucide="phone" class="w-3.5 h-3.5 text-brand-emerald"></i>
-                  <span><strong>01332-852786</strong></span>
+                  <i data-lucide="phone" class="w-3.5 h-3.5 text-brand-emerald shrink-0"></i>
+                  <a href="tel:+8801842846939" class="font-bold text-slate-800 hover:text-brand-forest transition truncate" title="কল করতে ক্লিক করুন">
+                    +8801842846939
+                  </a>
                 </div>
                 <div class="flex items-center gap-1.5">
-                  <i data-lucide="mail" class="w-3.5 h-3.5 text-brand-emerald"></i>
-                  <span>rangpur@e-laeltd.com</span>
+                  <i data-lucide="mail" class="w-3.5 h-3.5 text-brand-emerald shrink-0"></i>
+                  <a href="mailto:rajshahi.elel@gmail.com" class="text-slate-500 hover:text-brand-forest transition truncate text-[10.5px] sm:text-[11px]" title="ইমেইল পাঠাতে ক্লিক করুন">
+                    rajshahi.elel@gmail.com
+                  </a>
                 </div>
               </div>
             </div>
-            <button onclick="openEnrollDrawer('Rangpur District Lab')"
-              class="mt-4 w-full py-2 rounded-xl bg-brand-subtle text-brand-forest text-xs font-bold hover:bg-brand-forest hover:text-white transition">
-              Visit Lab &rarr;
-            </button>
+
+            <!-- Branch Page Link & Map Route Buttons -->
+            <div class="mt-2.5 pt-2 border-t border-slate-100 flex items-center gap-1.5">
+              <a href="branch-gazipur.html"
+                class="flex-1 py-1.5 px-2 rounded-xl bg-brand-forest hover:bg-emerald-900 text-white text-[11px] sm:text-xs font-bold transition-all duration-200 flex items-center justify-center gap-1 text-center shadow-xs" title="ক্যাম্পাসের বিস্তারিত পেজ দেখুন">
+                <span>ক্যাম্পাস পেজ</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-emerald-300"></i>
+              </a>
+              <a href="https://www.google.com/maps/search/Rajshahi+e-learning+and+earning+limited" target="_blank" rel="noopener noreferrer"
+                class="py-1.5 px-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-[11px] sm:text-xs font-bold transition-all duration-200 flex items-center justify-center gap-1 border border-slate-200/80 active:scale-95 text-center shrink-0" title="গুগল ম্যাপ লোকেশন">
+                <i data-lucide="navigation" class="w-3 h-3 text-emerald-600"></i>
+                <span>ম্যাপ</span>
+              </a>
+            </div>
+
           </div>
         </div>
 
-        <!-- 7. Khulna Campus -->
-        <div
-          class="district-item rounded-2xl bg-white border border-slate-200 hover:border-brand-emerald/60 transition card-hover overflow-hidden group flex flex-col justify-between"
-          data-name="khulna">
-          <a href="https://www.google.com/maps/place/e-Learning+%26+Earning+Ltd.,+Khulna/@22.9005813,89.4986251,15z"
-            target="_blank" class="block relative h-36 bg-slate-100 overflow-hidden group/map"
-            title="Click to open Khulna Campus location in Google Maps">
-            <img src="assets/maps/khulna.webp"
-              onerror="this.src='https://erp-back.e-laeltd.com/storage/images/branches/khulna-1791106515.webp'"
+        <!-- Branch Card: Khulna -->
+        <div class="branch-card district-item rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 transition-all duration-300 card-hover overflow-hidden group flex flex-row items-stretch shadow-xs hover:shadow-md min-h-[175px] sm:min-h-[185px]"
+          data-id="47"
+          data-name="khulna"
+          data-division="khulna"
+          data-search="khulna khulna it training and incubation center,  road no-6, kuet, yogipole, dighalia, khulna 01332852685 - 01332852686 khulna.elel@gmail.com">
+          
+          <!-- Left: Map Thumbnail (Clean with no active badge) -->
+          <a href="https://www.google.com/maps/search/Khulna+e-learning+and+earning+limited" target="_blank" rel="noopener noreferrer" class="block relative w-[46%] sm:w-[46%] md:w-[48%] min-w-[145px] shrink-0 bg-slate-100 overflow-hidden group/map" title="Google Maps-এ Khulna ক্যাম্পাসের লোকেশন দেখুন">
+            <img src="https://erp-back.e-laeltd.com/storage/images/branches/khulna-1791106515.webp"
+              onerror="this.src='https://erp-back.e-laeltd.com/storage/images/branches/bogura-1791088939.webp'; this.onerror=null;"
               alt="Khulna Campus Map"
-              class="w-full h-full object-cover group-hover/map:scale-105 transition-transform duration-300">
-            <div
-              class="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent pointer-events-none">
-            </div>
-            <span
-              class="absolute top-2.5 left-2.5 text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-white/95 text-brand-forest shadow-sm backdrop-blur-sm">
-              Active Lab
-            </span>
-            <span
-              class="absolute bottom-2 right-2 text-[10px] font-semibold text-white/90 bg-black/60 px-2 py-0.5 rounded backdrop-blur-sm flex items-center gap-1 group-hover/map:bg-brand-forest transition">
-              <i data-lucide="map-pin" class="w-2.5 h-2.5 text-brand-emerald"></i>
-              <span>Google Maps &rarr;</span>
-            </span>
+              loading="lazy"
+              class="w-full h-full object-cover group-hover/map:scale-105 transition-transform duration-500">
           </a>
-          <div class="p-4 flex-1 flex flex-col justify-between">
+
+          <!-- Right: Content & Action Details (Full width text wrapping, no division pill badge) -->
+          <div class="p-2.5 sm:p-3 md:p-3.5 flex-1 min-w-0 flex flex-col justify-between">
             <div>
-              <h3 class="text-base font-black text-slate-900">Khulna Campus</h3>
-              <p class="text-sm text-slate-600 mt-1.5 flex items-start gap-1.5">
-                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-emerald flex-shrink-0 mt-0.5"></i>
-                <span>IT Training &amp; Incubation Center, Road No-6, KUET, Yogipole, Dighalia, Khulna</span>
+              <div class="mb-1.5">
+                <a href="branch-gazipur.html" class="block group/title">
+                  <h3 class="text-sm sm:text-base font-black text-slate-900 tracking-tight group-hover:text-brand-forest group-hover/title:text-brand-forest group-hover/title:underline transition-colors truncate">
+                  Khulna Campus
+                  </h3>
+                </a>
+              </div>
+
+              <!-- Address (Wrapped naturally across full width without dead space) -->
+              <p class="text-[13px] sm:text-[11.5px] text-slate-600 leading-snug flex items-start gap-1.5 mb-2.5 break-words" title="IT Training and Incubation Center,  Road No-6, KUET, Yogipole, Dighalia, Khulna">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-emerald shrink-0 mt-0.5"></i>
+                <span class="break-words line-clamp-3 leading-snug">IT Training and Incubation Center,  Road No-6, KUET, Yogipole, Dighalia, Khulna</span>
               </p>
-              <div class="mt-3 space-y-1 text-xs text-slate-600">
+
+              <!-- Phone & Email Info -->
+              <div class="space-y-1 text-[11px] sm:text-[11.5px] text-slate-600 pt-2 border-t border-slate-100">
                 <div class="flex items-center gap-1.5">
-                  <i data-lucide="phone" class="w-3.5 h-3.5 text-brand-emerald"></i>
-                  <span><strong>01791-090477</strong></span>
+                  <i data-lucide="phone" class="w-3.5 h-3.5 text-brand-emerald shrink-0"></i>
+                  <a href="tel:01332852685" class="font-bold text-slate-800 hover:text-brand-forest transition truncate" title="কল করতে ক্লিক করুন">
+                    01332852685 - 01332852686
+                  </a>
                 </div>
                 <div class="flex items-center gap-1.5">
-                  <i data-lucide="mail" class="w-3.5 h-3.5 text-brand-emerald"></i>
-                  <span>khulna@e-laeltd.com</span>
+                  <i data-lucide="mail" class="w-3.5 h-3.5 text-brand-emerald shrink-0"></i>
+                  <a href="mailto:khulna.elel@gmail.com" class="text-slate-500 hover:text-brand-forest transition truncate text-[10.5px] sm:text-[11px]" title="ইমেইল পাঠাতে ক্লিক করুন">
+                    khulna.elel@gmail.com
+                  </a>
                 </div>
               </div>
             </div>
-            <button onclick="openEnrollDrawer('Khulna District Lab')"
-              class="mt-4 w-full py-2 rounded-xl bg-brand-subtle text-brand-forest text-xs font-bold hover:bg-brand-forest hover:text-white transition">
-              Visit Lab &rarr;
-            </button>
+
+            <!-- Branch Page Link & Map Route Buttons -->
+            <div class="mt-2.5 pt-2 border-t border-slate-100 flex items-center gap-1.5">
+              <a href="branch-gazipur.html"
+                class="flex-1 py-1.5 px-2 rounded-xl bg-brand-forest hover:bg-emerald-900 text-white text-[11px] sm:text-xs font-bold transition-all duration-200 flex items-center justify-center gap-1 text-center shadow-xs" title="ক্যাম্পাসের বিস্তারিত পেজ দেখুন">
+                <span>ক্যাম্পাস পেজ</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-emerald-300"></i>
+              </a>
+              <a href="https://www.google.com/maps/search/Khulna+e-learning+and+earning+limited" target="_blank" rel="noopener noreferrer"
+                class="py-1.5 px-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-[11px] sm:text-xs font-bold transition-all duration-200 flex items-center justify-center gap-1 border border-slate-200/80 active:scale-95 text-center shrink-0" title="গুগল ম্যাপ লোকেশন">
+                <i data-lucide="navigation" class="w-3 h-3 text-emerald-600"></i>
+                <span>ম্যাপ</span>
+              </a>
+            </div>
+
           </div>
         </div>
 
-        <!-- 8. Dhaka Central Campus (HQ) -->
-        <div
-          class="district-item rounded-2xl bg-white border border-brand-emerald/40 hover:border-brand-emerald transition card-hover overflow-hidden group flex flex-col justify-between"
-          data-name="dhaka mirpur uttara motijheel kallyanpur">
-          <a href="https://www.google.com/maps/place/e-Learning+%26+Earning+Ltd./@23.7777018,90.3610806,17z"
-            target="_blank" class="block relative h-36 bg-slate-100 overflow-hidden group/map"
-            title="Click to open Dhaka Central Campus location in Google Maps">
-            <img src="assets/maps/dhaka.webp"
-              onerror="this.src='https://erp-back.e-laeltd.com/storage/images/branches/headoffice-1791092968.webp'"
-              alt="Dhaka Head Office Campus Map"
-              class="w-full h-full object-cover group-hover/map:scale-105 transition-transform duration-300">
-            <div
-              class="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent pointer-events-none">
-            </div>
-            <span
-              class="absolute top-2.5 left-2.5 text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-brand-gold text-white shadow-sm backdrop-blur-sm">
-              HQ Campus
-            </span>
-            <span
-              class="absolute bottom-2 right-2 text-[10px] font-semibold text-white/90 bg-black/60 px-2 py-0.5 rounded backdrop-blur-sm flex items-center gap-1 group-hover/map:bg-brand-forest transition">
-              <i data-lucide="map-pin" class="w-2.5 h-2.5 text-brand-emerald"></i>
-              <span>Google Maps &rarr;</span>
-            </span>
+        <!-- Branch Card: Sylhet -->
+        <div class="branch-card district-item rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 transition-all duration-300 card-hover overflow-hidden group flex flex-row items-stretch shadow-xs hover:shadow-md min-h-[175px] sm:min-h-[185px]"
+          data-id="65"
+          data-name="sylhet"
+          data-division="sylhet"
+          data-search="sylhet sylhet bholananda-uttaran technical training center, (1st - 2nd floor), chouhatta, sylhet sadar, sylhet 01550666700 - 01516531341 sylhet.elel2@gmail.com">
+          
+          <!-- Left: Map Thumbnail (Clean with no active badge) -->
+          <a href="https://www.google.com/maps/search/Sylhet+e-learning+and+earning+limited" target="_blank" rel="noopener noreferrer" class="block relative w-[46%] sm:w-[46%] md:w-[48%] min-w-[145px] shrink-0 bg-slate-100 overflow-hidden group/map" title="Google Maps-এ Sylhet ক্যাম্পাসের লোকেশন দেখুন">
+            <img src="https://erp-back.e-laeltd.com/storage/images/branches/sylhet-1791099167.webp"
+              onerror="this.src='https://erp-back.e-laeltd.com/storage/images/branches/bogura-1791088939.webp'; this.onerror=null;"
+              alt="Sylhet Campus Map"
+              loading="lazy"
+              class="w-full h-full object-cover group-hover/map:scale-105 transition-transform duration-500">
           </a>
-          <div class="p-4 flex-1 flex flex-col justify-between">
+
+          <!-- Right: Content & Action Details (Full width text wrapping, no division pill badge) -->
+          <div class="p-2.5 sm:p-3 md:p-3.5 flex-1 min-w-0 flex flex-col justify-between">
             <div>
-              <h3 class="text-base font-black text-slate-900">Dhaka Central Campus (HQ)</h3>
-              <p class="text-sm text-slate-600 mt-1.5 flex items-start gap-1.5">
-                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-emerald flex-shrink-0 mt-0.5"></i>
-                <span>Khaja IT Park (2nd - 6th Floor), 07 South Kallyanpur, Mirpur Road, Dhaka-1207</span>
+              <div class="mb-1.5">
+                <a href="branch-gazipur.html" class="block group/title">
+                  <h3 class="text-sm sm:text-base font-black text-slate-900 tracking-tight group-hover:text-brand-forest group-hover/title:text-brand-forest group-hover/title:underline transition-colors truncate">
+                  Sylhet Campus
+                  </h3>
+                </a>
+              </div>
+
+              <!-- Address (Wrapped naturally across full width without dead space) -->
+              <p class="text-[13px] sm:text-[11.5px] text-slate-600 leading-snug flex items-start gap-1.5 mb-2.5 break-words" title="Bholananda-Uttaran Technical Training Center, (1st - 2nd Floor), Chouhatta, Sylhet Sadar, Sylhet">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-emerald shrink-0 mt-0.5"></i>
+                <span class="break-words line-clamp-3 leading-snug">Bholananda-Uttaran Technical Training Center, (1st - 2nd Floor), Chouhatta, Sylhet Sadar, Sylhet</span>
               </p>
-              <div class="mt-3 space-y-1 text-xs text-slate-600">
+
+              <!-- Phone & Email Info -->
+              <div class="space-y-1 text-[11px] sm:text-[11.5px] text-slate-600 pt-2 border-t border-slate-100">
                 <div class="flex items-center gap-1.5">
-                  <i data-lucide="phone" class="w-3.5 h-3.5 text-brand-emerald"></i>
-                  <span><strong>01791-111890</strong></span>
+                  <i data-lucide="phone" class="w-3.5 h-3.5 text-brand-emerald shrink-0"></i>
+                  <a href="tel:01550666700" class="font-bold text-slate-800 hover:text-brand-forest transition truncate" title="কল করতে ক্লিক করুন">
+                    01550666700 - 01516531341
+                  </a>
                 </div>
                 <div class="flex items-center gap-1.5">
-                  <i data-lucide="mail" class="w-3.5 h-3.5 text-brand-emerald"></i>
-                  <span>info@e-laeltd.com</span>
+                  <i data-lucide="mail" class="w-3.5 h-3.5 text-brand-emerald shrink-0"></i>
+                  <a href="mailto:sylhet.elel2@gmail.com" class="text-slate-500 hover:text-brand-forest transition truncate text-[10.5px] sm:text-[11px]" title="ইমেইল পাঠাতে ক্লিক করুন">
+                    sylhet.elel2@gmail.com
+                  </a>
                 </div>
               </div>
             </div>
-            <button onclick="openEnrollDrawer('Dhaka Central Lab')"
-              class="mt-4 w-full py-2 rounded-xl bg-brand-forest text-white text-xs font-bold hover:bg-brand-dark transition">
-              Visit HQ &rarr;
-            </button>
+
+            <!-- Branch Page Link & Map Route Buttons -->
+            <div class="mt-2.5 pt-2 border-t border-slate-100 flex items-center gap-1.5">
+              <a href="branch-gazipur.html"
+                class="flex-1 py-1.5 px-2 rounded-xl bg-brand-forest hover:bg-emerald-900 text-white text-[11px] sm:text-xs font-bold transition-all duration-200 flex items-center justify-center gap-1 text-center shadow-xs" title="ক্যাম্পাসের বিস্তারিত পেজ দেখুন">
+                <span>ক্যাম্পাস পেজ</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-emerald-300"></i>
+              </a>
+              <a href="https://www.google.com/maps/search/Sylhet+e-learning+and+earning+limited" target="_blank" rel="noopener noreferrer"
+                class="py-1.5 px-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-[11px] sm:text-xs font-bold transition-all duration-200 flex items-center justify-center gap-1 border border-slate-200/80 active:scale-95 text-center shrink-0" title="গুগল ম্যাপ লোকেশন">
+                <i data-lucide="navigation" class="w-3 h-3 text-emerald-600"></i>
+                <span>ম্যাপ</span>
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Branch Card: Barishal -->
+        <div class="branch-card district-item rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 transition-all duration-300 card-hover overflow-hidden group flex flex-row items-stretch shadow-xs hover:shadow-md min-h-[175px] sm:min-h-[185px]"
+          data-id="61"
+          data-name="barishal"
+          data-division="barishal"
+          data-search="barishal barishal holding no- 1448 (3rd floor), sagardari main road (near dost pamp), ward no-24, notun kafra bari, barishal sadar, barishal 01332852765 - 01332852766 barishal.elel@gmail.com">
+          
+          <!-- Left: Map Thumbnail (Clean with no active badge) -->
+          <a href="https://www.google.com/maps/search/Barishal+e-learning+and+earning+limited" target="_blank" rel="noopener noreferrer" class="block relative w-[46%] sm:w-[46%] md:w-[48%] min-w-[145px] shrink-0 bg-slate-100 overflow-hidden group/map" title="Google Maps-এ Barishal ক্যাম্পাসের লোকেশন দেখুন">
+            <img src="https://erp-back.e-laeltd.com/storage/images/branches/barisal-1791106647.webp"
+              onerror="this.src='https://erp-back.e-laeltd.com/storage/images/branches/bogura-1791088939.webp'; this.onerror=null;"
+              alt="Barishal Campus Map"
+              loading="lazy"
+              class="w-full h-full object-cover group-hover/map:scale-105 transition-transform duration-500">
+          </a>
+
+          <!-- Right: Content & Action Details (Full width text wrapping, no division pill badge) -->
+          <div class="p-2.5 sm:p-3 md:p-3.5 flex-1 min-w-0 flex flex-col justify-between">
+            <div>
+              <div class="mb-1.5">
+                <a href="branch-gazipur.html" class="block group/title">
+                  <h3 class="text-sm sm:text-base font-black text-slate-900 tracking-tight group-hover:text-brand-forest group-hover/title:text-brand-forest group-hover/title:underline transition-colors truncate">
+                  Barishal Campus
+                  </h3>
+                </a>
+              </div>
+
+              <!-- Address (Wrapped naturally across full width without dead space) -->
+              <p class="text-[13px] sm:text-[11.5px] text-slate-600 leading-snug flex items-start gap-1.5 mb-2.5 break-words" title="Holding No- 1448 (3rd Floor), Sagardari Main Road (Near Dost Pamp), Ward No-24, Notun Kafra Bari, Barishal Sadar, Barishal">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-emerald shrink-0 mt-0.5"></i>
+                <span class="break-words line-clamp-3 leading-snug">Holding No- 1448 (3rd Floor), Sagardari Main Road (Near Dost Pamp), Ward No-24, Notun Kafra Bari, Barishal Sadar, Barishal</span>
+              </p>
+
+              <!-- Phone & Email Info -->
+              <div class="space-y-1 text-[11px] sm:text-[11.5px] text-slate-600 pt-2 border-t border-slate-100">
+                <div class="flex items-center gap-1.5">
+                  <i data-lucide="phone" class="w-3.5 h-3.5 text-brand-emerald shrink-0"></i>
+                  <a href="tel:01332852765" class="font-bold text-slate-800 hover:text-brand-forest transition truncate" title="কল করতে ক্লিক করুন">
+                    01332852765 - 01332852766
+                  </a>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <i data-lucide="mail" class="w-3.5 h-3.5 text-brand-emerald shrink-0"></i>
+                  <a href="mailto:barishal.elel@gmail.com" class="text-slate-500 hover:text-brand-forest transition truncate text-[10.5px] sm:text-[11px]" title="ইমেইল পাঠাতে ক্লিক করুন">
+                    barishal.elel@gmail.com
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Branch Page Link & Map Route Buttons -->
+            <div class="mt-2.5 pt-2 border-t border-slate-100 flex items-center gap-1.5">
+              <a href="branch-gazipur.html"
+                class="flex-1 py-1.5 px-2 rounded-xl bg-brand-forest hover:bg-emerald-900 text-white text-[11px] sm:text-xs font-bold transition-all duration-200 flex items-center justify-center gap-1 text-center shadow-xs" title="ক্যাম্পাসের বিস্তারিত পেজ দেখুন">
+                <span>ক্যাম্পাস পেজ</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-emerald-300"></i>
+              </a>
+              <a href="https://www.google.com/maps/search/Barishal+e-learning+and+earning+limited" target="_blank" rel="noopener noreferrer"
+                class="py-1.5 px-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-[11px] sm:text-xs font-bold transition-all duration-200 flex items-center justify-center gap-1 border border-slate-200/80 active:scale-95 text-center shrink-0" title="গুগল ম্যাপ লোকেশন">
+                <i data-lucide="navigation" class="w-3 h-3 text-emerald-600"></i>
+                <span>ম্যাপ</span>
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Branch Card: Rangpur -->
+        <div class="branch-card district-item rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 transition-all duration-300 card-hover overflow-hidden group flex flex-row items-stretch shadow-xs hover:shadow-md min-h-[175px] sm:min-h-[185px]"
+          data-id="55"
+          data-name="rangpur"
+          data-division="rangpur"
+          data-search="rangpur rangpur mobarak complex bhaban (2nd floor), shaheed abu said chattar, kurigram road, rangpur 01332852730 - 01332852731 rangpurel.1@gmail.com">
+          
+          <!-- Left: Map Thumbnail (Clean with no active badge) -->
+          <a href="https://www.google.com/maps/search/Rangpur+e-learning+and+earning+limited" target="_blank" rel="noopener noreferrer" class="block relative w-[46%] sm:w-[46%] md:w-[48%] min-w-[145px] shrink-0 bg-slate-100 overflow-hidden group/map" title="Google Maps-এ Rangpur ক্যাম্পাসের লোকেশন দেখুন">
+            <img src="https://erp-back.e-laeltd.com/storage/images/branches/rangpur-1791106010.webp"
+              onerror="this.src='https://erp-back.e-laeltd.com/storage/images/branches/bogura-1791088939.webp'; this.onerror=null;"
+              alt="Rangpur Campus Map"
+              loading="lazy"
+              class="w-full h-full object-cover group-hover/map:scale-105 transition-transform duration-500">
+          </a>
+
+          <!-- Right: Content & Action Details (Full width text wrapping, no division pill badge) -->
+          <div class="p-2.5 sm:p-3 md:p-3.5 flex-1 min-w-0 flex flex-col justify-between">
+            <div>
+              <div class="mb-1.5">
+                <a href="branch-gazipur.html" class="block group/title">
+                  <h3 class="text-sm sm:text-base font-black text-slate-900 tracking-tight group-hover:text-brand-forest group-hover/title:text-brand-forest group-hover/title:underline transition-colors truncate">
+                  Rangpur Campus
+                  </h3>
+                </a>
+              </div>
+
+              <!-- Address (Wrapped naturally across full width without dead space) -->
+              <p class="text-[13px] sm:text-[11.5px] text-slate-600 leading-snug flex items-start gap-1.5 mb-2.5 break-words" title="Mobarak Complex Bhaban (2nd Floor), Shaheed Abu Said Chattar, Kurigram Road, Rangpur">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-emerald shrink-0 mt-0.5"></i>
+                <span class="break-words line-clamp-3 leading-snug">Mobarak Complex Bhaban (2nd Floor), Shaheed Abu Said Chattar, Kurigram Road, Rangpur</span>
+              </p>
+
+              <!-- Phone & Email Info -->
+              <div class="space-y-1 text-[11px] sm:text-[11.5px] text-slate-600 pt-2 border-t border-slate-100">
+                <div class="flex items-center gap-1.5">
+                  <i data-lucide="phone" class="w-3.5 h-3.5 text-brand-emerald shrink-0"></i>
+                  <a href="tel:01332852730" class="font-bold text-slate-800 hover:text-brand-forest transition truncate" title="কল করতে ক্লিক করুন">
+                    01332852730 - 01332852731
+                  </a>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <i data-lucide="mail" class="w-3.5 h-3.5 text-brand-emerald shrink-0"></i>
+                  <a href="mailto:rangpurel.1@gmail.com" class="text-slate-500 hover:text-brand-forest transition truncate text-[10.5px] sm:text-[11px]" title="ইমেইল পাঠাতে ক্লিক করুন">
+                    rangpurel.1@gmail.com
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Branch Page Link & Map Route Buttons -->
+            <div class="mt-2.5 pt-2 border-t border-slate-100 flex items-center gap-1.5">
+              <a href="branch-gazipur.html"
+                class="flex-1 py-1.5 px-2 rounded-xl bg-brand-forest hover:bg-emerald-900 text-white text-[11px] sm:text-xs font-bold transition-all duration-200 flex items-center justify-center gap-1 text-center shadow-xs" title="ক্যাম্পাসের বিস্তারিত পেজ দেখুন">
+                <span>ক্যাম্পাস পেজ</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-emerald-300"></i>
+              </a>
+              <a href="https://www.google.com/maps/search/Rangpur+e-learning+and+earning+limited" target="_blank" rel="noopener noreferrer"
+                class="py-1.5 px-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-[11px] sm:text-xs font-bold transition-all duration-200 flex items-center justify-center gap-1 border border-slate-200/80 active:scale-95 text-center shrink-0" title="গুগল ম্যাপ লোকেশন">
+                <i data-lucide="navigation" class="w-3 h-3 text-emerald-600"></i>
+                <span>ম্যাপ</span>
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Branch Card: Mymensingh -->
+        <div class="branch-card district-item rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 transition-all duration-300 card-hover overflow-hidden group flex flex-row items-stretch shadow-xs hover:shadow-md min-h-[175px] sm:min-h-[185px]"
+          data-id="15"
+          data-name="mymensingh"
+          data-division="mymensingh"
+          data-search="mymensingh mymensingh house no. 23, sehra road, adjacent to purovi cinema hall, mymensingh 01332852595 - 01332852596 mymensingh.elel@gmail.com">
+          
+          <!-- Left: Map Thumbnail (Clean with no active badge) -->
+          <a href="https://www.google.com/maps/search/Mymensingh+e-learning+and+earning+limited" target="_blank" rel="noopener noreferrer" class="block relative w-[46%] sm:w-[46%] md:w-[48%] min-w-[145px] shrink-0 bg-slate-100 overflow-hidden group/map" title="Google Maps-এ Mymensingh ক্যাম্পাসের লোকেশন দেখুন">
+            <img src="https://erp-back.e-laeltd.com/storage/images/branches/mymensingh-1791097340.webp"
+              onerror="this.src='https://erp-back.e-laeltd.com/storage/images/branches/bogura-1791088939.webp'; this.onerror=null;"
+              alt="Mymensingh Campus Map"
+              loading="lazy"
+              class="w-full h-full object-cover group-hover/map:scale-105 transition-transform duration-500">
+          </a>
+
+          <!-- Right: Content & Action Details (Full width text wrapping, no division pill badge) -->
+          <div class="p-2.5 sm:p-3 md:p-3.5 flex-1 min-w-0 flex flex-col justify-between">
+            <div>
+              <div class="mb-1.5">
+                <a href="branch-gazipur.html" class="block group/title">
+                  <h3 class="text-sm sm:text-base font-black text-slate-900 tracking-tight group-hover:text-brand-forest group-hover/title:text-brand-forest group-hover/title:underline transition-colors truncate">
+                  Mymensingh Campus
+                  </h3>
+                </a>
+              </div>
+
+              <!-- Address (Wrapped naturally across full width without dead space) -->
+              <p class="text-[13px] sm:text-[11.5px] text-slate-600 leading-snug flex items-start gap-1.5 mb-2.5 break-words" title="House No. 23, Sehra Road, Adjacent to Purovi Cinema Hall, Mymensingh">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-emerald shrink-0 mt-0.5"></i>
+                <span class="break-words line-clamp-3 leading-snug">House No. 23, Sehra Road, Adjacent to Purovi Cinema Hall, Mymensingh</span>
+              </p>
+
+              <!-- Phone & Email Info -->
+              <div class="space-y-1 text-[11px] sm:text-[11.5px] text-slate-600 pt-2 border-t border-slate-100">
+                <div class="flex items-center gap-1.5">
+                  <i data-lucide="phone" class="w-3.5 h-3.5 text-brand-emerald shrink-0"></i>
+                  <a href="tel:01332852595" class="font-bold text-slate-800 hover:text-brand-forest transition truncate" title="কল করতে ক্লিক করুন">
+                    01332852595 - 01332852596
+                  </a>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <i data-lucide="mail" class="w-3.5 h-3.5 text-brand-emerald shrink-0"></i>
+                  <a href="mailto:mymensingh.elel@gmail.com" class="text-slate-500 hover:text-brand-forest transition truncate text-[10.5px] sm:text-[11px]" title="ইমেইল পাঠাতে ক্লিক করুন">
+                    mymensingh.elel@gmail.com
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Branch Page Link & Map Route Buttons -->
+            <div class="mt-2.5 pt-2 border-t border-slate-100 flex items-center gap-1.5">
+              <a href="branch-gazipur.html"
+                class="flex-1 py-1.5 px-2 rounded-xl bg-brand-forest hover:bg-emerald-900 text-white text-[11px] sm:text-xs font-bold transition-all duration-200 flex items-center justify-center gap-1 text-center shadow-xs" title="ক্যাম্পাসের বিস্তারিত পেজ দেখুন">
+                <span>ক্যাম্পাস পেজ</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-emerald-300"></i>
+              </a>
+              <a href="https://www.google.com/maps/search/Mymensingh+e-learning+and+earning+limited" target="_blank" rel="noopener noreferrer"
+                class="py-1.5 px-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-[11px] sm:text-xs font-bold transition-all duration-200 flex items-center justify-center gap-1 border border-slate-200/80 active:scale-95 text-center shrink-0" title="গুগল ম্যাপ লোকেশন">
+                <i data-lucide="navigation" class="w-3 h-3 text-emerald-600"></i>
+                <span>ম্যাপ</span>
+              </a>
+            </div>
+
           </div>
         </div>
 
@@ -2558,10 +2736,10 @@
       <!-- District Modal Trigger -->
       <div class="mt-8 text-center">
         <p class="text-sm text-slate-500">
-          Showing 8 of 64 districts.
-          <button onclick="openDistrictModal()" class="text-brand-emerald font-bold hover:underline">
+          Showing 8 Divisional Campuses (of 64 districts).
+          <a href="branch.html" class="text-brand-emerald font-bold hover:underline">
             Click here to view full directory for all 64 districts &rarr;
-          </button>
+          </a>
         </p>
       </div>
 
@@ -2841,7 +3019,7 @@
   <!-- ========================================================================= -->
   <!-- 9. MEET OUR EXPERT FACULTY & MASTER MENTORS (AUTHENTIC E-E-A-T DATA)       -->
   <!-- ========================================================================= -->
-  <section id="mentors-section" class="py-20 bg-white border-y border-slate-200">
+  <section id="mentors-section" class="py-20 bg-white border-y border-slate-200 overflow-x-clip">
     <div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
 
       <!-- Split Top Header: Practitioner Faculty (Redesigned per Reference) -->
@@ -3624,7 +3802,7 @@
           style="scrollbar-width: none; -ms-overflow-style: none;">
 
           <!-- CARD 1: Farhan Tanvir -->
-          <div class="w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-xs hover:shadow-2xl hover:border-emerald-500/50 hover:-translate-y-2 transition-all duration-300 p-6 flex flex-col justify-between group">
+          <div class="w-[84vw] max-w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-xs hover:shadow-2xl hover:border-emerald-500/50 hover:-translate-y-2 transition-all duration-300 p-6 flex flex-col justify-between group">
             <div>
               <!-- Author Header -->
               <div class="flex items-center justify-between mb-4">
@@ -3669,7 +3847,7 @@
           </div>
 
           <!-- CARD 2: সাদিয়া আফরোজ -->
-          <div class="w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-xs hover:shadow-2xl hover:border-emerald-500/50 hover:-translate-y-2 transition-all duration-300 p-6 flex flex-col justify-between group">
+          <div class="w-[84vw] max-w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-xs hover:shadow-2xl hover:border-emerald-500/50 hover:-translate-y-2 transition-all duration-300 p-6 flex flex-col justify-between group">
             <div>
               <div class="flex items-center justify-between mb-4">
                 <div class="flex items-center gap-3">
@@ -3710,7 +3888,7 @@
           </div>
 
           <!-- CARD 3: মাহমুদুল হাসান -->
-          <div class="w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-xs hover:shadow-2xl hover:border-emerald-500/50 hover:-translate-y-2 transition-all duration-300 p-6 flex flex-col justify-between group">
+          <div class="w-[84vw] max-w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-xs hover:shadow-2xl hover:border-emerald-500/50 hover:-translate-y-2 transition-all duration-300 p-6 flex flex-col justify-between group">
             <div>
               <div class="flex items-center justify-between mb-4">
                 <div class="flex items-center gap-3">
@@ -3751,7 +3929,7 @@
           </div>
 
           <!-- CARD 4: নিশাত তাসনিম -->
-          <div class="w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-xs hover:shadow-2xl hover:border-emerald-500/50 hover:-translate-y-2 transition-all duration-300 p-6 flex flex-col justify-between group">
+          <div class="w-[84vw] max-w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-xs hover:shadow-2xl hover:border-emerald-500/50 hover:-translate-y-2 transition-all duration-300 p-6 flex flex-col justify-between group">
             <div>
               <div class="flex items-center justify-between mb-4">
                 <div class="flex items-center gap-3">
@@ -3792,7 +3970,7 @@
           </div>
 
           <!-- CARD 5: রাকিবুল ইসলাম -->
-          <div class="w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-xs hover:shadow-2xl hover:border-emerald-500/50 hover:-translate-y-2 transition-all duration-300 p-6 flex flex-col justify-between group">
+          <div class="w-[84vw] max-w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-xs hover:shadow-2xl hover:border-emerald-500/50 hover:-translate-y-2 transition-all duration-300 p-6 flex flex-col justify-between group">
             <div>
               <div class="flex items-center justify-between mb-4">
                 <div class="flex items-center gap-3">
@@ -3833,7 +4011,7 @@
           </div>
 
           <!-- CARD 6: অনন্যা চৌধুরী -->
-          <div class="w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-xs hover:shadow-2xl hover:border-emerald-500/50 hover:-translate-y-2 transition-all duration-300 p-6 flex flex-col justify-between group">
+          <div class="w-[84vw] max-w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-xs hover:shadow-2xl hover:border-emerald-500/50 hover:-translate-y-2 transition-all duration-300 p-6 flex flex-col justify-between group">
             <div>
               <div class="flex items-center justify-between mb-4">
                 <div class="flex items-center gap-3">
@@ -3875,7 +4053,7 @@
 
           <!-- ==================== DUPLICATE SET FOR INFINITE SEAMLESS LOOP ==================== -->
           <!-- DUPLICATE CARD 1 -->
-          <div class="w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-xs hover:shadow-2xl hover:border-emerald-500/50 hover:-translate-y-2 transition-all duration-300 p-6 flex flex-col justify-between group">
+          <div class="w-[84vw] max-w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-xs hover:shadow-2xl hover:border-emerald-500/50 hover:-translate-y-2 transition-all duration-300 p-6 flex flex-col justify-between group">
             <div>
               <div class="flex items-center justify-between mb-4">
                 <div class="flex items-center gap-3">
@@ -3913,7 +4091,7 @@
           </div>
 
           <!-- DUPLICATE CARD 2 -->
-          <div class="w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-xs hover:shadow-2xl hover:border-emerald-500/50 hover:-translate-y-2 transition-all duration-300 p-6 flex flex-col justify-between group">
+          <div class="w-[84vw] max-w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-xs hover:shadow-2xl hover:border-emerald-500/50 hover:-translate-y-2 transition-all duration-300 p-6 flex flex-col justify-between group">
             <div>
               <div class="flex items-center justify-between mb-4">
                 <div class="flex items-center gap-3">
@@ -3951,7 +4129,7 @@
           </div>
 
           <!-- DUPLICATE CARD 3 -->
-          <div class="w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-xs hover:shadow-2xl hover:border-emerald-500/50 hover:-translate-y-2 transition-all duration-300 p-6 flex flex-col justify-between group">
+          <div class="w-[84vw] max-w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-xs hover:shadow-2xl hover:border-emerald-500/50 hover:-translate-y-2 transition-all duration-300 p-6 flex flex-col justify-between group">
             <div>
               <div class="flex items-center justify-between mb-4">
                 <div class="flex items-center gap-3">
@@ -4103,7 +4281,7 @@
           style="scrollbar-width: none; -ms-overflow-style: none;">
 
           <!-- Card: Rupali Bangladesh -->
-          <div class="w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
+          <div class="w-[84vw] max-w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
             <a href="https://www.rupalibangladesh.com/national-news/134040" target="_blank" rel="nofollow noopener noreferrer" class="block flex-1 flex flex-col justify-between">
               <div>
                 <!-- Top Image -->
@@ -4161,7 +4339,7 @@
             </a>
           </div>
           <!-- Card: Ekattor TV -->
-          <div class="w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
+          <div class="w-[84vw] max-w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
             <a href="https://ekattor.tv/country/rajshahi/93379/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AA%E0%A7%80-%E0%A6%8F%E0%A6%86%E0%A6%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%AF%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE-%E0%A6%B6%E0%A7%81%E0%A6%B0%E0%A7%81" target="_blank" rel="nofollow noopener noreferrer" class="block flex-1 flex flex-col justify-between">
               <div>
                 <!-- Top Image -->
@@ -4219,7 +4397,7 @@
             </a>
           </div>
           <!-- Card: Deepto News -->
-          <div class="w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
+          <div class="w-[84vw] max-w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
             <a href="https://deeptonews.com/%e0%a6%a6%e0%a7%87%e0%a6%b6%e0%a6%ac%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%aa%e0%a7%80-%e0%a6%8f%e0%a6%86%e0%a6%87-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%b6%e0%a6%bf%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a6%a3/#google_vignette" target="_blank" rel="nofollow noopener noreferrer" class="block flex-1 flex flex-col justify-between">
               <div>
                 <!-- Top Image -->
@@ -4277,7 +4455,7 @@
             </a>
           </div>
           <!-- Card: The Daily Star Bangla -->
-          <div class="w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
+          <div class="w-[84vw] max-w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
             <a href="https://bangla.thedailystar.net/news/bangladesh/news-3948571" target="_blank" rel="nofollow noopener noreferrer" class="block flex-1 flex flex-col justify-between">
               <div>
                 <!-- Top Image -->
@@ -4335,7 +4513,7 @@
             </a>
           </div>
           <!-- Card: BSS News (বাসস) -->
-          <div class="w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
+          <div class="w-[84vw] max-w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
             <a href="https://www.bssnews.net/bangla/national/329238" target="_blank" rel="nofollow noopener noreferrer" class="block flex-1 flex flex-col justify-between">
               <div>
                 <!-- Top Image -->
@@ -4393,7 +4571,7 @@
             </a>
           </div>
           <!-- Card: Rupali Bangladesh -->
-          <div class="w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
+          <div class="w-[84vw] max-w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
             <a href="https://www.rupalibangladesh.com/national-news/134040" target="_blank" rel="nofollow noopener noreferrer" class="block flex-1 flex flex-col justify-between">
               <div>
                 <!-- Top Image -->
@@ -4451,7 +4629,7 @@
             </a>
           </div>
           <!-- Card: Ekattor TV -->
-          <div class="w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
+          <div class="w-[84vw] max-w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
             <a href="https://ekattor.tv/country/rajshahi/93379/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AA%E0%A7%80-%E0%A6%8F%E0%A6%86%E0%A6%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%AF%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE-%E0%A6%B6%E0%A7%81%E0%A6%B0%E0%A7%81" target="_blank" rel="nofollow noopener noreferrer" class="block flex-1 flex flex-col justify-between">
               <div>
                 <!-- Top Image -->
@@ -4509,7 +4687,7 @@
             </a>
           </div>
           <!-- Card: Deepto News -->
-          <div class="w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
+          <div class="w-[84vw] max-w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
             <a href="https://deeptonews.com/%e0%a6%a6%e0%a7%87%e0%a6%b6%e0%a6%ac%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%aa%e0%a7%80-%e0%a6%8f%e0%a6%86%e0%a6%87-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%b6%e0%a6%bf%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a6%a3/#google_vignette" target="_blank" rel="nofollow noopener noreferrer" class="block flex-1 flex flex-col justify-between">
               <div>
                 <!-- Top Image -->
@@ -4567,7 +4745,7 @@
             </a>
           </div>
           <!-- Card: The Daily Star Bangla -->
-          <div class="w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
+          <div class="w-[84vw] max-w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
             <a href="https://bangla.thedailystar.net/news/bangladesh/news-3948571" target="_blank" rel="nofollow noopener noreferrer" class="block flex-1 flex flex-col justify-between">
               <div>
                 <!-- Top Image -->
@@ -4625,7 +4803,7 @@
             </a>
           </div>
           <!-- Card: BSS News (বাসস) -->
-          <div class="w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
+          <div class="w-[84vw] max-w-[320px] sm:w-[380px] lg:w-[410px] shrink-0 bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
             <a href="https://www.bssnews.net/bangla/national/329238" target="_blank" rel="nofollow noopener noreferrer" class="block flex-1 flex flex-col justify-between">
               <div>
                 <!-- Top Image -->
@@ -5395,7 +5573,7 @@
   <!-- 15. STICKY FLOATING QUICK-ENROLLMENT BOTTOM BAR                            -->
   <!-- ========================================================================= -->
   <div
-    class="fixed bottom-0 inset-x-0 bg-white/95 backdrop-blur-xl border-t border-slate-200/90 py-3 px-4 z-40 shadow-2xl flex items-center justify-between sm:justify-around text-xs">
+    class="fixed bottom-0 inset-x-0 bg-white/95 backdrop-blur-xl border-t border-slate-200/90 py-2.5 sm:py-3 px-3 sm:px-4 z-40 shadow-2xl flex items-center justify-between sm:justify-around gap-2 text-xs">
     <div class="flex items-center gap-3">
       <span
         class="hidden md:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-brand-subtle text-brand-forest font-bold text-[11px]">
@@ -5414,7 +5592,7 @@
         <span>WhatsApp</span>
       </a>
       <button onclick="openEnrollDrawer('Sticky Bar')"
-        class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-brand-forest to-brand-emerald text-white font-extrabold shadow-md hover:shadow-lg transition flex items-center gap-1.5">
+        class="px-4 sm:px-5 py-2.5 rounded-xl bg-gradient-to-r from-brand-forest to-brand-emerald text-white font-extrabold shadow-md hover:shadow-lg transition flex items-center gap-1.5 shrink-0 whitespace-nowrap">
         <span>Quick Apply</span>
         <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
       </button>
@@ -5429,7 +5607,7 @@
   <div id="enroll-drawer" class="fixed inset-0 z-50 overflow-hidden hidden" aria-labelledby="slide-over-title"
     role="dialog" aria-modal="true">
     <div class="absolute inset-0 bg-black/60 backdrop-blur-sm transition-opacity" onclick="closeEnrollDrawer()"></div>
-    <div class="fixed inset-y-0 right-0 max-w-full flex pl-10">
+    <div class="fixed inset-y-0 right-0 max-w-full flex pl-3 sm:pl-10">
       <div class="w-screen max-w-md bg-white shadow-2xl flex flex-col justify-between">
         <div class="p-6 overflow-y-auto">
           <div class="flex items-center justify-between pb-4 border-b border-slate-200">

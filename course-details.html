@@ -521,6 +521,13 @@
           rgba(1, 18, 13, 0.52) 100%
         );
     }
+  
+    /* Mobile Optimization: Sticky-Safe Horizontal Overflow Guard */
+    html, body {
+      overflow-x: clip;
+      max-width: 100%;
+      -webkit-text-size-adjust: 100%;
+    }
   </style>
 </head>
 
@@ -4135,7 +4142,7 @@
   <!-- ========================================================================= -->
 
   <!-- 8. কোর্স করার আগে ডেমো ক্লাস দেখুন (FULL-WIDTH) -->
-  <section id="sec-demo" class="py-12 sm:py-16 relative bg-white/70 scroll-mt-32">
+  <section id="sec-demo" class="py-12 sm:py-16 relative bg-white/70 scroll-mt-32 overflow-x-clip">
     <div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
       <div
         class="rounded-3xl bg-gradient-to-br from-[#061C14] via-[#092B1E] to-[#064E3B] text-white p-6 sm:p-10 shadow-xl border border-emerald-500/20 relative overflow-hidden">
@@ -4882,7 +4889,7 @@
   </section>
 
   <!-- 15. COURSE REVIEWS (FULL-WIDTH) -->
-  <section id="sec-reviews" class="py-12 sm:py-16 relative bg-white/70 scroll-mt-32">
+  <section id="sec-reviews" class="py-12 sm:py-16 relative bg-white/70 scroll-mt-32 overflow-x-clip">
     <div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-9">
         <div class="text-center md:text-left">
