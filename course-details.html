@@ -479,6 +479,48 @@
     #sticky-enroll-card.is-scrolled-hero .sc-link {
       color: #6ee7b7;
     }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Executive Handcrafted Matte Paper Texture for Hero Backdrop */
+    .hero-paper-folds {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='640' viewBox='0 0 640 640'%3E%3Cfilter id='folds'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.014' numOctaves='5' seed='7' stitchTiles='stitch' result='noise'/%3E%3CfeDiffuseLighting in='noise' lighting-color='%23ffffff' surfaceScale='6.5'%3E%3CfeDistantLight azimuth='135' elevation='40'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='640' height='640' filter='url(%23folds)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+      background-size: 640px 640px;
+      mix-blend-mode: overlay;
+      opacity: 0.36;
+    }
+
+    .hero-paper-grain {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.78' numOctaves='4' seed='2' stitchTiles='stitch' result='noise'/%3E%3CfeDiffuseLighting in='noise' lighting-color='%23ffffff' surfaceScale='3.2'%3E%3CfeDistantLight azimuth='45' elevation='52'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23grain)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+      background-size: 240px 240px;
+      mix-blend-mode: overlay;
+      opacity: 0.46;
+    }
+
+    .hero-paper-fibers {
+      background-image:
+        repeating-linear-gradient(
+          0deg,
+          rgba(255, 255, 255, 0.03) 0px,
+          rgba(255, 255, 255, 0.03) 1px,
+          transparent 1px,
+          transparent 5px
+        ),
+        radial-gradient(
+          ellipse at 32% 30%,
+          rgba(2, 24, 18, 0.16) 0%,
+          rgba(1, 18, 13, 0.52) 100%
+        );
+    }
   </style>
 </head>
 
@@ -525,7 +567,7 @@
 
         <!-- Brand Logo & Institutional Badge (Smaller size as requested) -->
         <div class="flex items-center gap-3 shrink-0">
-          <a href="https://e-laeltd.com" class="flex items-center group py-1">
+          <a href="index.html" class="flex items-center group py-1">
             <img src="assets/logo.webp" alt="e-Learning & Earning Ltd."
               class="h-8 sm:h-8.5 xl:h-9 w-auto object-contain transition-transform group-hover:scale-105">
           </a>
@@ -560,11 +602,18 @@
                   <span class="w-2 h-2 rounded-full bg-brand-emerald"></span>
                   <span>Explore All Course Categories &amp; Tracks</span>
                 </div>
-                <a href="https://e-laeltd.com/courses"
+                <div class="flex items-center gap-4">
+                  <a href="course-details.html"
+                    class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-brand-forest text-brand-forest hover:text-white border border-emerald-200 text-xs font-extrabold transition">
+                    <span>Featured: AI Automation Course</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                  </a>
+                  <a href="courses.html"
                   class="text-xs font-extrabold text-brand-forest hover:text-brand-emerald flex items-center gap-1.5 transition group/all">
                   <span>Browse Full Course Catalog (30+)</span>
                   <i data-lucide="arrow-right" class="w-4 h-4 transform group-hover/all:translate-x-1 transition"></i>
                 </a>
+                </div>
               </div>
 
               <!-- 3-Column x 3-Row Grid: ALL 9 CATEGORIES WITH UNIQUE PILL BADGE BUTTONS -->
@@ -827,16 +876,33 @@
             </div>
           </div>
 
-          <!-- 2. 64 DISTRICT CAMPUSES -->
-          <a href="https://e-laeltd.com/branch"
-            class="px-2.5 xl:px-3 py-2 text-xs xl:text-[13.5px] font-bold text-slate-700 hover:text-brand-forest hover:bg-slate-100/70 rounded-xl transition flex items-center gap-1.5 whitespace-nowrap">
-            <span class="relative flex h-2 w-2">
-              <span
-                class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-emerald opacity-75"></span>
-              <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-emerald"></span>
-            </span>
-            <span>64 District Campuses</span>
-          </a>
+          <!-- 2. 64 DISTRICT CAMPUSES (Dropdown with Gazipur Flagship) -->
+          <div class="relative group">
+            <a href="branch.html"
+              class="px-2.5 xl:px-3 py-2 text-xs xl:text-[13.5px] font-bold text-slate-700 hover:text-brand-forest hover:bg-slate-100/70 rounded-xl transition flex items-center gap-1.5 whitespace-nowrap">
+              <span class="relative flex h-2 w-2">
+                <span
+                  class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-emerald opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-emerald"></span>
+              </span>
+              <span>64 District Campuses</span>
+              <i data-lucide="chevron-down"
+                class="w-3.5 h-3.5 text-slate-400 group-hover:rotate-180 transition-transform duration-200"></i>
+            </a>
+            <div
+              class="absolute top-full left-0 w-64 p-2.5 bg-white rounded-2xl shadow-2xl border border-slate-200 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 translate-y-3 group-hover:translate-y-1 z-50 pointer-events-none group-hover:pointer-events-auto">
+              <a href="branch.html"
+                class="flex items-center gap-2.5 p-2.5 rounded-xl hover:bg-slate-50 text-xs font-bold text-slate-800 hover:text-brand-forest transition">
+                <i data-lucide="map" class="w-4 h-4 text-brand-emerald"></i>
+                <span>All 64 District Campuses</span>
+              </a>
+              <a href="branch-gazipur.html"
+                class="flex items-center gap-2.5 p-2.5 rounded-xl hover:bg-slate-50 text-xs font-bold text-brand-forest bg-brand-subtle/40 transition">
+                <i data-lucide="map-pin" class="w-4 h-4 text-brand-emerald"></i>
+                <span>Gazipur Flagship Campus</span>
+              </a>
+            </div>
+          </div>
 
           <!-- 3. SUCCESS STORIES (Solid White Dropdown) -->
           <div class="relative group">
@@ -874,7 +940,7 @@
           </div>
 
           <!-- 4. FACULTY & MENTORS -->
-          <a href="https://e-laeltd.com/trainers"
+          <a href="trainer-profile.html"
             class="px-2.5 xl:px-3 py-2 text-xs xl:text-[13.5px] font-bold text-slate-700 hover:text-brand-forest hover:bg-slate-100/70 rounded-xl transition whitespace-nowrap">
             Faculty &amp; Mentors
           </a>
@@ -896,7 +962,7 @@
                 <i data-lucide="newspaper" class="w-4 h-4 text-brand-emerald"></i>
                 <span>News &amp; Updates</span>
               </a>
-              <a href="https://e-laeltd.com/blog"
+              <a href="blog.html"
                 class="flex items-center gap-2.5 p-2.5 rounded-xl hover:bg-slate-50 text-xs font-bold text-slate-800 hover:text-brand-forest transition">
                 <i data-lucide="book-open" class="w-4 h-4 text-brand-emerald"></i>
                 <span>Latest Blogs</span>
@@ -950,27 +1016,31 @@
       <div class="pb-2 mb-2 border-b border-slate-100">
         <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400 px-3">Main Navigation</span>
       </div>
-      <a href="https://e-laeltd.com/courses" onclick="toggleMobileMenu()"
+      <a href="courses.html" onclick="toggleMobileMenu()"
         class="flex items-center justify-between px-3 py-2.5 rounded-xl font-bold text-slate-800 hover:bg-slate-100">
         <span class="flex items-center gap-2.5"><i data-lucide="layout-grid" class="w-4 h-4 text-brand-emerald"></i> All
           Courses</span>
         <span class="text-xs bg-brand-subtle text-brand-forest px-2 py-0.5 rounded-full font-bold">30+</span>
       </a>
-      <a href="https://e-laeltd.com/branch" onclick="toggleMobileMenu()"
+      <a href="branch.html" onclick="toggleMobileMenu()"
         class="flex items-center justify-between px-3 py-2 rounded-xl font-bold text-slate-800 hover:bg-slate-100">
         <span class="flex items-center gap-2.5"><i data-lucide="map-pin" class="w-4 h-4 text-brand-emerald"></i> 64
           District Branches</span>
         <span class="w-2 h-2 rounded-full bg-brand-emerald animate-ping"></span>
       </a>
+      <a href="branch-gazipur.html" onclick="toggleMobileMenu()"
+        class="flex items-center gap-2.5 px-3 py-2 rounded-xl font-bold text-slate-800 hover:bg-slate-100">
+        <i data-lucide="building-2" class="w-4 h-4 text-brand-emerald"></i> Gazipur Flagship Campus
+      </a>
       <a href="https://e-laeltd.com/success-stories" onclick="toggleMobileMenu()"
         class="flex items-center gap-2.5 px-3 py-2 rounded-xl font-bold text-slate-800 hover:bg-slate-100">
         <i data-lucide="star" class="w-4 h-4 text-brand-emerald"></i> Success Stories
       </a>
-      <a href="https://e-laeltd.com/trainers" onclick="toggleMobileMenu()"
+      <a href="trainer-profile.html" onclick="toggleMobileMenu()"
         class="flex items-center gap-2.5 px-3 py-2 rounded-xl font-bold text-slate-800 hover:bg-slate-100">
         <i data-lucide="users" class="w-4 h-4 text-brand-emerald"></i> Faculty Mentors
       </a>
-      <a href="https://e-laeltd.com/news-feeds" onclick="toggleMobileMenu()"
+      <a href="blog.html" onclick="toggleMobileMenu()"
         class="flex items-center gap-2.5 px-3 py-2 rounded-xl font-bold text-slate-800 hover:bg-slate-100">
         <i data-lucide="newspaper" class="w-4 h-4 text-brand-emerald"></i> Blogs &amp; News
       </a>
@@ -1033,15 +1103,20 @@
   <!-- NOTE: No overflow-hidden on this wrapper so lg:sticky works flawlessly    -->
   <!-- ========================================================================= -->
   <section id="zone-1-core" class="relative pt-6 sm:pt-10 pb-14 sm:pb-20">
-    <!-- Full-Bleed Deep Emerald Liquid Hero Backdrop (Desktop: spans behind Hero + top of Sticky Card) -->
+    <!-- Full-Bleed Deep Emerald Matte Paper Hero Backdrop (Desktop: spans behind Hero + top of Sticky Card) -->
     <div
-      class="hidden lg:block absolute top-0 inset-x-0 h-[560px] bg-gradient-to-r from-brand-dark via-brand-forest to-emerald-900 overflow-hidden pointer-events-none select-none z-0 border-b border-emerald-800/60 shadow-lg">
-      <div class="liquid-blob-a absolute -top-24 left-8 w-[420px] h-[420px] bg-emerald-400/20 blur-[85px]"></div>
-      <div class="liquid-blob-b absolute -bottom-28 left-1/3 w-[480px] h-[360px] bg-teal-300/18 blur-[90px]"></div>
-      <div class="liquid-blob-c absolute -top-20 right-12 w-[440px] h-[380px] bg-emerald-300/15 blur-[85px]"></div>
-      <div
-        class="absolute inset-0 bg-[radial-gradient(rgba(255,255,255,0.08)_1px,transparent_1px)] [background-size:26px_26px] opacity-35">
-      </div>
+      class="hidden lg:block absolute top-0 inset-x-0 h-[564px] bg-gradient-to-r from-[#02241b] via-[#043b2c] to-[#064a38] overflow-hidden pointer-events-none select-none z-0">
+      <div class="liquid-blob-a absolute -top-24 left-8 w-[420px] h-[420px] bg-emerald-500/12 blur-[85px]"></div>
+      <div class="liquid-blob-b absolute -bottom-28 left-1/3 w-[480px] h-[360px] bg-teal-400/10 blur-[90px]"></div>
+      <div class="liquid-blob-c absolute -top-20 right-12 w-[440px] h-[380px] bg-emerald-400/10 blur-[85px]"></div>
+      <!-- Multi-Layer Detailed Handcrafted Paper Texture (Macro Folds + Micro Grain + Laid Fibers) -->
+      <div class="absolute inset-0 hero-paper-folds"></div>
+      <div class="absolute inset-0 hero-paper-grain"></div>
+      <div class="absolute inset-0 hero-paper-fibers"></div>
+      <!-- Deckled / Torn Paper Bottom Edge -->
+      <svg class="absolute bottom-0 inset-x-0 w-full h-[18px] block" viewBox="0 0 1440 18" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#F8FAF9" d="M0,18 L0,9 L28,12 L52,7 L86,13 L118,8 L154,11 L188,6 L224,13 L262,9 L298,12 L334,7 L372,11 L408,8 L446,13 L482,6 L518,12 L556,9 L594,13 L632,7 L668,11 L706,8 L742,14 L780,7 L816,12 L854,9 L892,13 L928,6 L966,11 L1004,8 L1042,13 L1078,7 L1116,12 L1154,8 L1192,13 L1230,7 L1266,11 L1304,8 L1342,13 L1378,7 L1412,11 L1440,8 L1440,18 Z"></path>
+      </svg>
     </div>
 
     <div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -1052,14 +1127,17 @@
         <!-- =================================================================== -->
         <div class="space-y-12 sm:space-y-14 min-w-0">
 
-          <!-- 1. HERO SECTION (DEEP EMERALD LIQUID EXECUTIVE THEME) -->
+          <!-- 1. HERO SECTION (DEEP EMERALD MATTE PAPER EXECUTIVE THEME) -->
           <div id="sec-hero"
-            class="relative rounded-3xl lg:rounded-none p-6 sm:p-8 lg:p-0 lg:min-h-[490px] lg:pb-16 bg-gradient-to-r from-brand-dark via-brand-forest to-emerald-900 lg:bg-none overflow-hidden lg:overflow-visible space-y-5 scroll-mt-36">
+            class="relative rounded-3xl lg:rounded-none p-6 sm:p-8 lg:p-0 lg:min-h-[490px] lg:pb-16 bg-gradient-to-r from-[#02241b] via-[#043b2c] to-[#064a38] lg:bg-none overflow-hidden lg:overflow-visible space-y-5 scroll-mt-36">
 
-            <!-- Mobile/Tablet Liquid Glow Blobs (Desktop uses full-bleed band above) -->
+            <!-- Mobile/Tablet Matte Paper & Glow Backdrop (Desktop uses full-bleed band above) -->
             <div class="lg:hidden absolute inset-0 pointer-events-none overflow-hidden select-none z-0">
-              <div class="liquid-blob-a absolute -top-20 -left-12 w-64 h-64 bg-emerald-400/20 blur-[65px]"></div>
-              <div class="liquid-blob-b absolute -bottom-20 -right-10 w-72 h-64 bg-teal-300/20 blur-[70px]"></div>
+              <div class="liquid-blob-a absolute -top-20 -left-12 w-64 h-64 bg-emerald-500/12 blur-[65px]"></div>
+              <div class="liquid-blob-b absolute -bottom-20 -right-10 w-72 h-64 bg-teal-400/10 blur-[70px]"></div>
+              <div class="absolute inset-0 hero-paper-folds"></div>
+              <div class="absolute inset-0 hero-paper-grain"></div>
+              <div class="absolute inset-0 hero-paper-fibers"></div>
             </div>
 
             <div class="relative z-10 space-y-5">
@@ -1119,20 +1197,37 @@
                 </div>
               </div>
 
-              <!-- Hero CTAs (Crisp White + Logo Royal Navy Primary + Clean Glass Secondary) -->
-              <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
-                <a href="#sec-register"
-                  class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-2xl bg-white hover:bg-emerald-50 text-[#1E2257] font-black text-[15px] sm:text-base shadow-xl shadow-black/25 hover:-translate-y-0.5 transition">
-                  <i data-lucide="zap" class="w-4 h-4 text-emerald-600"></i>
-                  <span>ব্যাচে ভর্তি হোন</span>
-                  <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                </a>
+              <!-- Hero Course Price (Left) + CTAs Row -->
+              <div class="flex flex-col sm:flex-row flex-wrap items-start sm:items-center gap-4 sm:gap-5 pt-1.5">
+                <!-- Course Price Highlight -->
+                <div class="flex items-center gap-3 pr-1 sm:pr-5 sm:border-r sm:border-white/20">
+                  <div>
+                    <div class="flex items-baseline gap-2.5">
+                      <span class="text-3xl sm:text-[34px] font-black text-white tracking-tight leading-none tabular-nums">৳৬,৫০০</span>
+                      <span class="text-sm sm:text-[15px] text-emerald-200/75 line-through font-semibold tabular-nums">৳১৫,০০০</span>
+                    </div>
+                    <div class="flex items-center gap-2 mt-1.5">
+                      <span class="inline-flex items-center px-2 py-0.5 rounded-md bg-rose-500 text-white text-[11px] font-bold tracking-wide">৫৬% ছাড়</span>
+                      <span class="text-xs text-emerald-100/85 font-medium">সম্পূর্ণ ৩ মাসের কোর্স</span>
+                    </div>
+                  </div>
+                </div>
 
-                <a href="#sec-demo"
-                  class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-[15px] sm:text-base border border-white/40 backdrop-blur-md transition">
-                  <i data-lucide="play-circle" class="w-4 h-4 text-emerald-200"></i>
-                  <span>ফ্রি ডেমো ক্লাস দেখুন</span>
-                </a>
+                <!-- Hero Action Buttons -->
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto">
+                  <a href="#sec-register"
+                    class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-2xl bg-white hover:bg-emerald-50 text-[#1E2257] font-black text-[15px] sm:text-base shadow-xl shadow-black/25 hover:-translate-y-0.5 transition">
+                    <i data-lucide="zap" class="w-4 h-4 text-emerald-600"></i>
+                    <span>ব্যাচে ভর্তি হোন</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                  </a>
+
+                  <a href="#sec-demo"
+                    class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-[15px] sm:text-base border border-white/40 backdrop-blur-md transition">
+                    <i data-lucide="play-circle" class="w-4 h-4 text-emerald-200"></i>
+                    <span>ফ্রি ডেমো ক্লাস দেখুন</span>
+                  </a>
+                </div>
               </div>
             </div>
           </div>
@@ -1503,31 +1598,21 @@
                     <div class="p-4 sm:p-5 border-t border-slate-100 bg-slate-50/30 space-y-5">
                       <!-- 1. 4 KPI Metric Strips (No Icons / Logos per user request) -->
                       <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-2.5">
-                        <div class="p-2.5 sm:p-3 rounded-xl bg-white border border-slate-200/90 shadow-2xs">
-                          <div class="text-xs sm:text-[13px] font-bold text-slate-500 uppercase tracking-wide">লাইভ
-                            ক্লাস</div>
-                          <div class="text-[15px] sm:text-base font-black text-slate-900 mt-0.5">১১টি লাইভ ক্লাস</div>
-                          <div class="text-xs text-slate-400 mt-0.5">৬ ঘণ্টা সরাসরি ল্যাব</div>
+                        <div
+                          class="px-3 py-2.5 rounded-xl bg-white border border-slate-200/90 shadow-2xs text-center text-sm font-extrabold text-slate-900 whitespace-nowrap">
+                          ১১টি লাইভ ক্লাস
                         </div>
-                        <div class="p-2.5 sm:p-3 rounded-xl bg-white border border-slate-200/90 shadow-2xs">
-                          <div class="text-xs sm:text-[13px] font-bold text-slate-500 uppercase tracking-wide">রিয়েল
-                            প্রজেক্ট</div>
-                          <div class="text-[15px] sm:text-base font-black text-slate-900 mt-0.5">১১টি প্রজেক্ট</div>
-                          <div class="text-xs text-slate-400 mt-0.5">হ্যান্ডস-অন পোর্টফোলিও</div>
+                        <div
+                          class="px-3 py-2.5 rounded-xl bg-white border border-slate-200/90 shadow-2xs text-center text-sm font-extrabold text-slate-900 whitespace-nowrap">
+                          ১১টি প্রজেক্ট
                         </div>
-                        <div class="p-2.5 sm:p-3 rounded-xl bg-white border border-slate-200/90 shadow-2xs">
-                          <div class="text-xs sm:text-[13px] font-bold text-slate-500 uppercase tracking-wide">
-                            রেকর্ডেড
-                            ভিডিও</div>
-                          <div class="text-[15px] sm:text-base font-black text-slate-900 mt-0.5">১৯টি ভিডিও</div>
-                          <div class="text-xs text-slate-400 mt-0.5">লাইফটাইম রিসোর্স</div>
+                        <div
+                          class="px-3 py-2.5 rounded-xl bg-white border border-slate-200/90 shadow-2xs text-center text-sm font-extrabold text-slate-900 whitespace-nowrap">
+                          ১৯টি ভিডিও
                         </div>
-                        <div class="p-2.5 sm:p-3 rounded-xl bg-white border border-slate-200/90 shadow-2xs">
-                          <div class="text-xs sm:text-[13px] font-bold text-slate-500 uppercase tracking-wide">কুইজ
-                            ও
-                            টাস্ক</div>
-                          <div class="text-[15px] sm:text-base font-black text-slate-900 mt-0.5">৮টি অ্যাসেসমেন্ট</div>
-                          <div class="text-xs text-slate-400 mt-0.5">মেন্টর রিভিউ ও গ্রেডিং</div>
+                        <div
+                          class="px-3 py-2.5 rounded-xl bg-white border border-slate-200/90 shadow-2xs text-center text-sm font-extrabold text-slate-900 whitespace-nowrap">
+                          ৮টি অ্যাসেসমেন্ট
                         </div>
                       </div>
                       <!-- Class Schedule & Lessons List -->
@@ -4819,29 +4904,31 @@
         </div>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-        <div class="bg-white glass-card-elevated rounded-3xl p-5 flex flex-col justify-between">
+      <!-- Horizontal Reviews Slider Track -->
+      <div id="course-reviews-track"
+        class="flex gap-5 overflow-x-auto scroll-smooth snap-x snap-mandatory no-scrollbar pb-2">
+
+        <!-- Review 1 -->
+        <div
+          class="shrink-0 w-[88%] sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-13.34px)] snap-start bg-white glass-card-elevated rounded-3xl p-6 flex flex-col justify-between">
           <div>
-            <div class="flex items-center justify-between mb-3">
+            <div class="flex items-center mb-3.5">
               <div class="flex items-center gap-0.5 text-amber-400">
-                <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400"></i>
-                <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400"></i>
-                <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400"></i>
-                <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400"></i>
-                <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
               </div>
-              <span
-                class="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-xs font-extrabold border border-emerald-200/70">Upwork
-                $850/mo</span>
             </div>
-            <p class="text-sm sm:text-[15px] text-slate-700 leading-relaxed mb-4">
+            <p class="text-sm sm:text-[15px] text-slate-700 leading-relaxed mb-5">
               &ldquo;আমি আর্টসের ছাত্র ছিলাম, কোডিং নিয়ে প্রচণ্ড ভয় ছিল। কিন্তু n8n ও AI অটোমেশন শেখার পর এখন আমি নিজেই
               ক্লায়েন্টের জন্য পুরো কাস্টমার সাপোর্ট বট বানিয়ে দেই। গত মাসে আপওয়ার্কে $850 আয় করেছি।&rdquo;
             </p>
           </div>
-          <div class="flex items-center gap-3 pt-3.5 border-t border-slate-100">
+          <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
             <div
-              class="w-9 h-9 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center text-sm">
+              class="w-10 h-10 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center text-sm shrink-0">
               র</div>
             <div>
               <div class="text-sm sm:text-[15px] font-bold text-slate-900">রাকিবুল হাসান</div>
@@ -4850,27 +4937,27 @@
           </div>
         </div>
 
-        <div class="bg-white glass-card-elevated rounded-3xl p-5 flex flex-col justify-between">
+        <!-- Review 2 -->
+        <div
+          class="shrink-0 w-[88%] sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-13.34px)] snap-start bg-white glass-card-elevated rounded-3xl p-6 flex flex-col justify-between">
           <div>
-            <div class="flex items-center justify-between mb-3">
+            <div class="flex items-center mb-3.5">
               <div class="flex items-center gap-0.5 text-amber-400">
-                <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400"></i>
-                <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400"></i>
-                <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400"></i>
-                <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400"></i>
-                <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
               </div>
-              <span
-                class="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-xs font-extrabold border border-emerald-200/70">NSDA
-                Certified</span>
             </div>
-            <p class="text-sm sm:text-[15px] text-slate-700 leading-relaxed mb-4">
+            <p class="text-sm sm:text-[15px] text-slate-700 leading-relaxed mb-5">
               &ldquo;সবচেয়ে ভালো লেগেছে জেলা ল্যাবের সাপোর্ট। বাসায় বিদ্যুৎ বা নেট না থাকলেও ক্যাম্পাসের কম্পিউটারে বসে
               লাইভ কাজ করতে পেরেছি। সরকারি NSDA সনদপত্র আমার সিভিতে অনেক বড় ভ্যালু অ্যাড করেছে।&rdquo;
             </p>
           </div>
-          <div class="flex items-center gap-3 pt-3.5 border-t border-slate-100">
-            <div class="w-9 h-9 rounded-full bg-teal-600 text-white font-bold flex items-center justify-center text-sm">
+          <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+            <div
+              class="w-10 h-10 rounded-full bg-teal-600 text-white font-bold flex items-center justify-center text-sm shrink-0">
               ত</div>
             <div>
               <div class="text-sm sm:text-[15px] font-bold text-slate-900">তানিয়া সুলতানা</div>
@@ -4879,34 +4966,138 @@
           </div>
         </div>
 
-        <div class="bg-white glass-card-elevated rounded-3xl p-5 flex flex-col justify-between">
+        <!-- Review 3 -->
+        <div
+          class="shrink-0 w-[88%] sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-13.34px)] snap-start bg-white glass-card-elevated rounded-3xl p-6 flex flex-col justify-between">
           <div>
-            <div class="flex items-center justify-between mb-3">
+            <div class="flex items-center mb-3.5">
               <div class="flex items-center gap-0.5 text-amber-400">
-                <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400"></i>
-                <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400"></i>
-                <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400"></i>
-                <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400"></i>
-                <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
               </div>
-              <span
-                class="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-xs font-extrabold border border-emerald-200/70">Agency
-                Owner</span>
             </div>
-            <p class="text-sm sm:text-[15px] text-slate-700 leading-relaxed mb-4">
+            <p class="text-sm sm:text-[15px] text-slate-700 leading-relaxed mb-5">
               &ldquo;আমার ডিজিটাল এজেন্সির লিড ফলো-আপ ও সোশ্যাল মিডিয়া রিপোর্টিং পুরোটা Make.com ও AI দিয়ে অটোমেট করেছি।
               এখন মাসে ৮০+ ঘণ্টা সময় বাঁচছে এবং নতুন ২ জন ইউকে ক্লায়েন্ট পেয়েছি।&rdquo;
             </p>
           </div>
-          <div class="flex items-center gap-3 pt-3.5 border-t border-slate-100">
+          <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
             <div
-              class="w-9 h-9 rounded-full bg-slate-800 text-white font-bold flex items-center justify-center text-sm">ম
-            </div>
+              class="w-10 h-10 rounded-full bg-slate-800 text-white font-bold flex items-center justify-center text-sm shrink-0">
+              ম</div>
             <div>
               <div class="text-sm sm:text-[15px] font-bold text-slate-900">মেহেদী হাসান শুভ</div>
               <div class="text-[13px] text-slate-500">ঢাকা সেন্ট্রাল ল্যাব • ব্যাচ ০৬</div>
             </div>
           </div>
+        </div>
+
+        <!-- Review 4 -->
+        <div
+          class="shrink-0 w-[88%] sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-13.34px)] snap-start bg-white glass-card-elevated rounded-3xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center mb-3.5">
+              <div class="flex items-center gap-0.5 text-amber-400">
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              </div>
+            </div>
+            <p class="text-sm sm:text-[15px] text-slate-700 leading-relaxed mb-5">
+              &ldquo;কোর্সের ৭টি প্রজেক্ট শেষ করার পরই আমি আমাদের ই-কমার্স স্টোরের জন্য WhatsApp ও Messenger অটো-অর্ডার
+              বট বানিয়ে ফেলি। মেন্টরদের লাইভ সাপোর্ট ও প্রজেক্ট ফিডব্যাক সত্যিই অসাধারণ।&rdquo;
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+            <div
+              class="w-10 h-10 rounded-full bg-emerald-700 text-white font-bold flex items-center justify-center text-sm shrink-0">
+              স</div>
+            <div>
+              <div class="text-sm sm:text-[15px] font-bold text-slate-900">সাদিয়া আফরিন</div>
+              <div class="text-[13px] text-slate-500">চট্টগ্রাম ক্যাম্পাস ল্যাব • ব্যাচ ০৫</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 5 -->
+        <div
+          class="shrink-0 w-[88%] sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-13.34px)] snap-start bg-white glass-card-elevated rounded-3xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center mb-3.5">
+              <div class="flex items-center gap-0.5 text-amber-400">
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              </div>
+            </div>
+            <p class="text-sm sm:text-[15px] text-slate-700 leading-relaxed mb-5">
+              &ldquo;চাকরির পাশাপাশি রাতের লাইভ ক্লাসগুলো করেছি। RAG নলেজ-বেস ও CRM অটোমেশন শেখার পর আমার অফিসে প্রমোশন
+              হয়েছে এবং এখন পার্ট-টাইম রিমোট প্রজেক্টও করছি।&rdquo;
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+            <div
+              class="w-10 h-10 rounded-full bg-cyan-700 text-white font-bold flex items-center justify-center text-sm shrink-0">
+              ন</div>
+            <div>
+              <div class="text-sm sm:text-[15px] font-bold text-slate-900">নাঈমুর রহমান</div>
+              <div class="text-[13px] text-slate-500">সিলেট ক্যাম্পাস ল্যাব • ব্যাচ ০৪</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- End Card: Link to Video Gallery Page -->
+        <a href="https://e-laeltd.com/video-gallery" target="_blank" rel="noopener"
+          class="shrink-0 w-[88%] sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-13.34px)] snap-start rounded-3xl p-6 bg-gradient-to-br from-brand-dark via-brand-forest to-emerald-900 text-white border border-emerald-400/25 shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between relative overflow-hidden group">
+          <div
+            class="liquid-blob-a absolute -top-16 -right-12 w-48 h-48 bg-emerald-400/20 blur-[55px] pointer-events-none">
+          </div>
+          <div class="relative z-10">
+            <div
+              class="w-12 h-12 rounded-2xl bg-white/15 border border-white/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+              <i data-lucide="play-circle" class="w-6 h-6 text-emerald-200"></i>
+            </div>
+            <h3 class="text-lg sm:text-xl font-black text-white leading-snug">
+              শিক্ষার্থীদের আরও ভিডিও রিভিউ দেখুন
+            </h3>
+            <p class="text-sm text-emerald-100/90 mt-2 leading-relaxed">
+              সফল শিক্ষার্থীদের সরাসরি ভিডিও সাক্ষাৎকার, ক্লাস অভিজ্ঞতা ও ক্যারিয়ার সাফল্যের গল্প দেখুন আমাদের ভিডিও
+              গ্যালারিতে।
+            </p>
+          </div>
+          <div class="relative z-10 mt-6 pt-4 border-t border-white/15">
+            <span
+              class="w-full py-3 px-4 rounded-xl bg-white group-hover:bg-emerald-50 text-[#1E2257] font-black text-sm flex items-center justify-center gap-2 shadow-md transition">
+              <span>ভিডিও গ্যালারি দেখুন</span>
+              <i data-lucide="arrow-up-right"
+                class="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+            </span>
+          </div>
+        </a>
+
+      </div>
+
+      <!-- Bottom Slider Controls (2 Buttons on Bottom-Right) -->
+      <div class="mt-6 flex items-center justify-between gap-4">
+        <div class="text-xs sm:text-sm font-semibold text-slate-500">
+          স্লাইড করে শিক্ষার্থীদের আরও রিভিউ ও ভিডিও গ্যালারি দেখুন
+        </div>
+        <div class="flex items-center gap-2.5 shrink-0">
+          <button type="button" onclick="slideCourseReviews(-1)" aria-label="Previous review"
+            class="w-11 h-11 rounded-2xl bg-white hover:bg-emerald-600 text-slate-700 hover:text-white border border-slate-200 hover:border-emerald-600 shadow-xs hover:shadow-md flex items-center justify-center transition cursor-pointer">
+            <i data-lucide="chevron-left" class="w-5 h-5"></i>
+          </button>
+          <button type="button" onclick="slideCourseReviews(1)" aria-label="Next review"
+            class="w-11 h-11 rounded-2xl bg-white hover:bg-emerald-600 text-slate-700 hover:text-white border border-slate-200 hover:border-emerald-600 shadow-xs hover:shadow-md flex items-center justify-center transition cursor-pointer">
+            <i data-lucide="chevron-right" class="w-5 h-5"></i>
+          </button>
         </div>
       </div>
     </div>
@@ -4915,47 +5106,62 @@
   <!-- 16. WHY US (FULL-WIDTH AUTHORITY & PARTNER STRIP) -->
   <section id="sec-why-us" class="py-12 sm:py-16 relative scroll-mt-32">
     <div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-2xl mx-auto mb-9">
+      <div class="text-center max-w-3xl mx-auto mb-9">
         <h2 class="text-2xl sm:text-4xl lg:text-[42px] !leading-[1.28] font-black text-slate-900 tracking-tight">
           কেন e-Learning &amp; Earning Ltd. অন্যদের চেয়ে আলাদা?
         </h2>
+        <p class="text-[15px] sm:text-base text-slate-600 mt-2.5 leading-relaxed">
+          বাংলাদেশের শীর্ষ সরকারি ও NSDA-অনুমোদিত আইটি ট্রেনিং এবং ফ্রিল্যান্সিং ইনস্টিটিউট হিসেবে আমরা শুধু কোর্স নয়,
+          একটি পূর্ণাঙ্গ ক্যারিয়ার ও জব প্লেসমেন্ট ইকোসিস্টেম তৈরি করি।
+        </p>
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-        <div class="p-5 rounded-3xl bg-white glass-card-elevated">
-          <div class="w-11 h-11 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-3.5">
+        <div class="p-6 rounded-3xl bg-white glass-card-elevated">
+          <div class="w-11 h-11 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
             <i data-lucide="landmark" class="w-5 h-5"></i>
           </div>
-          <h3 class="text-base font-extrabold text-slate-900 mb-1.5">সরকারি NSDA অনুমোদিত</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">যুব উন্নয়ন ও NSDA-অনুমোদিত কারিকুলাম ও সরকারিভাবে ভেরিফাইড
-            সার্টিফিকেশন।</p>
+          <h3 class="text-base sm:text-[17px] font-extrabold text-slate-900 mb-2">সরকারি NSDA অনুমোদিত প্রশিক্ষণ</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            গণপ্রজাতন্ত্রী বাংলাদেশ সরকারের যুব উন্নয়ন অধিদপ্তর ও NSDA-অনুমোদিত ইন্ডাস্ট্রি কারিকুলামে পরিচালিত। কোর্স
+            শেষে পাচ্ছেন QR ভেরিফাইড সরকারি ও আন্তর্জাতিক মানের সার্টিফিকেশন, যা দেশি-বিদেশি চাকরিতে উচ্চ গ্রহণযোগ্যতা
+            নিশ্চিত করে।
+          </p>
         </div>
 
-        <div class="p-5 rounded-3xl bg-white glass-card-elevated">
-          <div class="w-11 h-11 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-3.5">
+        <div class="p-6 rounded-3xl bg-white glass-card-elevated">
+          <div class="w-11 h-11 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
             <i data-lucide="map-pinned" class="w-5 h-5"></i>
           </div>
-          <h3 class="text-base font-extrabold text-slate-900 mb-1.5">৬৪ জেলায় নিজস্ব ল্যাব</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">শুধু অনলাইন নয়—দেশের ৬৪ জেলাতেই আধুনিক কম্পিউটার ল্যাব ও
-            ফিজিক্যাল মেন্টর সাপোর্ট।</p>
+          <h3 class="text-base sm:text-[17px] font-extrabold text-slate-900 mb-2">৬৪ জেলায় নিজস্ব ফিজিক্যাল ল্যাব</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            শুধু অনলাইন ক্লাস নয়—সারা বাংলাদেশের ৬৪ জেলাতেই আমাদের রয়েছে আধুনিক হাই-স্পিড কম্পিউটার ল্যাব ও স্মার্ট
+            ক্যাম্পাস। নিজ জেলায় বসেই সরাসরি ল্যাব মেন্টরের তত্ত্বাবধানে প্র্যাকটিস ও প্রজেক্ট সম্পন্ন করার সুবিধা
+            পাবেন।
+          </p>
         </div>
 
-        <div class="p-5 rounded-3xl bg-white glass-card-elevated">
-          <div class="w-11 h-11 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-3.5">
+        <div class="p-6 rounded-3xl bg-white glass-card-elevated">
+          <div class="w-11 h-11 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
             <i data-lucide="cpu" class="w-5 h-5"></i>
           </div>
-          <h3 class="text-base font-extrabold text-slate-900 mb-1.5">১০০% প্র্যাকটিক্যাল ও আপডেটেড</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">রেকর্ডেড পুরোনো ভিডিও নয়—২০২৬ সালের লেটেস্ট AI টুলস দিয়ে
-            লাইভ প্রজেক্ট ডেলিভারি।</p>
+          <h3 class="text-base sm:text-[17px] font-extrabold text-slate-900 mb-2">১০০% প্র্যাকটিক্যাল ও ২০২৬ আপডেটেড
+          </h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            পুরোনো রেকর্ডেড ভিডিও বা থিওরি নয়—এখানে n8n, Make.com, OpenAI GPT-4o ও Claude-এর মতো ২০২৬ সালের লেটেস্ট AI
+            টুলস দিয়ে লাইভ ক্লাস করানো হয়। প্রতিটি শিক্ষার্থী হাতে-কলমে ৭টি রিয়েল-ওয়ার্ল্ড পোর্টফোলিও প্রজেক্ট তৈরি করে।
+          </p>
         </div>
 
-        <div class="p-5 rounded-3xl bg-white glass-card-elevated">
-          <div class="w-11 h-11 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-3.5">
+        <div class="p-6 rounded-3xl bg-white glass-card-elevated">
+          <div class="w-11 h-11 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
             <i data-lucide="handshake" class="w-5 h-5"></i>
           </div>
-          <h3 class="text-base font-extrabold text-slate-900 mb-1.5">আজীবন ক্যারিয়ার ও জব সাপোর্ট</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">কোর্স শেষ হয়ে গেলেও আমাদের জব প্লেসমেন্ট সেল ও কমিউনিটিতে
-            আজীবন সাপোর্ট পাবেন।</p>
+          <h3 class="text-base sm:text-[17px] font-extrabold text-slate-900 mb-2">আজীবন ক্যারিয়ার ও জব প্লেসমেন্ট</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            কোর্স শেষ হয়ে গেলেও আমাদের ডেডিকেটেড জব প্লেসমেন্ট সেল, কর্পোরেট হায়ারিং পার্টনার রেফারেল এবং Upwork ও
+            Fiverr ফ্রিল্যান্সিং কমিউনিটিতে আজীবন সাপোর্ট পাবেন। প্রতিটি শিক্ষার্থীর সাফল্যই আমাদের মূল লক্ষ্য।
+          </p>
         </div>
       </div>
 
@@ -4992,65 +5198,92 @@
 
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
 
-        <!-- Left (5 Cols): Payment Info Card -->
+        <!-- Left (5 Cols): Executive Admissions Overview Card (Clean Editorial, Zero AI Icons) -->
         <div
-          class="lg:col-span-5 rounded-3xl bg-gradient-to-br from-[#061C14] via-[#092B1E] to-[#064E3B] text-white p-6 sm:p-7 shadow-xl border border-emerald-500/20 flex flex-col justify-between space-y-6">
-          <div class="space-y-5">
-            <div class="flex items-center justify-between">
-              <span
-                class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-extrabold border border-emerald-400/30">
-                ব্যাচ ০৭ স্পেশাল অফার
-              </span>
-              <span class="px-2.5 py-1 rounded-lg bg-rose-500 text-white text-xs font-black">৫৬% ছাড়</span>
-            </div>
+          class="lg:col-span-5 rounded-3xl bg-gradient-to-br from-[#061C14] via-[#092B1E] to-[#064E3B] text-white p-6 sm:p-8 shadow-xl border border-emerald-500/20 flex flex-col justify-between gap-7">
+          <div class="space-y-6">
 
-            <div>
-              <div class="text-xs text-slate-400 line-through font-semibold">নিয়মিত কোর্স ফি: ৳ ১৫,০০০</div>
-              <div class="flex items-baseline gap-2 mt-1">
-                <span class="text-4xl font-black text-white tracking-tight">৳ ৬,৫০০</span>
-                <span class="text-xs text-emerald-300 font-bold">(এককালীন সম্পূর্ণ কোর্স)</span>
+            <!-- Clean Editorial Top Meta & Price -->
+            <div class="space-y-3 pb-5 border-b border-white/10">
+              <div class="flex items-center justify-between text-xs font-bold tracking-widest uppercase">
+                <span class="text-emerald-300/90">Batch 07 • Admissions Open</span>
+                <span class="px-2.5 py-1 rounded-lg bg-white text-[#1E2257] text-[11px] font-black tracking-normal">৫৬%
+                  ছাড়</span>
+              </div>
+
+              <div class="pt-1">
+                <div class="flex items-baseline gap-3">
+                  <span class="text-4xl sm:text-[42px] font-black text-white tracking-tight leading-none">৳ ৬,৫০০</span>
+                  <span class="text-sm text-emerald-200/60 line-through font-semibold">৳ ১৫,০০০</span>
+                </div>
+                <p class="text-[13px] text-emerald-100/80 mt-2">
+                  সম্পূর্ণ ৩ মাসের লাইভ প্রোগ্রাম, ৭টি প্রজেক্ট ও ৬৪-জেলা ল্যাব এক্সেসসহ।
+                </p>
               </div>
             </div>
 
-            <!-- 0% Installment Box -->
-            <div class="p-4 rounded-2xl bg-white/10 border border-white/15 space-y-2">
-              <div class="flex items-center justify-between text-xs font-extrabold text-amber-300">
-                <span class="flex items-center gap-1.5">
-                  <i data-lucide="badge-percent" class="w-4 h-4"></i>
-                  ০% সুদে ৩ মাসের সহজ কিস্তি
-                </span>
-                <span>৳ ২,১৬৬ / মাস</span>
+            <!-- 2x2 Key Batch Metrics (Pure Typographic Grid) -->
+            <div class="grid grid-cols-2 gap-3">
+              <div class="p-3.5 rounded-2xl bg-white/[0.06] border border-white/10">
+                <div class="text-[11px] font-semibold text-emerald-200/75">ক্লাস শুরু</div>
+                <div class="text-sm sm:text-[15px] font-extrabold text-white mt-0.5">১ ডিসেম্বর ২০২৬</div>
               </div>
-              <p class="text-[13px] text-slate-300 leading-relaxed">
-                ভর্তির সময় প্রথম কিস্তি (৳ ২,১৬৬) পরিশোধ করেই ক্লাস ও ল্যাব এক্সেস শুরু করতে পারবেন।
+              <div class="p-3.5 rounded-2xl bg-white/[0.06] border border-white/10">
+                <div class="text-[11px] font-semibold text-emerald-200/75">কোর্স মেয়াদ</div>
+                <div class="text-sm sm:text-[15px] font-extrabold text-white mt-0.5">৩ মাস (৪০+ ক্লাস)</div>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-white/[0.06] border border-white/10">
+                <div class="text-[11px] font-semibold text-emerald-200/75">হ্যান্ডস-অন কাজ</div>
+                <div class="text-sm sm:text-[15px] font-extrabold text-white mt-0.5">৭টি রিয়েল প্রজেক্ট</div>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-white/[0.06] border border-white/10">
+                <div class="text-[11px] font-semibold text-emerald-200/75">অবশিষ্ট আসন</div>
+                <div class="text-sm sm:text-[15px] font-extrabold text-emerald-300 mt-0.5">মাত্র ১২টি সিট</div>
+              </div>
+            </div>
+
+            <!-- Zero-Risk Query Promise (Editorial Left Accent) -->
+            <div class="border-l-2 border-emerald-400 pl-4 py-0.5">
+              <div class="text-sm font-extrabold text-white">কোনো অগ্রিম পেমেন্ট ছাড়াই ফ্রি কাউন্সেলিং</div>
+              <p class="text-[13px] text-emerald-100/80 mt-1 leading-relaxed">
+                পাশের ফরমটি পূরণ করলে আমাদের ক্যারিয়ার কাউন্সেলর কিছুক্ষণের মধ্যে কল করে ব্যাচ টাইম, সহজ কিস্তি ও
+                স্কলারশিপ বিষয়ে বিস্তারিত জানাবেন।
               </p>
             </div>
 
-            <!-- Payment Methods -->
-            <div class="space-y-2.5">
-              <div class="text-xs font-bold text-slate-300">অনুমোদিত পেমেন্ট মাধ্যমসমূহ:</div>
-              <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-[13px] font-extrabold text-center">
-                <div class="py-2 px-2.5 rounded-xl bg-white/10 border border-white/10 text-pink-300">bKash Merchant
-                </div>
-                <div class="py-2 px-2.5 rounded-xl bg-white/10 border border-white/10 text-orange-300">Nagad</div>
-                <div class="py-2 px-2.5 rounded-xl bg-white/10 border border-white/10 text-purple-300">Rocket</div>
-                <div class="py-2 px-2.5 rounded-xl bg-white/10 border border-white/10 text-sky-300">Visa / Master</div>
-                <div class="py-2 px-2.5 rounded-xl bg-white/10 border border-white/10 text-emerald-300">SSLCommerz</div>
-                <div class="py-2 px-2.5 rounded-xl bg-white/10 border border-white/10 text-slate-200">Bank / Campus
-                </div>
+            <!-- Clean Numbered Key Highlights -->
+            <div class="space-y-3 pt-1">
+              <div class="flex items-baseline gap-3 text-sm text-emerald-50/90">
+                <span class="text-xs font-mono font-bold text-emerald-400/90 shrink-0">01</span>
+                <span>কোডিং ছাড়াই n8n, Make.com ও Autonomous AI Agent মাস্টারি</span>
+              </div>
+              <div class="flex items-baseline gap-3 text-sm text-emerald-50/90">
+                <span class="text-xs font-mono font-bold text-emerald-400/90 shrink-0">02</span>
+                <span>সারা দেশের ৬৪ জেলায় ফিজিক্যাল কম্পিউটার ল্যাব ও মেন্টর সাপোর্ট</span>
+              </div>
+              <div class="flex items-baseline gap-3 text-sm text-emerald-50/90">
+                <span class="text-xs font-mono font-bold text-emerald-400/90 shrink-0">03</span>
+                <span>সরকারি NSDA ভেরিফাইড সার্টিফিকেট ও লাইফটাইম ক্লাস রেকর্ডিং</span>
+              </div>
+              <div class="flex items-baseline gap-3 text-sm text-emerald-50/90">
+                <span class="text-xs font-mono font-bold text-emerald-400/90 shrink-0">04</span>
+                <span>১২০+ কর্পোরেট পার্টনারে জব প্লেসমেন্ট ও Upwork/Fiverr গাইডলাইন</span>
               </div>
             </div>
+
           </div>
 
-          <div class="pt-4 border-t border-white/10 space-y-2 text-xs text-slate-300">
-            <div class="flex items-center gap-2">
-              <i data-lucide="shield-check" class="w-4 h-4 text-emerald-400 shrink-0"></i>
-              <span>১০০% নিরাপদ পেমেন্ট ও তাৎক্ষণিক মানি-রিসিট</span>
+          <!-- Clean Direct Helpline Footer -->
+          <div class="pt-5 border-t border-white/10 flex items-end justify-between gap-4">
+            <div>
+              <div class="text-xs text-emerald-200/75 font-semibold">সরাসরি ভর্তি ও কাউন্সেলিং হটলাইন</div>
+              <a href="tel:01550666900"
+                class="text-lg sm:text-xl font-black text-white tracking-wide hover:text-emerald-300 transition mt-0.5 inline-block">
+                ০১৫৫০-৬৬৬৯০০
+              </a>
             </div>
-            <div class="flex items-center gap-2">
-              <i data-lucide="phone-call" class="w-4 h-4 text-emerald-400 shrink-0"></i>
-              <span>ভর্তি সহায়তা হটলাইন: <a href="tel:01550666900"
-                  class="text-white font-extrabold underline">০১৫৫০-৬৬৬৯০০</a></span>
+            <div class="text-right text-xs text-emerald-200/70 font-medium">
+              প্রতিদিন<br>সকাল ৯টা – রাত ৯টা
             </div>
           </div>
         </div>
@@ -5059,10 +5292,10 @@
         <div id="sec-register" class="lg:col-span-7 bg-white glass-card-elevated rounded-3xl p-6 sm:p-8 scroll-mt-36">
           <div class="mb-5">
             <h3 class="text-xl sm:text-2xl font-black text-slate-900">
-              অনলাইন ভর্তি আবেদন / ফ্রি কাউন্সেলিং ফরম
+              অনলাইন ভর্তি আবেদন
             </h3>
             <p class="text-sm sm:text-[15px] text-slate-500 mt-1">
-              নিচের তথ্যগুলো পূরণ করুন—আমাদের অ্যাডমিশন টিম ১০ মিনিটের মধ্যে আপনার সাথে যোগাযোগ করে সিট কনফার্ম করবে।
+              নিচের তথ্যগুলো পূরণ করুন—আমাদের অ্যাডমিশন টিম কিছুক্ষণের মধ্যে আপনার সাথে যোগাযোগ করে সিট কনফার্ম করবে।
             </p>
           </div>
 
@@ -5112,9 +5345,10 @@
                 <label class="block text-xs font-bold text-slate-700 mb-1.5">ক্লাসের ধরন *</label>
                 <select required
                   class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm bg-white focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 focus:outline-none">
-                  <option>অনলাইন লাইভ + ৬৪ জেলা ফিজিক্যাল ল্যাব</option>
+                  <option>অনলাইন + ফিজিক্যাল ল্যাব</option>
                   <option>শুধু অনলাইন লাইভ ব্যাচ</option>
                   <option>সরাসরি ক্যাম্পাস ক্লাস</option>
+                  <option>শুধু রেকর্ডিং ক্লাস</option>
                 </select>
               </div>
               <div>
@@ -5122,10 +5356,30 @@
                 <select required
                   class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm bg-white focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 focus:outline-none">
                   <option>এককালীন পেমেন্ট (৳ ৬,৫০০ — ৫৬% ছাড়)</option>
-                  <option>০% সুদে ৩ মাসের কিস্তি (৳ ২,১৬৬/মাস)</option>
+                  <option>৩ মাসের কিস্তি</option>
                   <option>আগে ফ্রি ক্যারিয়ার কাউন্সেলিং নিতে চাই</option>
                 </select>
               </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1.5">কোর্স নির্বাচন করুন *</label>
+              <select required
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm bg-white focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 focus:outline-none">
+                <option selected>Master AI Automation &amp; Autonomous Agents (No-Code)</option>
+                <option>Full-Stack MERN &amp; Next.js Professional</option>
+                <option>Digital Marketing &amp; AI Growth Automation</option>
+                <option>Graphic Design &amp; UI/UX Masterclass</option>
+                <option>Cyber Security &amp; Ethical Hacking</option>
+                <option>Video Editing &amp; Motion Graphics</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1.5">আপনার মেসেজ বা প্রশ্ন (ঐচ্ছিক)</label>
+              <textarea rows="3"
+                placeholder="কোর্স, ব্যাচ টাইম বা কিস্তি সম্পর্কে আপনার কোনো প্রশ্ন থাকলে এখানে লিখুন..."
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 focus:outline-none resize-y"></textarea>
             </div>
 
             <button type="submit"
@@ -5155,6 +5409,461 @@
 
       <!-- Rendered by JS -->
       <div id="faq-accordion-container" class="space-y-3"></div>
+    </div>
+  </section>
+
+  <!-- 18B. STUDENTS ALSO CONSIDERED (RELATED COURSES CROSS-SELL) -->
+  <section id="sec-related-courses" class="py-12 sm:py-16 relative bg-white/70 scroll-mt-32">
+    <div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-9">
+        <div>
+          <h2 class="text-2xl sm:text-4xl lg:text-[42px] !leading-[1.28] font-black text-slate-900 tracking-tight">
+            Students Also Considered
+          </h2>
+          <p class="text-[15px] sm:text-base text-slate-600 mt-1.5">
+            এই কোর্সের পাশাপাশি শিক্ষার্থীরা আরও যে ক্যারিয়ার-ফোকাসড প্রোগ্রামগুলো সবচেয়ে বেশি পছন্দ করছেন
+          </p>
+        </div>
+        <a href="courses.html"
+          class="self-start sm:self-auto inline-flex items-center gap-1.5 text-sm font-extrabold text-emerald-700 hover:text-emerald-800 hover:underline shrink-0">
+          <span>সকল কোর্স দেখুন</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- ================= CARD 1: FULL STACK WEB (EXACT HOMEPAGE CARD) ================= -->
+        <div
+          class="course-card bg-white rounded-3xl border border-slate-200 hover:border-emerald-500/40 overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 cursor-pointer group"
+          onclick="if(!event.target.closest('a, button')) window.location.href='course-details.html'">
+          <div>
+            <!-- Thumbnail & Badges -->
+            <div class="relative aspect-video overflow-hidden bg-slate-900">
+              <img src="assets/courses/course-mern-fullstack.jpg" alt="Full-Stack MERN &amp; Next.js 16 Professional"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none"></div>
+
+              <!-- Top Left Badges -->
+              <div class="absolute top-3 left-3 flex flex-wrap gap-1.5 z-10">
+                <span class="px-2.5 py-1 rounded-lg text-[10px] font-extrabold uppercase bg-brand-emerald text-white tracking-wider shadow">
+                  BESTSELLER
+                </span>
+                <span class="px-2.5 py-1 rounded-lg text-[10px] font-extrabold uppercase bg-brand-night text-white/90 border border-white/20">
+                  NSDA LEVEL 3 ALIGNED
+                </span>
+              </div>
+            </div>
+
+            <!-- Content Area -->
+            <div class="p-6 pb-3">
+              <!-- Row 1: Batch Seats Alert & Duration -->
+              <div class="flex items-center justify-between text-xs mb-2">
+                <span class="flex items-center gap-1.5 text-red-600 font-bold text-[11px]">
+                  <span class="w-1.5 h-1.5 rounded-full bg-red-600 animate-pulse"></span>
+                  Only 14 Seats Left in Batch 42
+                </span>
+                <span class="font-medium text-[11px] text-slate-500 flex items-center gap-1">
+                  <i data-lucide="clock" class="w-3.5 h-3.5 text-slate-400"></i>
+                  4 Months (48 Classes)
+                </span>
+              </div>
+
+              <!-- Row 2: Course Title -->
+              <h3 class="text-xl font-bold text-slate-900 group-hover:text-brand-forest transition leading-snug">
+                <a href="course-details.html" class="hover:text-emerald-700 transition">Full-Stack MERN &amp; Next.js 16 Professional</a>
+              </h3>
+
+              <!-- Row 3: Short Description -->
+              <p class="text-sm text-slate-500 mt-2 line-clamp-2 leading-relaxed">
+                Build modern, production-grade web applications. Master React 19, Next.js, Node.js, Express, MongoDB, Tailwind, and REST APIs.
+              </p>
+
+              <!-- Row 4: Review Rating & Course Enrollment -->
+              <div class="flex items-center gap-2 mt-3 text-xs text-slate-500 font-medium">
+                <span class="flex items-center gap-1 text-slate-800 font-bold">
+                  <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400 text-amber-400"></i>
+                  4.9
+                  <span class="text-slate-400 font-normal text-[11px]">(1,420 Reviews)</span>
+                </span>
+                <span class="text-slate-300">•</span>
+                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
+                  <i data-lucide="users" class="w-3.5 h-3.5 text-emerald-600"></i>
+                  3,850+ Enrolled
+                </span>
+                <span class="text-slate-300">•</span>
+                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
+                  <i data-lucide="layers" class="w-3.5 h-3.5 text-emerald-600"></i>
+                  12 Projects
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom: Pricing Box & Action Buttons -->
+          <div class="p-6 pt-0">
+            <div class="bg-[#F8FAF9] rounded-2xl p-4 border border-slate-200/80 mb-4">
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex items-start gap-1">
+                  <span class="text-sm font-bold text-slate-900 mt-0.5 leading-none">৳</span>
+                  <span class="text-2xl font-black text-slate-900 tracking-tight leading-none">12,000</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <span class="text-xs text-slate-400 line-through">৳ 20,000</span>
+                  <span class="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200/80 px-1.5 py-0.5 rounded">
+                    40% OFF
+                  </span>
+                </div>
+              </div>
+
+              <div class="mt-3 pt-2.5 border-t border-slate-200/70 flex items-center justify-between text-xs">
+                <div class="flex items-center gap-1.5 text-slate-500 text-[11px]">
+                  <i data-lucide="credit-card" class="w-3.5 h-3.5 text-slate-400"></i>
+                  <span>Installment Available:</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-[11px]">
+                  <span class="font-bold text-slate-800">3 x <strong class="text-emerald-700 font-extrabold">৳4,000</strong>/mo</span>
+                  <span class="text-[10px] font-extrabold text-emerald-800 bg-emerald-100/80 border border-emerald-200/80 px-1.5 py-0.5 rounded">
+                    0% Interest
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2.5">
+              <a href="course-details.html#sec-curriculum"
+                class="py-2.5 px-3 rounded-xl text-xs font-bold text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 hover:border-emerald-500/40 hover:text-emerald-700 transition text-center flex items-center justify-center gap-1.5 shadow-xs">
+                <i data-lucide="file-text" class="w-3.5 h-3.5 text-slate-400"></i>
+                <span>Syllabus</span>
+              </a>
+              <a href="course-details.html"
+                class="py-2.5 px-3 rounded-xl text-xs font-bold text-white bg-brand-forest hover:bg-brand-dark transition text-center shadow-md shadow-brand-forest/20 flex items-center justify-center gap-1.5">
+                <span>বিস্তারিত দেখুন</span>
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= CARD 2: DIGITAL MARKETING & AI (EXACT HOMEPAGE CARD) ================= -->
+        <div
+          class="course-card bg-white rounded-3xl border border-slate-200 hover:border-emerald-500/40 overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 cursor-pointer group"
+          onclick="if(!event.target.closest('a, button')) window.location.href='course-details.html'">
+          <div>
+            <!-- Thumbnail & Badges -->
+            <div class="relative aspect-video overflow-hidden bg-slate-900">
+              <img src="assets/courses/course-digital-marketing-ai.jpg" alt="Digital Marketing &amp; AI Growth Automation"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none"></div>
+
+              <!-- Top Left Badges -->
+              <div class="absolute top-3 left-3 flex flex-wrap gap-1.5 z-10">
+                <span class="px-2.5 py-1 rounded-lg text-[10px] font-extrabold uppercase bg-amber-500 text-white tracking-wider shadow">
+                  HIGH EARNINGS
+                </span>
+                <span class="px-2.5 py-1 rounded-lg text-[10px] font-extrabold uppercase bg-brand-night text-white/90 border border-white/20">
+                  AI AUTOMATION 2026
+                </span>
+              </div>
+            </div>
+
+            <!-- Content Area -->
+            <div class="p-6 pb-3">
+              <!-- Row 1: Batch Seats Alert & Duration -->
+              <div class="flex items-center justify-between text-xs mb-2">
+                <span class="flex items-center gap-1.5 text-red-600 font-bold text-[11px]">
+                  <span class="w-1.5 h-1.5 rounded-full bg-red-600 animate-pulse"></span>
+                  Only 9 Seats Left in Batch 42
+                </span>
+                <span class="font-medium text-[11px] text-slate-500 flex items-center gap-1">
+                  <i data-lucide="clock" class="w-3.5 h-3.5 text-slate-400"></i>
+                  3.5 Months (42 Classes)
+                </span>
+              </div>
+
+              <!-- Row 2: Course Title -->
+              <h3 class="text-xl font-bold text-slate-900 group-hover:text-brand-forest transition leading-snug">
+                <a href="course-details.html" class="hover:text-emerald-700 transition">Digital Marketing &amp; AI Growth Automation</a>
+              </h3>
+
+              <!-- Row 3: Short Description -->
+              <p class="text-sm text-slate-500 mt-2 line-clamp-2 leading-relaxed">
+                Master advanced SEO, Google Ads, Meta Ads Manager, GA4 Server-Side tracking, and AI content automation for international agency scaling.
+              </p>
+
+              <!-- Row 4: Review Rating & Course Enrollment -->
+              <div class="flex items-center gap-2 mt-3 text-xs text-slate-500 font-medium">
+                <span class="flex items-center gap-1 text-slate-800 font-bold">
+                  <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400 text-amber-400"></i>
+                  4.9
+                  <span class="text-slate-400 font-normal text-[11px]">(1,890 Reviews)</span>
+                </span>
+                <span class="text-slate-300">•</span>
+                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
+                  <i data-lucide="users" class="w-3.5 h-3.5 text-emerald-600"></i>
+                  4,200+ Enrolled
+                </span>
+                <span class="text-slate-300">•</span>
+                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
+                  <i data-lucide="layers" class="w-3.5 h-3.5 text-emerald-600"></i>
+                  8 Projects
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom: Pricing Box & Action Buttons -->
+          <div class="p-6 pt-0">
+            <div class="bg-[#F8FAF9] rounded-2xl p-4 border border-slate-200/80 mb-4">
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex items-start gap-1">
+                  <span class="text-sm font-bold text-slate-900 mt-0.5 leading-none">৳</span>
+                  <span class="text-2xl font-black text-slate-900 tracking-tight leading-none">10,000</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <span class="text-xs text-slate-400 line-through">৳ 18,000</span>
+                  <span class="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200/80 px-1.5 py-0.5 rounded">
+                    44% OFF
+                  </span>
+                </div>
+              </div>
+
+              <div class="mt-3 pt-2.5 border-t border-slate-200/70 flex items-center justify-between text-xs">
+                <div class="flex items-center gap-1.5 text-slate-500 text-[11px]">
+                  <i data-lucide="credit-card" class="w-3.5 h-3.5 text-slate-400"></i>
+                  <span>Installment Available:</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-[11px]">
+                  <span class="font-bold text-slate-800">2 x <strong class="text-emerald-700 font-extrabold">৳5,000</strong>/mo</span>
+                  <span class="text-[10px] font-extrabold text-emerald-800 bg-emerald-100/80 border border-emerald-200/80 px-1.5 py-0.5 rounded">
+                    0% Interest
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2.5">
+              <a href="course-details.html#sec-curriculum"
+                class="py-2.5 px-3 rounded-xl text-xs font-bold text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 hover:border-emerald-500/40 hover:text-emerald-700 transition text-center flex items-center justify-center gap-1.5 shadow-xs">
+                <i data-lucide="file-text" class="w-3.5 h-3.5 text-slate-400"></i>
+                <span>Syllabus</span>
+              </a>
+              <a href="course-details.html"
+                class="py-2.5 px-3 rounded-xl text-xs font-bold text-white bg-brand-forest hover:bg-brand-dark transition text-center shadow-md shadow-brand-forest/20 flex items-center justify-center gap-1.5">
+                <span>বিস্তারিত দেখুন</span>
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= CARD 3: GRAPHIC DESIGN & UI/UX (EXACT HOMEPAGE CARD) ================= -->
+        <div
+          class="course-card bg-white rounded-3xl border border-slate-200 hover:border-emerald-500/40 overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 cursor-pointer group"
+          onclick="if(!event.target.closest('a, button')) window.location.href='course-details.html'">
+          <div>
+            <!-- Thumbnail & Badges -->
+            <div class="relative aspect-video overflow-hidden bg-slate-900">
+              <img src="assets/courses/course-graphic-uiux.jpg" alt="Graphic Design &amp; UI/UX Masterclass"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none"></div>
+
+              <!-- Top Left Badges -->
+              <div class="absolute top-3 left-3 flex flex-wrap gap-1.5 z-10">
+                <span class="px-2.5 py-1 rounded-lg text-[10px] font-extrabold uppercase bg-purple-600 text-white tracking-wider shadow">
+                  POPULAR
+                </span>
+                <span class="px-2.5 py-1 rounded-lg text-[10px] font-extrabold uppercase bg-brand-night text-white/90 border border-white/20">
+                  FIGMA &amp; ADOBE
+                </span>
+              </div>
+            </div>
+
+            <!-- Content Area -->
+            <div class="p-6 pb-3">
+              <!-- Row 1: Batch Seats Alert & Duration -->
+              <div class="flex items-center justify-between text-xs mb-2">
+                <span class="flex items-center gap-1.5 text-emerald-600 font-bold text-[11px]">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-pulse"></span>
+                  Admissions Open Batch 42
+                </span>
+                <span class="font-medium text-[11px] text-slate-500 flex items-center gap-1">
+                  <i data-lucide="clock" class="w-3.5 h-3.5 text-slate-400"></i>
+                  4 Months (48 Classes)
+                </span>
+              </div>
+
+              <!-- Row 2: Course Title -->
+              <h3 class="text-xl font-bold text-slate-900 group-hover:text-brand-forest transition leading-snug">
+                <a href="course-details.html" class="hover:text-emerald-700 transition">Graphic Design &amp; UI/UX Masterclass</a>
+              </h3>
+
+              <!-- Row 3: Short Description -->
+              <p class="text-sm text-slate-500 mt-2 line-clamp-2 leading-relaxed">
+                Create conversion-focused brand identities, commercial packaging, mobile app UI in Figma, and high-impact marketplace assets.
+              </p>
+
+              <!-- Row 4: Review Rating & Course Enrollment -->
+              <div class="flex items-center gap-2 mt-3 text-xs text-slate-500 font-medium">
+                <span class="flex items-center gap-1 text-slate-800 font-bold">
+                  <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400 text-amber-400"></i>
+                  4.9
+                  <span class="text-slate-400 font-normal text-[11px]">(1,670 Reviews)</span>
+                </span>
+                <span class="text-slate-300">•</span>
+                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
+                  <i data-lucide="users" class="w-3.5 h-3.5 text-emerald-600"></i>
+                  3,500+ Enrolled
+                </span>
+                <span class="text-slate-300">•</span>
+                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
+                  <i data-lucide="layers" class="w-3.5 h-3.5 text-emerald-600"></i>
+                  15 Projects
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom: Pricing Box & Action Buttons -->
+          <div class="p-6 pt-0">
+            <div class="bg-[#F8FAF9] rounded-2xl p-4 border border-slate-200/80 mb-4">
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex items-start gap-1">
+                  <span class="text-sm font-bold text-slate-900 mt-0.5 leading-none">৳</span>
+                  <span class="text-2xl font-black text-slate-900 tracking-tight leading-none">10,000</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <span class="text-xs text-slate-400 line-through">৳ 16,000</span>
+                  <span class="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200/80 px-1.5 py-0.5 rounded">
+                    38% OFF
+                  </span>
+                </div>
+              </div>
+
+              <div class="mt-3 pt-2.5 border-t border-slate-200/70 flex items-center justify-between text-xs">
+                <div class="flex items-center gap-1.5 text-slate-500 text-[11px]">
+                  <i data-lucide="credit-card" class="w-3.5 h-3.5 text-slate-400"></i>
+                  <span>Installment Available:</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-[11px]">
+                  <span class="font-bold text-slate-800">2 x <strong class="text-emerald-700 font-extrabold">৳5,000</strong>/mo</span>
+                  <span class="text-[10px] font-extrabold text-emerald-800 bg-emerald-100/80 border border-emerald-200/80 px-1.5 py-0.5 rounded">
+                    0% Interest
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2.5">
+              <a href="course-details.html#sec-curriculum"
+                class="py-2.5 px-3 rounded-xl text-xs font-bold text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 hover:border-emerald-500/40 hover:text-emerald-700 transition text-center flex items-center justify-center gap-1.5 shadow-xs">
+                <i data-lucide="file-text" class="w-3.5 h-3.5 text-slate-400"></i>
+                <span>Syllabus</span>
+              </a>
+              <a href="course-details.html"
+                class="py-2.5 px-3 rounded-xl text-xs font-bold text-white bg-brand-forest hover:bg-brand-dark transition text-center shadow-md shadow-brand-forest/20 flex items-center justify-center gap-1.5">
+                <span>বিস্তারিত দেখুন</span>
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 18C. RELEVANT BLOG POSTS (EXACT HOMEPAGE BLOG DESIGN) -->
+  <section id="sec-blogs" class="py-12 sm:py-16 relative scroll-mt-32">
+    <div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <h2 class="text-2xl sm:text-4xl lg:text-[42px] !leading-[1.28] font-black text-slate-900 tracking-tight">
+            Relevant Blog Posts &amp; AI Guides
+          </h2>
+          <p class="text-slate-600 text-[15px] sm:text-base mt-1.5">
+            আমাদের সিনিয়র ট্রেইনারদের লেখা AI অটোমেশন, n8n ওয়ার্কফ্লো ও ফ্রিল্যান্সিং ক্যারিয়ার গাইডলাইন।
+          </p>
+        </div>
+        <a href="blog.html"
+          class="self-start md:self-auto inline-flex items-center gap-1.5 text-sm font-extrabold text-emerald-700 hover:text-emerald-800 hover:underline shrink-0">
+          <span>সকল ব্লগ পড়ুন</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+
+        <!-- Blog 1 -->
+        <article
+          class="bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+          <div class="p-6">
+            <div class="flex items-center gap-2 text-xs text-slate-500 mb-3">
+              <span class="font-bold text-brand-emerald">AI Automation</span>
+              <span>•</span>
+              <span>6 Min Read</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 group-hover:text-brand-forest transition leading-snug">
+              <a href="blog.html">n8n vs Make.com: ২০২৬ সালে নো-কোড AI এজেন্ট তৈরিতে কোনটি সেরা?</a>
+            </h3>
+            <p class="text-sm text-slate-600 mt-2.5 line-clamp-3 leading-relaxed">
+              সেল্ফ-হোস্টিং কস্ট, Webhook স্পিড, RAG নলেজ-বেস ইন্টিগ্রেশন এবং এন্টারপ্রাইজ ক্লায়েন্ট ডেলিভারির ক্ষেত্রে n8n ও Make.com-এর বাস্তব তুলনামূলক গাইড।
+            </p>
+          </div>
+          <div class="px-6 py-4 border-t border-slate-100 flex items-center justify-between text-xs mt-2">
+            <span class="text-slate-500 font-medium">By Anoy Chandra Pal</span>
+            <a href="blog.html" class="font-bold text-brand-forest hover:underline">Read Article &rarr;</a>
+          </div>
+        </article>
+
+        <!-- Blog 2 -->
+        <article
+          class="bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+          <div class="p-6">
+            <div class="flex items-center gap-2 text-xs text-slate-500 mb-3">
+              <span class="font-bold text-blue-600">Freelancing &amp; Growth</span>
+              <span>•</span>
+              <span>8 Min Read</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 group-hover:text-brand-forest transition leading-snug">
+              <a href="blog.html">বাংলাদেশ থেকে Upwork ও Fiverr-এ $1,000+ AI Automation ক্লায়েন্ট পাওয়ার রোডম্যাপ</a>
+            </h3>
+            <p class="text-sm text-slate-600 mt-2.5 line-clamp-3 leading-relaxed">
+              সাধারণ গিগ থেকে বের হয়ে কীভাবে হাই-টিকেট AI চ্যাটবট, CRM অটোমেশন ও উইনিং প্রপোজাল দিয়ে আন্তর্জাতিক ক্লায়েন্ট ক্লোজ করবেন তার প্র্যাকটিক্যাল ব্লুপ্রিন্ট।
+            </p>
+          </div>
+          <div class="px-6 py-4 border-t border-slate-100 flex items-center justify-between text-xs mt-2">
+            <span class="text-slate-500 font-medium">By MD Sohel Rana</span>
+            <a href="blog.html" class="font-bold text-brand-forest hover:underline">Read Article &rarr;</a>
+          </div>
+        </article>
+
+        <!-- Blog 3 -->
+        <article
+          class="bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+          <div class="p-6">
+            <div class="flex items-center gap-2 text-xs text-slate-500 mb-3">
+              <span class="font-bold text-emerald-600">Business AI</span>
+              <span>•</span>
+              <span>5 Min Read</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 group-hover:text-brand-forest transition leading-snug">
+              <a href="blog.html">WhatsApp ও Facebook Messenger-এ ২৪/৭ বাংলা AI কাস্টমার সাপোর্ট বট তৈরির কৌশল</a>
+            </h3>
+            <p class="text-sm text-slate-600 mt-2.5 line-clamp-3 leading-relaxed">
+              কোডিং ছাড়াই Official WhatsApp Cloud API, Meta Webhook এবং OpenAI GPT-4o কানেক্ট করে ই-কমার্স অর্ডার ও কাস্টমার কোয়েরি সম্পূর্ণ অটোমেট করার পূর্ণাঙ্গ ধাপ।
+            </p>
+          </div>
+          <div class="px-6 py-4 border-t border-slate-100 flex items-center justify-between text-xs mt-2">
+            <span class="text-slate-500 font-medium">By Dewan Nahin Raza</span>
+            <a href="blog.html" class="font-bold text-brand-forest hover:underline">Read Article &rarr;</a>
+          </div>
+        </article>
+
+      </div>
+
     </div>
   </section>
 
@@ -5711,6 +6420,21 @@
         toast.classList.add('translate-y-[-100px]', 'opacity-0');
         toast.classList.remove('translate-y-0', 'opacity-100');
       }, 5000);
+    }
+
+    function slideCourseReviews(direction) {
+      const track = document.getElementById('course-reviews-track');
+      if (!track) return;
+      const card = track.firstElementChild;
+      const step = card ? card.getBoundingClientRect().width + 20 : 380;
+      const maxScroll = track.scrollWidth - track.clientWidth;
+      if (direction > 0 && track.scrollLeft >= maxScroll - 8) {
+        track.scrollTo({ left: 0, behavior: 'smooth' });
+      } else if (direction < 0 && track.scrollLeft <= 8) {
+        track.scrollTo({ left: maxScroll, behavior: 'smooth' });
+      } else {
+        track.scrollBy({ left: direction * step, behavior: 'smooth' });
+      }
     }
 
     function handleCourseEnroll(e) {

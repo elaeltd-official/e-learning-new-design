@@ -241,7 +241,7 @@
 
         <!-- Brand Logo & Institutional Badge (Smaller size as requested) -->
         <div class="flex items-center gap-3 shrink-0">
-          <a href="https://e-laeltd.com" class="flex items-center group py-1">
+          <a href="index.html" class="flex items-center group py-1">
             <img src="assets/logo.webp" alt="e-Learning & Earning Ltd."
               class="h-8 sm:h-8.5 xl:h-9 w-auto object-contain transition-transform group-hover:scale-105">
           </a>
@@ -276,11 +276,18 @@
                   <span class="w-2 h-2 rounded-full bg-brand-emerald"></span>
                   <span>Explore All Course Categories &amp; Tracks</span>
                 </div>
-                <a href="courses.html"
+                <div class="flex items-center gap-4">
+                  <a href="course-details.html"
+                    class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-brand-forest text-brand-forest hover:text-white border border-emerald-200 text-xs font-extrabold transition">
+                    <span>Featured: AI Automation Course</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                  </a>
+                  <a href="courses.html"
                   class="text-xs font-extrabold text-brand-forest hover:text-brand-emerald flex items-center gap-1.5 transition group/all">
                   <span>Browse Full Course Catalog (30+)</span>
                   <i data-lucide="arrow-right" class="w-4 h-4 transform group-hover/all:translate-x-1 transition"></i>
                 </a>
+                </div>
               </div>
 
               <!-- 3-Column x 3-Row Grid: ALL 9 CATEGORIES WITH UNIQUE PILL BADGE BUTTONS -->
@@ -543,16 +550,33 @@
             </div>
           </div>
 
-          <!-- 2. 64 DISTRICT CAMPUSES -->
-          <a href="branch.html"
-            class="px-2.5 xl:px-3 py-2 text-xs xl:text-[13.5px] font-bold text-slate-700 hover:text-brand-forest hover:bg-slate-100/70 rounded-xl transition flex items-center gap-1.5 whitespace-nowrap">
-            <span class="relative flex h-2 w-2">
-              <span
-                class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-emerald opacity-75"></span>
-              <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-emerald"></span>
-            </span>
-            <span>64 District Campuses</span>
-          </a>
+          <!-- 2. 64 DISTRICT CAMPUSES (Dropdown with Gazipur Flagship) -->
+          <div class="relative group">
+            <a href="branch.html"
+              class="px-2.5 xl:px-3 py-2 text-xs xl:text-[13.5px] font-bold text-slate-700 hover:text-brand-forest hover:bg-slate-100/70 rounded-xl transition flex items-center gap-1.5 whitespace-nowrap">
+              <span class="relative flex h-2 w-2">
+                <span
+                  class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-emerald opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-emerald"></span>
+              </span>
+              <span>64 District Campuses</span>
+              <i data-lucide="chevron-down"
+                class="w-3.5 h-3.5 text-slate-400 group-hover:rotate-180 transition-transform duration-200"></i>
+            </a>
+            <div
+              class="absolute top-full left-0 w-64 p-2.5 bg-white rounded-2xl shadow-2xl border border-slate-200 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 translate-y-3 group-hover:translate-y-1 z-50 pointer-events-none group-hover:pointer-events-auto">
+              <a href="branch.html"
+                class="flex items-center gap-2.5 p-2.5 rounded-xl hover:bg-slate-50 text-xs font-bold text-slate-800 hover:text-brand-forest transition">
+                <i data-lucide="map" class="w-4 h-4 text-brand-emerald"></i>
+                <span>All 64 District Campuses</span>
+              </a>
+              <a href="branch-gazipur.html"
+                class="flex items-center gap-2.5 p-2.5 rounded-xl hover:bg-slate-50 text-xs font-bold text-brand-forest bg-brand-subtle/40 transition">
+                <i data-lucide="map-pin" class="w-4 h-4 text-brand-emerald"></i>
+                <span>Gazipur Flagship Campus</span>
+              </a>
+            </div>
+          </div>
 
           <!-- 3. SUCCESS STORIES (Solid White Dropdown) -->
           <div class="relative group">
@@ -590,7 +614,7 @@
           </div>
 
           <!-- 4. FACULTY & MENTORS -->
-          <a href="https://e-laeltd.com/trainers"
+          <a href="trainer-profile.html"
             class="px-2.5 xl:px-3 py-2 text-xs xl:text-[13.5px] font-bold text-slate-700 hover:text-brand-forest hover:bg-slate-100/70 rounded-xl transition whitespace-nowrap">
             Faculty &amp; Mentors
           </a>
@@ -678,15 +702,19 @@
           District Branches</span>
         <span class="w-2 h-2 rounded-full bg-brand-emerald animate-ping"></span>
       </a>
+      <a href="branch-gazipur.html" onclick="toggleMobileMenu()"
+        class="flex items-center gap-2.5 px-3 py-2 rounded-xl font-bold text-slate-800 hover:bg-slate-100">
+        <i data-lucide="building-2" class="w-4 h-4 text-brand-emerald"></i> Gazipur Flagship Campus
+      </a>
       <a href="https://e-laeltd.com/success-stories" onclick="toggleMobileMenu()"
         class="flex items-center gap-2.5 px-3 py-2 rounded-xl font-bold text-slate-800 hover:bg-slate-100">
         <i data-lucide="star" class="w-4 h-4 text-brand-emerald"></i> Success Stories
       </a>
-      <a href="https://e-laeltd.com/trainers" onclick="toggleMobileMenu()"
+      <a href="trainer-profile.html" onclick="toggleMobileMenu()"
         class="flex items-center gap-2.5 px-3 py-2 rounded-xl font-bold text-slate-800 hover:bg-slate-100">
         <i data-lucide="users" class="w-4 h-4 text-brand-emerald"></i> Faculty Mentors
       </a>
-      <a href="https://e-laeltd.com/news-feeds" onclick="toggleMobileMenu()"
+      <a href="blog.html" onclick="toggleMobileMenu()"
         class="flex items-center gap-2.5 px-3 py-2 rounded-xl font-bold text-slate-800 hover:bg-slate-100">
         <i data-lucide="newspaper" class="w-4 h-4 text-brand-emerald"></i> Blogs &amp; News
       </a>
