@@ -1,0 +1,1659 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expert Instructors &amp; IT Trainers | E-Learning &amp; Earning Ltd.</title>
+  <meta name="description"
+    content="Meet the industry-leading IT trainers, senior freelancers, and NSDA-aligned mentors at E-Learning &amp; Earning Ltd. across 64 districts of Bangladesh.">
+
+  <!-- Google Fonts: Plus Jakarta Sans + Inter + Hind Siliguri -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              forest: '#0B5B28',
+              emerald: '#009F41',
+              light: '#16a34a',
+              dark: '#062E14',
+              night: '#03170A',
+              gold: '#F59E0B',
+              surface: '#F8FAF9',
+              subtle: '#EBF7EE'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'Inter', '"Hind Siliguri"', 'sans-serif'],
+            bengali: ['"Hind Siliguri"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    /* Mobile Optimization: Sticky-Safe Horizontal Overflow Guard */
+    html, body {
+      overflow-x: clip;
+      max-width: 100%;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    .glass-nav {
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    /* Exact branch.html Moving Aurora & Cyber Grid Hero Animations */
+    @keyframes aurora-1 {
+      0%, 100% { transform: translate(0, 0) rotate(0deg) scale(1); }
+      50% { transform: translate(60px, 40px) rotate(180deg) scale(1.15); }
+    }
+    @keyframes aurora-2 {
+      0%, 100% { transform: translate(0, 0) rotate(0deg) scale(1); }
+      50% { transform: translate(-50px, -30px) rotate(-180deg) scale(1.1); }
+    }
+    @keyframes light-sweep {
+      0% { transform: translateX(-100%) rotate(45deg); }
+      100% { transform: translateX(200%) rotate(45deg); }
+    }
+    .ai-aurora-1 {
+      animation: aurora-1 18s ease-in-out infinite;
+    }
+    .ai-aurora-2 {
+      animation: aurora-2 22s ease-in-out infinite;
+    }
+    .ai-light-sweep-effect {
+      animation: light-sweep 12s linear infinite;
+    }
+    .ai-grid-pattern {
+      background-size: 36px 36px;
+      background-image:
+        linear-gradient(to right, rgba(52, 211, 153, 0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(52, 211, 153, 0.08) 1px, transparent 1px);
+    }
+
+    .card-hover {
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 28px -10px rgba(3, 72, 51, 0.12), 0 8px 14px -4px rgba(0, 0, 0, 0.04);
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Department Filter Buttons (Matching branch.html division-tab style) */
+    .dept-tab {
+      background: #f1f5f9;
+      color: #334155;
+      border: 1px solid #e2e8f0;
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .dept-tab:hover {
+      background: #E8F5F1;
+      color: #034833;
+      border-color: #a7f3d0;
+    }
+    .dept-tab.active {
+      background: #034833 !important;
+      color: #ffffff !important;
+      border-color: #034833 !important;
+      box-shadow: 0 4px 12px -2px rgba(3, 72, 51, 0.25) !important;
+    }
+  </style>
+</head>
+
+<body class="bg-[#F8FAF9] text-slate-800 font-sans antialiased selection:bg-brand-emerald selection:text-white">
+
+  <!-- ========================================================================= -->
+  <!-- 1. UNIFIED STICKY HEADER & MEGA MENU                                      -->
+  <!-- ========================================================================= -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 transition-all duration-300"
+    id="main-header">
+    <div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="flex items-center justify-between h-20 gap-2 xl:gap-4 flex-nowrap">
+
+        <!-- Brand Logo & Institutional Badge (Smaller size as requested) -->
+        <div class="flex items-center gap-3 shrink-0">
+          <a href="index.html" class="flex items-center group py-1">
+            <img src="assets/logo.webp" alt="e-Learning & Earning Ltd."
+              class="h-8 sm:h-8.5 xl:h-9 w-auto object-contain transition-transform group-hover:scale-105">
+          </a>
+        </div>
+
+        <!-- Desktop Navigation Links (Single Line, Container-Aligned, Full-Width Mega Menu) -->
+        <nav class="hidden lg:flex items-center gap-1 xl:gap-2 2xl:gap-3 shrink-0 static">
+
+          <!-- 1. FULL-WIDTH COURSES MEGA MENU (with bug-free mouse tracking) -->
+          <div class="group h-full flex items-center" id="courses-menu-group">
+            <button id="courses-menu-btn"
+              class="flex items-center gap-1.5 px-3 py-2 text-xs xl:text-[13.5px] font-bold text-slate-700 hover:text-brand-forest hover:bg-slate-100/70 rounded-xl transition whitespace-nowrap">
+              <i data-lucide="layout-grid" class="w-3.5 h-3.5 text-brand-emerald"></i>
+              <span>Courses</span>
+              <i data-lucide="chevron-down"
+                class="w-3.5 h-3.5 text-slate-400 group-hover:rotate-180 transition-transform duration-200"></i>
+            </button>
+
+            <!-- FULL-WIDTH MEGA MENU DROPDOWN (Spans 100% of 1380px container, Tall/Long height, Solid White, All 9 Categories) -->
+            <div id="courses-mega-menu"
+              class="absolute top-[calc(100%-2px)] left-4 sm:left-6 lg:left-8 right-4 sm:right-6 lg:right-8 w-auto bg-white rounded-3xl shadow-[0_25px_60px_-15px_rgba(0,0,0,0.2)] border border-slate-200/90 p-7 xl:p-8 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 pointer-events-none group-hover:pointer-events-auto before:absolute before:-top-4 before:left-0 before:right-0 before:h-6 before:content-['']">
+
+              <!-- Top Bar with Catalog Link (Red-marked left badge removed) -->
+              <div class="flex items-center justify-between pb-4 mb-6 border-b border-slate-100">
+                <div class="text-xs font-bold text-slate-500 uppercase tracking-wider flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-brand-emerald"></span>
+                  <span>Explore All Course Categories &amp; Tracks</span>
+                </div>
+                <div class="flex items-center gap-4">
+                  <a href="course-details.html"
+                    class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-brand-forest text-brand-forest hover:text-white border border-emerald-200 text-xs font-extrabold transition">
+                    <span>Featured: AI Automation Course</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                  </a>
+                  <a href="courses.html"
+                  class="text-xs font-extrabold text-brand-forest hover:text-brand-emerald flex items-center gap-1.5 transition group/all">
+                  <span>Browse Full Course Catalog (30+)</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4 transform group-hover/all:translate-x-1 transition"></i>
+                </a>
+                </div>
+              </div>
+
+              <!-- 3-Column x 3-Row Grid: ALL 9 CATEGORIES WITH UNIQUE PILL BADGE BUTTONS -->
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-7">
+
+                <!-- 1. Web & Software Development -->
+                <div
+                  class="flex flex-col justify-between p-3.5 rounded-2xl hover:bg-slate-50 border border-transparent hover:border-slate-100 transition group/cat">
+                  <div>
+                    <div class="flex items-center gap-2.5 mb-2">
+                      <span
+                        class="w-8 h-8 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 group-hover/cat:scale-105 transition">
+                        <i data-lucide="code-2" class="w-4 h-4"></i>
+                      </span>
+                      <h4 class="text-sm font-black text-slate-900 group-hover/cat:text-brand-forest transition">
+                        Web &amp; Software Development
+                      </h4>
+                    </div>
+                    <p class="text-xs text-slate-600 leading-relaxed pl-10 line-clamp-2">
+                      Master full-stack MERN, Next.js, Python Django &amp; enterprise web software development with live
+                      client projects.
+                    </p>
+                  </div>
+                  <div class="pt-3.5 pl-10">
+                    <a href="https://e-laeltd.com/category/web-software-development" onclick="filterCourses('web')"
+                      class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-bold bg-blue-50 text-blue-700 hover:bg-blue-600 hover:text-white border border-blue-200/80 transition group/btn shadow-xs">
+                      <span>11 Web &amp; Software Tracks</span>
+                      <i data-lucide="arrow-right"
+                        class="w-3.5 h-3.5 transform group-hover/btn:translate-x-1 transition"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- 2. Graphics and Multimedia -->
+                <div
+                  class="flex flex-col justify-between p-3.5 rounded-2xl hover:bg-slate-50 border border-transparent hover:border-slate-100 transition group/cat">
+                  <div>
+                    <div class="flex items-center gap-2.5 mb-2">
+                      <span
+                        class="w-8 h-8 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center shrink-0 group-hover/cat:scale-105 transition">
+                        <i data-lucide="palette" class="w-4 h-4"></i>
+                      </span>
+                      <h4 class="text-sm font-black text-slate-900 group-hover/cat:text-brand-forest transition">
+                        Graphics and Multimedia
+                      </h4>
+                    </div>
+                    <p class="text-xs text-slate-600 leading-relaxed pl-10 line-clamp-2">
+                      Industry-grade UI/UX design in Figma, brand identity, 3D Blender modeling, CGI &amp; commercial
+                      video editing.
+                    </p>
+                  </div>
+                  <div class="pt-3.5 pl-10">
+                    <a href="https://e-laeltd.com/category/graphic-multimedia" onclick="filterCourses('graphics')"
+                      class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-bold bg-purple-50 text-purple-700 hover:bg-purple-600 hover:text-white border border-purple-200/80 transition group/btn shadow-xs">
+                      <span>5 Creative &amp; 3D Tracks</span>
+                      <i data-lucide="arrow-right"
+                        class="w-3.5 h-3.5 transform group-hover/btn:translate-x-1 transition"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- 3. Digital Marketing -->
+                <div
+                  class="flex flex-col justify-between p-3.5 rounded-2xl hover:bg-slate-50 border border-transparent hover:border-slate-100 transition group/cat">
+                  <div>
+                    <div class="flex items-center gap-2.5 mb-2">
+                      <span
+                        class="w-8 h-8 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center shrink-0 group-hover/cat:scale-105 transition">
+                        <i data-lucide="trending-up" class="w-4 h-4"></i>
+                      </span>
+                      <h4 class="text-sm font-black text-slate-900 group-hover/cat:text-brand-forest transition">
+                        Digital Marketing
+                      </h4>
+                    </div>
+                    <p class="text-xs text-slate-600 leading-relaxed pl-10 line-clamp-2">
+                      Performance Meta &amp; Google Ads, technical SEO audits, GA4 data analytics, and AI-driven growth
+                      automation.
+                    </p>
+                  </div>
+                  <div class="pt-3.5 pl-10">
+                    <a href="https://e-laeltd.com/category/digital-marketing" onclick="filterCourses('marketing')"
+                      class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-bold bg-amber-50 text-amber-800 hover:bg-amber-600 hover:text-white border border-amber-200/80 transition group/btn shadow-xs">
+                      <span>3 Marketing &amp; AI Tracks</span>
+                      <i data-lucide="arrow-right"
+                        class="w-3.5 h-3.5 transform group-hover/btn:translate-x-1 transition"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- 4. Networking -->
+                <div
+                  class="flex flex-col justify-between p-3.5 rounded-2xl hover:bg-slate-50 border border-transparent hover:border-slate-100 transition group/cat">
+                  <div>
+                    <div class="flex items-center gap-2.5 mb-2">
+                      <span
+                        class="w-8 h-8 rounded-xl bg-cyan-50 text-cyan-600 flex items-center justify-center shrink-0 group-hover/cat:scale-105 transition">
+                        <i data-lucide="network" class="w-4 h-4"></i>
+                      </span>
+                      <h4 class="text-sm font-black text-slate-900 group-hover/cat:text-brand-forest transition">
+                        Networking
+                      </h4>
+                    </div>
+                    <p class="text-xs text-slate-600 leading-relaxed pl-10 line-clamp-2">
+                      Hands-on Cisco CCNA routing, MikroTik MTCNA administration, physical router hardware labs &amp;
+                      server configuration.
+                    </p>
+                  </div>
+                  <div class="pt-3.5 pl-10">
+                    <a href="https://e-laeltd.com/category/networking" onclick="filterCourses('cyber')"
+                      class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-bold bg-cyan-50 text-cyan-800 hover:bg-cyan-600 hover:text-white border border-cyan-200/80 transition group/btn shadow-xs">
+                      <span>CCNA &amp; Server Labs</span>
+                      <i data-lucide="arrow-right"
+                        class="w-3.5 h-3.5 transform group-hover/btn:translate-x-1 transition"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- 5. Cyber Security -->
+                <div
+                  class="flex flex-col justify-between p-3.5 rounded-2xl hover:bg-slate-50 border border-transparent hover:border-slate-100 transition group/cat">
+                  <div>
+                    <div class="flex items-center gap-2.5 mb-2">
+                      <span
+                        class="w-8 h-8 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 group-hover/cat:scale-105 transition">
+                        <i data-lucide="shield" class="w-4 h-4"></i>
+                      </span>
+                      <h4 class="text-sm font-black text-slate-900 group-hover/cat:text-brand-forest transition">
+                        Cyber Security
+                      </h4>
+                    </div>
+                    <p class="text-xs text-slate-600 leading-relaxed pl-10 line-clamp-2">
+                      Certified ethical hacking, SOC defensive operations, threat intelligence, vulnerability assessment
+                      &amp; Linux defense.
+                    </p>
+                  </div>
+                  <div class="pt-3.5 pl-10">
+                    <a href="https://e-laeltd.com/category/cyber-security" onclick="filterCourses('cyber')"
+                      class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-bold bg-emerald-50 text-emerald-800 hover:bg-emerald-600 hover:text-white border border-emerald-200/80 transition group/btn shadow-xs">
+                      <span>4 Cyber Defense Tracks</span>
+                      <i data-lucide="arrow-right"
+                        class="w-3.5 h-3.5 transform group-hover/btn:translate-x-1 transition"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- 6. Competency Based Training (CBT&A) -->
+                <div
+                  class="flex flex-col justify-between p-3.5 rounded-2xl hover:bg-slate-50 border border-transparent hover:border-slate-100 transition group/cat">
+                  <div>
+                    <div class="flex items-center gap-2.5 mb-2">
+                      <span
+                        class="w-8 h-8 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center shrink-0 group-hover/cat:scale-105 transition">
+                        <i data-lucide="award" class="w-4 h-4"></i>
+                      </span>
+                      <h4 class="text-sm font-black text-slate-900 group-hover/cat:text-brand-forest transition">
+                        Competency Based Training
+                      </h4>
+                    </div>
+                    <p class="text-xs text-slate-600 leading-relaxed pl-10 line-clamp-2">
+                      National Skills Development Authority (NSDA) certified Level 3 &amp; Level 4 IT support and
+                      graphics assessment tracks.
+                    </p>
+                  </div>
+                  <div class="pt-3.5 pl-10">
+                    <a href="https://e-laeltd.com/category/competency-based-training" onclick="filterCourses('cbta')"
+                      class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-bold bg-teal-50 text-teal-800 hover:bg-teal-600 hover:text-white border border-teal-200/80 transition group/btn shadow-xs">
+                      <span>NSDA L3/L4 Certified</span>
+                      <i data-lucide="arrow-right"
+                        class="w-3.5 h-3.5 transform group-hover/btn:translate-x-1 transition"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- 7. Basic -->
+                <div
+                  class="flex flex-col justify-between p-3.5 rounded-2xl hover:bg-slate-50 border border-transparent hover:border-slate-100 transition group/cat">
+                  <div>
+                    <div class="flex items-center gap-2.5 mb-2">
+                      <span
+                        class="w-8 h-8 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0 group-hover/cat:scale-105 transition">
+                        <i data-lucide="monitor" class="w-4 h-4"></i>
+                      </span>
+                      <h4 class="text-sm font-black text-slate-900 group-hover/cat:text-brand-forest transition">
+                        Basic
+                      </h4>
+                    </div>
+                    <p class="text-xs text-slate-600 leading-relaxed pl-10 line-clamp-2">
+                      Fundamental computer literacy, advanced Microsoft Excel formulas, corporate office documentation
+                      &amp; typing speed.
+                    </p>
+                  </div>
+                  <div class="pt-3.5 pl-10">
+                    <a href="https://e-laeltd.com/category/basic" onclick="filterCourses('all')"
+                      class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-bold bg-indigo-50 text-indigo-700 hover:bg-indigo-600 hover:text-white border border-indigo-200/80 transition group/btn shadow-xs">
+                      <span>2 Office &amp; Excel Tracks</span>
+                      <i data-lucide="arrow-right"
+                        class="w-3.5 h-3.5 transform group-hover/btn:translate-x-1 transition"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- 8. Institute Program -->
+                <div
+                  class="flex flex-col justify-between p-3.5 rounded-2xl hover:bg-slate-50 border border-transparent hover:border-slate-100 transition group/cat">
+                  <div>
+                    <div class="flex items-center gap-2.5 mb-2">
+                      <span
+                        class="w-8 h-8 rounded-xl bg-orange-50 text-orange-600 flex items-center justify-center shrink-0 group-hover/cat:scale-105 transition">
+                        <i data-lucide="cpu" class="w-4 h-4"></i>
+                      </span>
+                      <h4 class="text-sm font-black text-slate-900 group-hover/cat:text-brand-forest transition">
+                        Institute Program
+                      </h4>
+                    </div>
+                    <p class="text-xs text-slate-600 leading-relaxed pl-10 line-clamp-2">
+                      Cutting-edge AI prompt engineering, international B2B lead generation &amp; specialized
+                      institutional corporate programs.
+                    </p>
+                  </div>
+                  <div class="pt-3.5 pl-10">
+                    <a href="https://e-laeltd.com/category/institute-program" onclick="filterCourses('all')"
+                      class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-bold bg-orange-50 text-orange-800 hover:bg-orange-600 hover:text-white border border-orange-200/80 transition group/btn shadow-xs">
+                      <span>AI &amp; Lead Gen Programs</span>
+                      <i data-lucide="arrow-right"
+                        class="w-3.5 h-3.5 transform group-hover/btn:translate-x-1 transition"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- 9. Others -->
+                <div
+                  class="flex flex-col justify-between p-3.5 rounded-2xl hover:bg-slate-50 border border-transparent hover:border-slate-100 transition group/cat">
+                  <div>
+                    <div class="flex items-center gap-2.5 mb-2">
+                      <span
+                        class="w-8 h-8 rounded-xl bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 group-hover/cat:scale-105 transition">
+                        <i data-lucide="layers" class="w-4 h-4"></i>
+                      </span>
+                      <h4 class="text-sm font-black text-slate-900 group-hover/cat:text-brand-forest transition">
+                        Others
+                      </h4>
+                    </div>
+                    <p class="text-xs text-slate-600 leading-relaxed pl-10 line-clamp-2">
+                      Professional English communication for global freelancing, 1-on-1 marketplace account approvals
+                      &amp; career coaching.
+                    </p>
+                  </div>
+                  <div class="pt-3.5 pl-10">
+                    <a href="https://e-laeltd.com/category/other-courses" onclick="filterCourses('all')"
+                      class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-800 hover:bg-slate-700 hover:text-white border border-slate-200 transition group/btn shadow-xs">
+                      <span>Freelance &amp; Placement</span>
+                      <i data-lucide="arrow-right"
+                        class="w-3.5 h-3.5 transform group-hover/btn:translate-x-1 transition"></i>
+                    </a>
+                  </div>
+                </div>
+
+              </div>
+
+            </div>
+          </div>
+
+          <!-- 2. 64 DISTRICT CAMPUSES (Dropdown with Gazipur Flagship) -->
+          <div class="relative group">
+            <a href="branch.html"
+              class="px-2.5 xl:px-3 py-2 text-xs xl:text-[13.5px] font-bold text-slate-700 hover:text-brand-forest hover:bg-slate-100/70 rounded-xl transition flex items-center gap-1.5 whitespace-nowrap">
+              <span class="relative flex h-2 w-2">
+                <span
+                  class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-emerald opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-emerald"></span>
+              </span>
+              <span>64 District Campuses</span>
+              <i data-lucide="chevron-down"
+                class="w-3.5 h-3.5 text-slate-400 group-hover:rotate-180 transition-transform duration-200"></i>
+            </a>
+            <div
+              class="absolute top-full left-0 w-64 p-2.5 bg-white rounded-2xl shadow-2xl border border-slate-200 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 translate-y-3 group-hover:translate-y-1 z-50 pointer-events-none group-hover:pointer-events-auto">
+              <a href="branch.html"
+                class="flex items-center gap-2.5 p-2.5 rounded-xl hover:bg-slate-50 text-xs font-bold text-slate-800 hover:text-brand-forest transition">
+                <i data-lucide="map" class="w-4 h-4 text-brand-emerald"></i>
+                <span>All 64 District Campuses</span>
+              </a>
+              <a href="branch-gazipur.html"
+                class="flex items-center gap-2.5 p-2.5 rounded-xl hover:bg-slate-50 text-xs font-bold text-brand-forest bg-brand-subtle/40 transition">
+                <i data-lucide="map-pin" class="w-4 h-4 text-brand-emerald"></i>
+                <span>Gazipur Flagship Campus</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- 3. SUCCESS STORIES (Solid White Dropdown) -->
+          <div class="relative group">
+            <a href="https://e-laeltd.com/success-stories"
+              class="flex items-center gap-1 px-2.5 xl:px-3 py-2 text-xs xl:text-[13.5px] font-bold text-slate-700 hover:text-brand-forest hover:bg-slate-100/70 rounded-xl transition whitespace-nowrap">
+              <span>Success Stories</span>
+              <i data-lucide="chevron-down"
+                class="w-3.5 h-3.5 text-slate-400 group-hover:rotate-180 transition-transform duration-200"></i>
+            </a>
+
+            <!-- Solid White Submenu -->
+            <div
+              class="absolute top-full left-0 w-64 p-2.5 bg-white rounded-2xl shadow-2xl border border-slate-200 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 translate-y-3 group-hover:translate-y-1 z-50 pointer-events-none group-hover:pointer-events-auto">
+              <a href="https://e-laeltd.com/success-stories"
+                class="flex items-center gap-2.5 p-2.5 rounded-xl hover:bg-slate-50 text-xs font-bold text-slate-800 hover:text-brand-forest transition">
+                <i data-lucide="star" class="w-4 h-4 text-brand-emerald"></i>
+                <span>Student Success Stories</span>
+              </a>
+              <a href="https://e-laeltd.com/success-freelancers"
+                class="flex items-center gap-2.5 p-2.5 rounded-xl hover:bg-slate-50 text-xs font-bold text-slate-800 hover:text-brand-forest transition">
+                <i data-lucide="badge-dollar-sign" class="w-4 h-4 text-brand-emerald"></i>
+                <span>Verified Freelancers</span>
+              </a>
+              <a href="https://e-laeltd.com/recent-job-placements"
+                class="flex items-center gap-2.5 p-2.5 rounded-xl hover:bg-slate-50 text-xs font-bold text-slate-800 hover:text-brand-forest transition">
+                <i data-lucide="briefcase" class="w-4 h-4 text-brand-emerald"></i>
+                <span>Job Placements</span>
+              </a>
+              <a href="https://dydaiproject.com/apply" target="_blank"
+                class="flex items-center gap-2.5 p-2.5 rounded-xl hover:bg-slate-50 text-xs font-bold text-brand-forest bg-brand-subtle/50 transition">
+                <i data-lucide="external-link" class="w-4 h-4 text-brand-emerald"></i>
+                <span>DYD AI Project 64</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- 4. FACULTY & MENTORS -->
+          <a href="trainers.html"
+            class="px-2.5 xl:px-3 py-2 text-xs xl:text-[13.5px] font-bold text-slate-700 hover:text-brand-forest hover:bg-slate-100/70 rounded-xl transition whitespace-nowrap">
+            Faculty &amp; Mentors
+          </a>
+
+          <!-- 5. INSIGHTS / NEWS (Solid White Dropdown) -->
+          <div class="relative group">
+            <a href="https://e-laeltd.com/news-feeds"
+              class="flex items-center gap-1 px-2.5 xl:px-3 py-2 text-xs xl:text-[13.5px] font-bold text-slate-700 hover:text-brand-forest hover:bg-slate-100/70 rounded-xl transition whitespace-nowrap">
+              <span>Insights</span>
+              <i data-lucide="chevron-down"
+                class="w-3.5 h-3.5 text-slate-400 group-hover:rotate-180 transition-transform duration-200"></i>
+            </a>
+
+            <!-- Solid White Submenu -->
+            <div
+              class="absolute top-full right-0 w-60 p-2.5 bg-white rounded-2xl shadow-2xl border border-slate-200 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 translate-y-3 group-hover:translate-y-1 z-50 pointer-events-none group-hover:pointer-events-auto">
+              <a href="https://e-laeltd.com/news-feeds"
+                class="flex items-center gap-2.5 p-2.5 rounded-xl hover:bg-slate-50 text-xs font-bold text-slate-800 hover:text-brand-forest transition">
+                <i data-lucide="newspaper" class="w-4 h-4 text-brand-emerald"></i>
+                <span>News &amp; Updates</span>
+              </a>
+              <a href="blog.html"
+                class="flex items-center gap-2.5 p-2.5 rounded-xl hover:bg-slate-50 text-xs font-bold text-slate-800 hover:text-brand-forest transition">
+                <i data-lucide="book-open" class="w-4 h-4 text-brand-emerald"></i>
+                <span>Latest Blogs</span>
+              </a>
+              <a href="https://e-laeltd.com/image-gallery"
+                class="flex items-center gap-2.5 p-2.5 rounded-xl hover:bg-slate-50 text-xs font-bold text-slate-800 hover:text-brand-forest transition">
+                <i data-lucide="image" class="w-4 h-4 text-brand-emerald"></i>
+                <span>Campus Photo Gallery</span>
+              </a>
+              <a href="https://e-laeltd.com/video-gallery"
+                class="flex items-center gap-2.5 p-2.5 rounded-xl hover:bg-slate-50 text-xs font-bold text-slate-800 hover:text-brand-forest transition">
+                <i data-lucide="video" class="w-4 h-4 text-brand-emerald"></i>
+                <span>Video Gallery</span>
+              </a>
+              <a href="https://e-laeltd.com/about"
+                class="flex items-center gap-2.5 p-2.5 rounded-xl hover:bg-slate-50 text-xs font-bold text-slate-800 hover:text-brand-forest transition">
+                <i data-lucide="info" class="w-4 h-4 text-brand-emerald"></i>
+                <span>About Us</span>
+              </a>
+              <a href="https://e-laeltd.com/contact"
+                class="flex items-center gap-2.5 p-2.5 rounded-xl hover:bg-slate-50 text-xs font-bold text-slate-800 hover:text-brand-forest transition">
+                <i data-lucide="phone-call" class="w-4 h-4 text-brand-emerald"></i>
+                <span>Contact &amp; Support</span>
+              </a>
+            </div>
+          </div>
+
+        </nav>
+
+        <!-- Right Action Button: ONLY ENROLL NOW (Free Seminar removed as requested) -->
+        <div class="hidden sm:flex items-center gap-2.5 shrink-0">
+          <button onclick="openEnrollDrawer('Header Navigation')"
+            class="group inline-flex items-center gap-2 px-5 py-2.5 text-xs xl:text-sm font-extrabold text-white bg-gradient-to-r from-brand-forest to-brand-emerald hover:from-brand-dark hover:to-brand-forest rounded-xl shadow-md shadow-brand-forest/25 hover:shadow-xl hover:shadow-brand-forest/35 transition-all duration-300 transform hover:-translate-y-0.5 whitespace-nowrap">
+            <span>Apply Now</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 transition-transform group-hover:translate-x-1"></i>
+          </button>
+        </div>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-btn" onclick="toggleMobileMenu()"
+          class="lg:hidden p-2 rounded-xl text-slate-700 hover:bg-slate-100 transition">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu (Solid White Background) -->
+    <div id="mobile-menu"
+      class="lg:hidden hidden border-t border-slate-200 bg-white px-4 pt-3 pb-6 space-y-2 max-h-[80vh] overflow-y-auto shadow-2xl">
+      <div class="pb-2 mb-2 border-b border-slate-100">
+        <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400 px-3">Main Navigation</span>
+      </div>
+      <a href="courses.html" onclick="toggleMobileMenu()"
+        class="flex items-center justify-between px-3 py-2.5 rounded-xl font-bold text-slate-800 hover:bg-slate-100">
+        <span class="flex items-center gap-2.5"><i data-lucide="layout-grid" class="w-4 h-4 text-brand-emerald"></i> All
+          Courses</span>
+        <span class="text-xs bg-brand-subtle text-brand-forest px-2 py-0.5 rounded-full font-bold">30+</span>
+      </a>
+      <a href="branch.html" onclick="toggleMobileMenu()"
+        class="flex items-center justify-between px-3 py-2 rounded-xl font-bold text-slate-800 hover:bg-slate-100">
+        <span class="flex items-center gap-2.5"><i data-lucide="map-pin" class="w-4 h-4 text-brand-emerald"></i> 64
+          District Branches</span>
+        <span class="w-2 h-2 rounded-full bg-brand-emerald animate-ping"></span>
+      </a>
+      <a href="branch-gazipur.html" onclick="toggleMobileMenu()"
+        class="flex items-center gap-2.5 px-3 py-2 rounded-xl font-bold text-slate-800 hover:bg-slate-100">
+        <i data-lucide="building-2" class="w-4 h-4 text-brand-emerald"></i> Gazipur Flagship Campus
+      </a>
+      <a href="https://e-laeltd.com/success-stories" onclick="toggleMobileMenu()"
+        class="flex items-center gap-2.5 px-3 py-2 rounded-xl font-bold text-slate-800 hover:bg-slate-100">
+        <i data-lucide="star" class="w-4 h-4 text-brand-emerald"></i> Success Stories
+      </a>
+      <a href="trainers.html" onclick="toggleMobileMenu()"
+        class="flex items-center gap-2.5 px-3 py-2 rounded-xl font-bold text-slate-800 hover:bg-slate-100">
+        <i data-lucide="users" class="w-4 h-4 text-brand-emerald"></i> Faculty Mentors
+      </a>
+      <a href="blog.html" onclick="toggleMobileMenu()"
+        class="flex items-center gap-2.5 px-3 py-2 rounded-xl font-bold text-slate-800 hover:bg-slate-100">
+        <i data-lucide="newspaper" class="w-4 h-4 text-brand-emerald"></i> Blogs &amp; News
+      </a>
+      <a href="https://e-laeltd.com/about" onclick="toggleMobileMenu()"
+        class="flex items-center gap-2.5 px-3 py-2 rounded-xl font-bold text-slate-800 hover:bg-slate-100">
+        <i data-lucide="info" class="w-4 h-4 text-brand-emerald"></i> About e-LAE Ltd
+      </a>
+      <a href="https://e-laeltd.com/contact" onclick="toggleMobileMenu()"
+        class="flex items-center gap-2.5 px-3 py-2 rounded-xl font-bold text-slate-800 hover:bg-slate-100">
+        <i data-lucide="phone-call" class="w-4 h-4 text-brand-emerald"></i> Contact &amp; Support
+      </a>
+      <div class="pt-3">
+        <button onclick="toggleMobileMenu(); openEnrollDrawer('Mobile Navigation')"
+          class="w-full py-2.5 text-center font-bold text-white bg-brand-forest rounded-xl shadow-md flex items-center justify-center gap-2">
+          Enroll Now <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================= -->
+  <!-- 2. HERO SECTION (EXACT branch.html VIBRANT & LUXURY AI THEME)             -->
+  <!-- ========================================================================= -->
+  <section class="relative pt-14 pb-12 sm:pt-18 sm:pb-16 overflow-hidden bg-gradient-to-b from-[#021F16] via-[#043324] to-[#0A261D] text-white">
+
+    <!-- Moving Cyber Grid Backdrop -->
+    <div class="ai-grid-pattern absolute inset-0 [mask-image:radial-gradient(ellipse_80%_65%_at_50%_40%,#000_70%,transparent_100%)] opacity-35 pointer-events-none"></div>
+
+    <!-- Vibrant Animated Moving Aurora Lights -->
+    <div class="ai-aurora-1 absolute -top-32 left-1/4 w-[600px] h-[600px] bg-gradient-to-tr from-emerald-500/30 via-teal-400/25 to-cyan-400/20 rounded-full blur-[110px] pointer-events-none"></div>
+    <div class="ai-aurora-2 absolute top-1/3 -right-28 w-[620px] h-[620px] bg-gradient-to-bl from-teal-400/30 via-emerald-400/25 to-lime-300/15 rounded-full blur-[105px] pointer-events-none"></div>
+
+    <!-- Diagonal Moving Laser Light Beam -->
+    <div class="ai-light-sweep-effect absolute -inset-full w-[250%] h-[300%] bg-gradient-to-r from-transparent via-emerald-300/12 to-transparent pointer-events-none"></div>
+
+    <div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center max-w-3xl mx-auto">
+        <h1 class="text-3xl sm:text-5xl lg:text-[54px] font-black text-white tracking-tight leading-[1.18]">
+          ইন্ডাস্ট্রি-লিডিং <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-teal-200 to-cyan-300 drop-shadow-[0_0_30px_rgba(16,185,129,0.45)]">এক্সপার্ট মেন্টর ও আইটি ট্রেইনার</span>
+        </h1>
+
+        <p class="mt-4 text-sm sm:text-base text-emerald-100/90 leading-relaxed max-w-2xl mx-auto font-normal">
+          দেশের ৬৪ জেলায় সক্রিয় ১৫০+ অভিজ্ঞ আইটি ট্রেইনার, টপ-রেটেড ফ্রিল্যান্সার ও NSDA অনুমোদিত মেন্টরদের সরাসরি গাইডলাইনে হ্যান্ডস-অন প্র্যাকটিস করে গড়ে তুলুন আপনার গ্লোবাল টেক ক্যারিয়ার।
+        </p>
+
+        <!-- 4 Key Stat Cards in Hero (Matching branch.html Glass Stat Cards, Mobile-Optimized) -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-2.5 sm:gap-4 mt-8 sm:mt-10 max-w-4xl mx-auto text-left">
+          <div class="bg-white/10 backdrop-blur-md rounded-2xl p-3 sm:p-4 border border-white/15 flex items-center gap-2.5 sm:gap-3.5 min-w-0">
+            <div class="w-9 h-9 sm:w-11 sm:h-11 rounded-xl bg-emerald-500/20 text-emerald-300 flex items-center justify-center shrink-0 border border-emerald-400/20">
+              <i data-lucide="users" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+            </div>
+            <div class="min-w-0">
+              <div class="text-lg sm:text-2xl font-black text-white leading-tight">১৫০+</div>
+              <div class="text-[11px] sm:text-xs text-emerald-200/80 font-medium leading-tight mt-0.5 truncate">অ্যাক্টিভ ট্রেইনার</div>
+            </div>
+          </div>
+
+          <div class="bg-white/10 backdrop-blur-md rounded-2xl p-3 sm:p-4 border border-white/15 flex items-center gap-2.5 sm:gap-3.5 min-w-0">
+            <div class="w-9 h-9 sm:w-11 sm:h-11 rounded-xl bg-teal-500/20 text-teal-300 flex items-center justify-center shrink-0 border border-teal-400/20">
+              <i data-lucide="map-pin" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+            </div>
+            <div class="min-w-0">
+              <div class="text-lg sm:text-2xl font-black text-white leading-tight">৬৪ জেলা</div>
+              <div class="text-[11px] sm:text-xs text-emerald-200/80 font-medium leading-tight mt-0.5 truncate">ল্যাব মেন্টরশিপ</div>
+            </div>
+          </div>
+
+          <div class="bg-white/10 backdrop-blur-md rounded-2xl p-3 sm:p-4 border border-white/15 flex items-center gap-2.5 sm:gap-3.5 min-w-0">
+            <div class="w-9 h-9 sm:w-11 sm:h-11 rounded-xl bg-cyan-500/20 text-cyan-300 flex items-center justify-center shrink-0 border border-cyan-400/20">
+              <i data-lucide="graduation-cap" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+            </div>
+            <div class="min-w-0">
+              <div class="text-lg sm:text-2xl font-black text-white leading-tight">১ লক্ষ+</div>
+              <div class="text-[11px] sm:text-xs text-emerald-200/80 font-medium leading-tight mt-0.5 truncate">সফল শিক্ষার্থী</div>
+            </div>
+          </div>
+
+          <div class="bg-white/10 backdrop-blur-md rounded-2xl p-3 sm:p-4 border border-white/15 flex items-center gap-2.5 sm:gap-3.5 min-w-0">
+            <div class="w-9 h-9 sm:w-11 sm:h-11 rounded-xl bg-lime-500/20 text-lime-300 flex items-center justify-center shrink-0 border border-lime-400/20">
+              <i data-lucide="star" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+            </div>
+            <div class="min-w-0">
+              <div class="text-lg sm:text-2xl font-black text-white leading-tight">৪.৯ / ৫</div>
+              <div class="text-[11px] sm:text-xs text-emerald-200/80 font-medium leading-tight mt-0.5 truncate">স্টুডেন্ট রেটিং</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- 3. COMPACT FACULTY DIRECTORY GRID                                         -->
+  <!-- ========================================================================= -->
+  <section id="faculty-directory" class="py-12 sm:py-16 bg-[#F8FAF9] scroll-mt-24 overflow-x-clip">
+    <div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Compact Trainers Grid (2-col mobile -> 3-col sm -> 4-col lg -> 5-col xl) -->
+      <div id="trainers-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-2.5 sm:gap-4">
+        
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="tech" data-search="md sohel rana assistant head of trainer leadership &amp; tech dedicated faculty member at e-learning &amp; earning ltd., mentoring students through hands-on practical labs, portfolio projects, and global freelance career guidance.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/gray-colour-bleser-removebg-preview-1791709108.webp" alt="MD SOHEL RANA" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=MD+SOHEL+RANA&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              Mentor
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">Leadership &amp; Tech</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="MD SOHEL RANA">MD SOHEL RANA</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Assistant Head of Trainer">Assistant Head of Trainer</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <a href="trainer-profile.html?id=18766"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-brand-forest hover:bg-brand-dark text-white text-[11px] font-bold transition flex items-center justify-center gap-1 shadow-xs">
+                <span>Full Profile</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-emerald-300"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="ai" data-search="anoy chandra pal sr. trainer digital marketing &amp; ai automation ai &amp; automation dynamic digital marketing professional specializing in data-driven strategies to boost brand visibility and roi. proven expertise in seo, ppc, and social media to drive engagement and sustainable business growth.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/anoy-anoy-chandra-pal-removebg-preview-1787992792.webp" alt="Anoy Chandra Pal" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Anoy+Chandra+Pal&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              8+ Yrs
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">AI &amp; Automation</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Anoy Chandra Pal">Anoy Chandra Pal</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Sr. Trainer Digital Marketing &amp; AI Automation">Sr. Trainer Digital Marketing &amp; AI Automation</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <a href="trainer-profile.html?id=18724"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-brand-forest hover:bg-brand-dark text-white text-[11px] font-bold transition flex items-center justify-center gap-1 shadow-xs">
+                <span>Full Profile</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-emerald-300"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="marketing" data-search="dewan nahin raza sr. trainer (digital marketing) digital marketing data-driven digital marketing professional focused on scaling brand reach and roi. expert in crafting high-impact seo, ppc, and social media strategies that engage audiences, optimize conversions, and drive sustainable business growth.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/unnamed-dewan-nahin-raza-removebg-preview-1787993175.webp" alt="Dewan Nahin Raza" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Dewan+Nahin+Raza&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              6+ Yrs
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">Digital Marketing</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Dewan Nahin Raza">Dewan Nahin Raza</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Sr. Trainer (Digital Marketing)">Sr. Trainer (Digital Marketing)</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <a href="trainer-profile.html?id=18825"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-brand-forest hover:bg-brand-dark text-white text-[11px] font-bold transition flex items-center justify-center gap-1 shadow-xs">
+                <span>Full Profile</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-emerald-300"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="marketing" data-search="md. solaiman sheikh nishan sr. trainer (digital marketing) digital marketing strategic digital marketing specialist dedicated to driving brand growth through data-backed seo, ppc, and social media campaigns. expert in optimizing conversion rates and delivering measurable roi through innovative, multi-channel strategies.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/e-learning-and-earning-ltd-857374-Md Solaiman Sheikh Nishan.webp" alt="Md. Solaiman Sheikh Nishan" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Md.+Solaiman+Sheikh+Nishan&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              4+ Yrs
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">Digital Marketing</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Md. Solaiman Sheikh Nishan">Md. Solaiman Sheikh Nishan</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Sr. Trainer (Digital Marketing)">Sr. Trainer (Digital Marketing)</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <button type="button" onclick="openTrainerModal(3)"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-slate-100 hover:bg-brand-forest text-slate-700 hover:text-white text-[11px] font-bold transition flex items-center justify-center gap-1 border border-slate-200/80 hover:border-brand-forest cursor-pointer">
+                <span>View Bio</span>
+                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="design" data-search="nishith kumar roy sr. trainer (graphic design) graphic &amp; motion creative graphic design expert specializing in high-impact visual storytelling and brand identity. proven track record of delivering innovative design solutions that elevate brand presence and drive measurable audience engagement.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/508343460-4369326063295340-2188575041029001359-n-nishith-roy-removebg-preview-1787992993.webp" alt="Nishith Kumar Roy" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Nishith+Kumar+Roy&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              10+ Yrs
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">Graphic &amp; Motion</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Nishith Kumar Roy">Nishith Kumar Roy</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Sr. Trainer (Graphic Design)">Sr. Trainer (Graphic Design)</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <a href="trainer-profile.html?id=18762"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-brand-forest hover:bg-brand-dark text-white text-[11px] font-bold transition flex items-center justify-center gap-1 shadow-xs">
+                <span>Full Profile</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-emerald-300"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="marketing" data-search="md. shihab ali trainer digital marketing digital marketing digital marketing expert specialized in cpa strategies and google adsense. proven success in driving high-quality traffic and maximizing roi through data-driven campaign optimization and strategic monetization techniques.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/whatsapp-image-2026-08-10-at-55845-pm-shihab-khan-removebg-preview-1787992947.webp" alt="Md. Shihab Ali" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Md.+Shihab+Ali&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              5+ Yrs
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">Digital Marketing</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Md. Shihab Ali">Md. Shihab Ali</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Trainer Digital Marketing">Trainer Digital Marketing</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <button type="button" onclick="openTrainerModal(5)"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-slate-100 hover:bg-brand-forest text-slate-700 hover:text-white text-[11px] font-bold transition flex items-center justify-center gap-1 border border-slate-200/80 hover:border-brand-forest cursor-pointer">
+                <span>View Bio</span>
+                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="tech" data-search="md. kabir hossain trainer - networking leadership &amp; tech skilled network and systems administrator with expertise in windows and linux server configuration, administration, and mikrotik router management. dedicated to optimizing network infrastructure and ensuring robust system performance.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/kabbbiir-removebg-preview-1787992836.webp" alt="Md. Kabir Hossain" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Md.+Kabir+Hossain&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              7+ Yrs
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">Leadership &amp; Tech</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Md. Kabir Hossain">Md. Kabir Hossain</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Trainer - Networking">Trainer - Networking</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <button type="button" onclick="openTrainerModal(6)"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-slate-100 hover:bg-brand-forest text-slate-700 hover:text-white text-[11px] font-bold transition flex items-center justify-center gap-1 border border-slate-200/80 hover:border-brand-forest cursor-pointer">
+                <span>View Bio</span>
+                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="marketing" data-search="md. shah rabbi trainer digital marketing digital marketing results-oriented digital marketer specializing in seo, sem, and advanced analytics setups like ga4 and pixel capi. expert in leveraging ai prompts and rapid decision-making to scale online presence and optimize marketing performance.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/e-learning-and-earning-ltd-307616-MD Shah Rabbi.webp" alt="Md. Shah Rabbi" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Md.+Shah+Rabbi&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              4+ Yrs
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">Digital Marketing</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Md. Shah Rabbi">Md. Shah Rabbi</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Trainer Digital Marketing">Trainer Digital Marketing</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <button type="button" onclick="openTrainerModal(7)"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-slate-100 hover:bg-brand-forest text-slate-700 hover:text-white text-[11px] font-bold transition flex items-center justify-center gap-1 border border-slate-200/80 hover:border-brand-forest cursor-pointer">
+                <span>View Bio</span>
+                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="web" data-search="md. sourov sarker trainer - web &amp; computer operation web &amp; software versatile front-end developer and wordpress specialist skilled in responsive design and modern css frameworks. proactive problem-solver with strong communication skills, dedicated to optimizing website performance and delivering creative solutions.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/img-20260827-wa0012-sourov-sarker-removebg-preview-1787993104.webp" alt="Md. Sourov Sarker" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Md.+Sourov+Sarker&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              5+ Yrs
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">Web &amp; Software</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Md. Sourov Sarker">Md. Sourov Sarker</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Trainer - Web &amp; Computer Operation">Trainer - Web &amp; Computer Operation</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <button type="button" onclick="openTrainerModal(8)"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-slate-100 hover:bg-brand-forest text-slate-700 hover:text-white text-[11px] font-bold transition flex items-center justify-center gap-1 border border-slate-200/80 hover:border-brand-forest cursor-pointer">
+                <span>View Bio</span>
+                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="design" data-search="md. likhon mia trainer - motion graphics &amp; video editing graphic &amp; motion creative professional with expertise in graphic design, motion graphics, and video editing. dedicated to producing high-impact visual content and dynamic multimedia narratives that elevate brand identity and drive audience engagement.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/photo-likhon-ahamed-removebg-preview-1787992668.webp" alt="Md. Likhon Mia" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Md.+Likhon+Mia&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              6+ Yrs
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">Graphic &amp; Motion</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Md. Likhon Mia">Md. Likhon Mia</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Trainer - Motion Graphics &amp; Video Editing">Trainer - Motion Graphics &amp; Video Editing</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <button type="button" onclick="openTrainerModal(9)"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-slate-100 hover:bg-brand-forest text-slate-700 hover:text-white text-[11px] font-bold transition flex items-center justify-center gap-1 border border-slate-200/80 hover:border-brand-forest cursor-pointer">
+                <span>View Bio</span>
+                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="web" data-search="abir mahamud trainer web development web &amp; software full-stack developer skilled in php, laravel, and mysql. i build responsive, high-performance web applications using javascript, tailwind, and bootstrap, focusing on clean code and seamless user experiences from back-end logic to front-end design.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/300x300-abir-mahamud-removebg-preview-1787993055.webp" alt="Abir Mahamud" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Abir+Mahamud&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              4+ Yrs
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">Web &amp; Software</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Abir Mahamud">Abir Mahamud</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Trainer Web Development">Trainer Web Development</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <button type="button" onclick="openTrainerModal(10)"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-slate-100 hover:bg-brand-forest text-slate-700 hover:text-white text-[11px] font-bold transition flex items-center justify-center gap-1 border border-slate-200/80 hover:border-brand-forest cursor-pointer">
+                <span>View Bio</span>
+                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="marketing" data-search="md. masud rana trainer digital marketing digital marketing dedicated faculty member at e-learning &amp; earning ltd., mentoring students through hands-on practical labs, portfolio projects, and global freelance career guidance.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/masud-rana-shihab-ali-removebg-preview-1787994416.webp" alt="Md. Masud Rana" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Md.+Masud+Rana&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              5+ Yrs
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">Digital Marketing</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Md. Masud Rana">Md. Masud Rana</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Trainer Digital Marketing">Trainer Digital Marketing</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <button type="button" onclick="openTrainerModal(11)"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-slate-100 hover:bg-brand-forest text-slate-700 hover:text-white text-[11px] font-bold transition flex items-center justify-center gap-1 border border-slate-200/80 hover:border-brand-forest cursor-pointer">
+                <span>View Bio</span>
+                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="marketing" data-search="riaj hossain trainer digital marketing digital marketing versatile it professional specializing in computer operations, technical support, and graphic design. dedicated to streamlining digital workflows and delivering high-quality visual solutions to enhance organizational efficiency.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/e-learning-and-earning-ltd-978219-Riaj Hossain.webp" alt="Riaj Hossain" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Riaj+Hossain&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              Mentor
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">Digital Marketing</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Riaj Hossain">Riaj Hossain</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Trainer Digital Marketing">Trainer Digital Marketing</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <button type="button" onclick="openTrainerModal(12)"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-slate-100 hover:bg-brand-forest text-slate-700 hover:text-white text-[11px] font-bold transition flex items-center justify-center gap-1 border border-slate-200/80 hover:border-brand-forest cursor-pointer">
+                <span>View Bio</span>
+                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="marketing" data-search="iqbal hossain trainer digital marketing digital marketing strategic digital marketer proficient in comprehensive seo, sem, and social media. expert in lead generation, email marketing, and ai-driven content writing. committed to scaling brands through optimized wordpress sites and data-backed growth.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/e-learning-and-earning-ltd-856985-Iqbal Hossain.webp" alt="Iqbal Hossain" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Iqbal+Hossain&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              Mentor
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">Digital Marketing</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Iqbal Hossain">Iqbal Hossain</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Trainer Digital Marketing">Trainer Digital Marketing</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <button type="button" onclick="openTrainerModal(13)"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-slate-100 hover:bg-brand-forest text-slate-700 hover:text-white text-[11px] font-bold transition flex items-center justify-center gap-1 border border-slate-200/80 hover:border-brand-forest cursor-pointer">
+                <span>View Bio</span>
+                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="design" data-search="himel mia trainer - graphic design graphic &amp; motion dedicated faculty member at e-learning &amp; earning ltd., mentoring students through hands-on practical labs, portfolio projects, and global freelance career guidance.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/himel-removebg-preview-1788583957.webp" alt="Himel Mia" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Himel+Mia&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              Mentor
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">Graphic &amp; Motion</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Himel Mia">Himel Mia</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Trainer - Graphic Design">Trainer - Graphic Design</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <button type="button" onclick="openTrainerModal(14)"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-slate-100 hover:bg-brand-forest text-slate-700 hover:text-white text-[11px] font-bold transition flex items-center justify-center gap-1 border border-slate-200/80 hover:border-brand-forest cursor-pointer">
+                <span>View Bio</span>
+                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="ai" data-search="md. roni mahbub trainer - artificial intelligence ai &amp; automation dedicated faculty member at e-learning &amp; earning ltd., mentoring students through hands-on practical labs, portfolio projects, and global freelance career guidance.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/rony-removebg-preview-1789897605.webp" alt="Md. Roni Mahbub" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Md.+Roni+Mahbub&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              Mentor
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">AI &amp; Automation</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Md. Roni Mahbub">Md. Roni Mahbub</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Trainer - Artificial Intelligence">Trainer - Artificial Intelligence</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <button type="button" onclick="openTrainerModal(15)"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-slate-100 hover:bg-brand-forest text-slate-700 hover:text-white text-[11px] font-bold transition flex items-center justify-center gap-1 border border-slate-200/80 hover:border-brand-forest cursor-pointer">
+                <span>View Bio</span>
+                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="tech" data-search="nazia binte habib ielts instructor leadership &amp; tech dedicated faculty member at e-learning &amp; earning ltd., mentoring students through hands-on practical labs, portfolio projects, and global freelance career guidance.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/1-1787997741.webp" alt="Nazia Binte Habib" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Nazia+Binte+Habib&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              Mentor
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">Leadership &amp; Tech</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Nazia Binte Habib">Nazia Binte Habib</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="IELTS instructor">IELTS instructor</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <button type="button" onclick="openTrainerModal(16)"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-slate-100 hover:bg-brand-forest text-slate-700 hover:text-white text-[11px] font-bold transition flex items-center justify-center gap-1 border border-slate-200/80 hover:border-brand-forest cursor-pointer">
+                <span>View Bio</span>
+                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="design" data-search="shobo rai trainer - graphic design graphic &amp; motion expert in training and mentorship, dedicated to empowering teams through strategic coaching. proven ability to foster professional growth, optimize performance, and cultivate leadership excellence within cross-functional environments.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/officer-884252-Shobo Rai.webp" alt="Shobo Rai" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Shobo+Rai&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              3+ Yrs
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">Graphic &amp; Motion</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Shobo Rai">Shobo Rai</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Trainer - Graphic Design">Trainer - Graphic Design</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <button type="button" onclick="openTrainerModal(17)"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-slate-100 hover:bg-brand-forest text-slate-700 hover:text-white text-[11px] font-bold transition flex items-center justify-center gap-1 border border-slate-200/80 hover:border-brand-forest cursor-pointer">
+                <span>View Bio</span>
+                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="marketing" data-search="md habibur rahman asst. trainer - digital marketing digital marketing nsda level 3 &amp; 4 certified">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/habib-1784006683.webp" alt="Md Habibur rahman" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Md+Habibur+rahman&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              1+ Yrs
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">Digital Marketing</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Md Habibur rahman">Md Habibur rahman</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Asst. Trainer - Digital Marketing">Asst. Trainer - Digital Marketing</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <button type="button" onclick="openTrainerModal(18)"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-slate-100 hover:bg-brand-forest text-slate-700 hover:text-white text-[11px] font-bold transition flex items-center justify-center gap-1 border border-slate-200/80 hover:border-brand-forest cursor-pointer">
+                <span>View Bio</span>
+                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="marketing" data-search="md mafujur rahman trainer - digital marketing digital marketing dedicated faculty member at e-learning &amp; earning ltd., mentoring students through hands-on practical labs, portfolio projects, and global freelance career guidance.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/01817829559_63343_user_image.webp" alt="Md Mafujur Rahman" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Md+Mafujur+Rahman&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              Mentor
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">Digital Marketing</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Md Mafujur Rahman">Md Mafujur Rahman</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Trainer - Digital Marketing">Trainer - Digital Marketing</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <button type="button" onclick="openTrainerModal(19)"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-slate-100 hover:bg-brand-forest text-slate-700 hover:text-white text-[11px] font-bold transition flex items-center justify-center gap-1 border border-slate-200/80 hover:border-brand-forest cursor-pointer">
+                <span>View Bio</span>
+                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="marketing" data-search="sabrina akter trainer digital marketing digital marketing strategic digital marketer specializing in seo, wordpress, sem, and social media ads. proven track record in boosting organic reach and scaling paid campaigns to deliver measurable roi and enhanced brand authority.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/e-learning-and-earning-ltd-812839-Sabrina Akter.webp" alt="Sabrina Akter" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Sabrina+Akter&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              Mentor
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">Digital Marketing</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Sabrina Akter">Sabrina Akter</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Trainer Digital Marketing">Trainer Digital Marketing</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <button type="button" onclick="openTrainerModal(20)"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-slate-100 hover:bg-brand-forest text-slate-700 hover:text-white text-[11px] font-bold transition flex items-center justify-center gap-1 border border-slate-200/80 hover:border-brand-forest cursor-pointer">
+                <span>View Bio</span>
+                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="ai" data-search="sheikh nafijul hakim trainer - artificial intelligence ai &amp; automation dedicated faculty member at e-learning &amp; earning ltd., mentoring students through hands-on practical labs, portfolio projects, and global freelance career guidance.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/524358.webp" alt="Sheikh Nafijul Hakim" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Sheikh+Nafijul+Hakim&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              Mentor
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">AI &amp; Automation</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Sheikh Nafijul Hakim">Sheikh Nafijul Hakim</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Trainer - Artificial Intelligence">Trainer - Artificial Intelligence</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <button type="button" onclick="openTrainerModal(21)"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-slate-100 hover:bg-brand-forest text-slate-700 hover:text-white text-[11px] font-bold transition flex items-center justify-center gap-1 border border-slate-200/80 hover:border-brand-forest cursor-pointer">
+                <span>View Bio</span>
+                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="marketing" data-search="md. sowrav ahmed trainer digital marketing digital marketing my name is md sowrav ahmed, and i am a digital marketing trainer. i have 7+ years of experience in this field. versatile digital marketing expert specializing in seo, smm, and affiliate strategies. proven success driving traffic through blogging, email campaigns, and google adsense to maximize online visibility and revenue growth.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/officer-417423-Md Sowrav Ahmed.webp" alt="Md. Sowrav Ahmed" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Md.+Sowrav+Ahmed&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              7+ Yrs
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">Digital Marketing</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Md. Sowrav Ahmed">Md. Sowrav Ahmed</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Trainer Digital Marketing">Trainer Digital Marketing</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <button type="button" onclick="openTrainerModal(22)"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-slate-100 hover:bg-brand-forest text-slate-700 hover:text-white text-[11px] font-bold transition flex items-center justify-center gap-1 border border-slate-200/80 hover:border-brand-forest cursor-pointer">
+                <span>View Bio</span>
+                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="marketing" data-search="jannatul bashar trainer digital marketing digital marketing 4 years experience in digital marketing.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/jannatul-bashar-1784109615.webp" alt="Jannatul Bashar" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Jannatul+Bashar&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              4+ Yrs
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">Digital Marketing</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Jannatul Bashar">Jannatul Bashar</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Trainer Digital Marketing">Trainer Digital Marketing</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <button type="button" onclick="openTrainerModal(23)"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-slate-100 hover:bg-brand-forest text-slate-700 hover:text-white text-[11px] font-bold transition flex items-center justify-center gap-1 border border-slate-200/80 hover:border-brand-forest cursor-pointer">
+                <span>View Bio</span>
+                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="design" data-search="sadia akter trainer - graphic design graphic &amp; motion experience is fantastic.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/sadia-1784106684.webp" alt="Sadia Akter" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Sadia+Akter&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              3+ Yrs
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">Graphic &amp; Motion</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Sadia Akter">Sadia Akter</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Trainer - Graphic Design">Trainer - Graphic Design</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <button type="button" onclick="openTrainerModal(24)"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-slate-100 hover:bg-brand-forest text-slate-700 hover:text-white text-[11px] font-bold transition flex items-center justify-center gap-1 border border-slate-200/80 hover:border-brand-forest cursor-pointer">
+                <span>View Bio</span>
+                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="trainer-card group rounded-2xl bg-white border border-slate-200/90 hover:border-brand-emerald/60 overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 card-hover flex flex-col"
+          data-dept="marketing" data-search="shuvo mandol asst. trainer - digital marketing digital marketing experienced digital marketing trainer skilled in seo, google ads, social media, content, email marketing &amp; analytics. delivering practical, hands-on training.">
+          <div class="relative h-36 sm:h-40 bg-gradient-to-b from-slate-50 via-[#f2f8f4] to-slate-100/90 overflow-hidden flex items-end justify-center pt-2.5 px-2.5">
+            <img src="https://erp-back.e-laeltd.com/storage/images/users/profile/shuvo-mandol-pic-shuvo-shivam-mandol-1784103752.webp" alt="Shuvo Mandol" loading="lazy"
+              onerror="this.src='https://ui-avatars.com/api/?name=Shuvo+Mandol&background=047857&color=fff&size=256'"
+              class="relative z-10 h-full w-auto max-w-full object-contain object-bottom group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 z-20 px-2 py-0.5 rounded-md bg-white/95 border border-slate-200/80 text-[10px] font-bold text-slate-700">
+              4+ Yrs
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-emerald">Digital Marketing</span>
+              <h3 class="text-sm font-black text-slate-900 leading-snug mt-0.5 group-hover:text-brand-forest transition-colors truncate" title="Shuvo Mandol">Shuvo Mandol</h3>
+              <p class="text-[11.5px] font-medium text-slate-600 mt-0.5 line-clamp-2 leading-snug" title="Asst. Trainer - Digital Marketing">Asst. Trainer - Digital Marketing</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-slate-100">
+              <button type="button" onclick="openTrainerModal(25)"
+                class="w-full py-1.5 px-2.5 rounded-lg bg-slate-100 hover:bg-brand-forest text-slate-700 hover:text-white text-[11px] font-bold transition flex items-center justify-center gap-1 border border-slate-200/80 hover:border-brand-forest cursor-pointer">
+                <span>View Bio</span>
+                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- 5. BECOME A MENTOR / FREE COUNSELING CTA BAND                             -->
+  <!-- ========================================================================= -->
+  <section class="py-12 bg-[#F8FAF9]">
+    <div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="relative rounded-3xl bg-gradient-to-r from-[#021F16] via-[#043324] to-[#0A261D] p-7 sm:p-10 overflow-hidden shadow-xl border border-emerald-900/50">
+        <div class="ai-grid-pattern absolute inset-0 opacity-25 pointer-events-none"></div>
+        <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div class="max-w-2xl">
+            <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tight">
+              Want to Learn Directly from Our Senior Faculty?
+            </h2>
+            <p class="text-emerald-100/90 text-sm sm:text-base mt-2 leading-relaxed">
+              Book a free 1-on-1 career counseling session or visit your nearest district lab to meet our mentors in person.
+            </p>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-3 shrink-0">
+            <a href="course-details.html#sec-register"
+              class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-white hover:bg-emerald-50 text-[#1E2257] font-black text-sm shadow-lg transition">
+              <span>Book Free Counseling</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+            <a href="branch.html"
+              class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm border border-white/35 backdrop-blur-md transition">
+              <span>Find Nearest Campus</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- 6. UNIFIED FOOTER                                                         -->
+  <!-- ========================================================================= -->
+  <footer class="bg-brand-night text-slate-300 pt-16 pb-12 border-t border-white/10">
+    <div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-white/10">
+
+        <!-- Company Profile & Accreditation -->
+        <div class="lg:col-span-2 space-y-4">
+          <div class="flex items-center gap-3">
+            <div
+              class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-forest to-brand-emerald flex items-center justify-center text-white">
+              <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <div class="text-xl font-black text-white">e-LAE <span class="text-brand-emerald text-sm">LTD</span></div>
+              <p class="text-[11px] text-slate-400">E-Learning &amp; Earning Ltd.</p>
+            </div>
+          </div>
+
+          <p class="text-xs text-slate-400 leading-relaxed max-w-sm">
+            Bangladesh's premier government-aligned IT workforce training institute with active physical computer
+            centers across all 64 districts. Registered with NSDA, BASIS, BACCO, and BCS.
+          </p>
+
+          <div class="text-xs text-slate-300 space-y-1">
+            <div class="flex items-center gap-2">
+              <i data-lucide="phone" class="w-4 h-4 text-brand-emerald"></i>
+              <span>Hotline: <strong class="text-white">01791-111890</strong> (24/7)</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i data-lucide="mail" class="w-4 h-4 text-brand-emerald"></i>
+              <span>Email: <strong class="text-white">info@e-laeltd.com</strong></span>
+            </div>
+          </div>
+
+          <!-- Social Handles -->
+          <div class="flex items-center gap-3 pt-2">
+            <a href="https://facebook.com"
+              class="w-8 h-8 rounded-lg bg-white/5 hover:bg-brand-forest text-white flex items-center justify-center transition">
+              <i data-lucide="facebook" class="w-4 h-4"></i>
+            </a>
+            <a href="https://youtube.com"
+              class="w-8 h-8 rounded-lg bg-white/5 hover:bg-brand-forest text-white flex items-center justify-center transition">
+              <i data-lucide="youtube" class="w-4 h-4"></i>
+            </a>
+            <a href="https://linkedin.com"
+              class="w-8 h-8 rounded-lg bg-white/5 hover:bg-brand-forest text-white flex items-center justify-center transition">
+              <i data-lucide="linkedin" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links: Courses -->
+        <div class="space-y-3">
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider">Top Programs</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="#courses-section" onclick="filterCourses('web')"
+                class="hover:text-brand-emerald transition">Full-Stack Web Dev</a></li>
+            <li><a href="#courses-section" onclick="filterCourses('marketing')"
+                class="hover:text-brand-emerald transition">Digital Marketing &amp; AI</a></li>
+            <li><a href="#courses-section" onclick="filterCourses('graphics')"
+                class="hover:text-brand-emerald transition">UI/UX &amp; Graphic Design</a></li>
+            <li><a href="#courses-section" onclick="filterCourses('cyber')"
+                class="hover:text-brand-emerald transition">Cyber Security &amp; CCNA</a></li>
+            <li><a href="#courses-section" onclick="filterCourses('graphics')"
+                class="hover:text-brand-emerald transition">Motion Graphics 3D</a></li>
+            <li><a href="#courses-section" onclick="filterCourses('cbta')"
+                class="hover:text-brand-emerald transition">NSDA CBT&amp;A Certification</a></li>
+          </ul>
+        </div>
+
+        <!-- Quick Links: Institution -->
+        <div class="space-y-3">
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider">Institution</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="#district-section" class="hover:text-brand-emerald transition">64 District Campuses</a></li>
+            <li><a href="trainers.html" class="hover:text-brand-emerald transition">Faculty &amp; Trainers</a></li>
+            <li><a href="#success-section" class="hover:text-brand-emerald transition">Success Stories (450+)</a></li>
+            <li><a href="#seminar-section" class="hover:text-brand-emerald transition">Free Live Seminars</a></li>
+            <li><a href="#blog-section" class="hover:text-brand-emerald transition">Research &amp; News</a></li>
+            <li><a href="#" onclick="openEnrollDrawer('Corporate Training')"
+                class="hover:text-brand-emerald transition">Corporate Training</a></li>
+          </ul>
+        </div>
+
+        <!-- Accreditation & Legal -->
+        <div class="space-y-3">
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider">Accreditation</h4>
+          <div class="space-y-2 text-xs text-slate-400">
+            <p>• Dept of Youth Development</p>
+            <p>• NSDA Gov Registration</p>
+            <p>• BASIS Member Institute</p>
+            <p>• BACCO Industry Partner</p>
+            <p>• BCS Certified Member</p>
+          </div>
+
+          <div class="pt-3">
+            <div class="text-[11px] font-bold text-slate-300 mb-1.5">Accepted Payment Methods:</div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 rounded bg-white/10 text-[10px] font-bold text-white">bKash</span>
+              <span class="px-2 py-0.5 rounded bg-white/10 text-[10px] font-bold text-white">Nagad</span>
+              <span class="px-2 py-0.5 rounded bg-white/10 text-[10px] font-bold text-white">Rocket</span>
+              <span class="px-2 py-0.5 rounded bg-white/10 text-[10px] font-bold text-white">Visa/Mastercard</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright & Legal Strip -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+        <div>
+          &copy; 2026 E-Learning &amp; Earning Ltd. All Rights Reserved. Govt. Reg &amp; NSDA Compliant.
+        </div>
+        <div class="flex items-center gap-4">
+          <a href="#" class="hover:text-slate-400 transition">Privacy Policy</a>
+          <span>•</span>
+          <a href="#" class="hover:text-slate-400 transition">Terms of Service</a>
+          <span>•</span>
+          <a href="#" class="hover:text-slate-400 transition">Refund Policy</a>
+          <span>•</span>
+          <a href="#" class="hover:text-slate-400 transition">Verification Portal</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ========================================================================= -->
+  <!-- 7. QUICK FACULTY BIO MODAL                                                -->
+  <!-- ========================================================================= -->
+  <div id="trainer-bio-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-4" role="dialog" aria-modal="true">
+    <div class="absolute inset-0 bg-slate-950/65 backdrop-blur-sm" onclick="closeTrainerModal()"></div>
+    <div class="relative z-10 w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-3xl bg-white shadow-2xl border border-slate-200">
+      <div class="relative bg-gradient-to-r from-[#021F16] via-[#043324] to-[#0A261D] p-4 sm:p-6 flex items-center gap-3.5 sm:gap-4">
+        <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-white/95 overflow-hidden shrink-0 flex items-end justify-center p-1 shadow-md">
+          <img id="modal-trainer-img" src="" alt="" class="w-full h-full object-contain object-bottom">
+        </div>
+        <div class="min-w-0 pr-8">
+          <span id="modal-trainer-dept" class="text-[11px] font-bold uppercase tracking-wider text-emerald-300"></span>
+          <h3 id="modal-trainer-name" class="text-lg sm:text-xl font-black text-white leading-tight truncate mt-0.5"></h3>
+          <p id="modal-trainer-desig" class="text-xs sm:text-sm text-emerald-100/90 mt-1"></p>
+        </div>
+        <button type="button" onclick="closeTrainerModal()" aria-label="Close modal"
+          class="absolute top-3.5 right-3.5 sm:top-4 sm:right-4 w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition cursor-pointer">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div class="p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center gap-2 text-xs font-bold">
+          <span id="modal-trainer-exp" class="px-3 py-1 rounded-lg bg-emerald-50 text-brand-forest border border-emerald-200/70"></span>
+          <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700">E-Learning &amp; Earning Ltd.</span>
+        </div>
+        <p id="modal-trainer-note" class="text-sm text-slate-600 leading-relaxed"></p>
+        <div class="pt-3 border-t border-slate-100 flex flex-col sm:flex-row gap-2.5">
+          <a href="trainer-profile.html"
+            class="flex-1 py-3 px-4 rounded-xl bg-brand-forest hover:bg-brand-dark text-white text-xs font-bold text-center transition flex items-center justify-center gap-1.5">
+            <span>View Full Profile</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-emerald-300"></i>
+          </a>
+          <a href="courses.html"
+            class="flex-1 py-3 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold text-center transition flex items-center justify-center gap-1.5 border border-slate-200/80">
+            <span>Explore Courses</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================= -->
+  <!-- 8. INTERACTIVE SCRIPTS (FILTER, SEARCH, MOBILE MENU, MODAL)               -->
+  <!-- ========================================================================= -->
+  <script>
+    const TRAINERS_LIST = [{"id": 17680, "name": "MD SOHEL RANA", "designation": "Assistant Head of Trainer", "experience": "Mentor", "deptKey": "tech", "deptLabel": "Leadership & Tech", "note": "Dedicated faculty member at E-Learning & Earning Ltd., mentoring students through hands-on practical labs, portfolio projects, and global freelance career guidance.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/gray-colour-bleser-removebg-preview-1791709108.webp", "profileUrl": "trainer-profile.html?id=18766"}, {"id": 18724, "name": "Anoy Chandra Pal", "designation": "Sr. Trainer Digital Marketing & AI Automation", "experience": "8+ Yrs", "deptKey": "ai", "deptLabel": "AI & Automation", "note": "Dynamic Digital Marketing professional specializing in data-driven strategies to boost brand visibility and ROI. Proven expertise in SEO, PPC, and social media to drive engagement and sustainable business growth.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/anoy-anoy-chandra-pal-removebg-preview-1787992792.webp", "profileUrl": "trainer-profile.html?id=18724"}, {"id": 18825, "name": "Dewan Nahin Raza", "designation": "Sr. Trainer (Digital Marketing)", "experience": "6+ Yrs", "deptKey": "marketing", "deptLabel": "Digital Marketing", "note": "Data-driven Digital Marketing professional focused on scaling brand reach and ROI. Expert in crafting high-impact SEO, PPC, and social media strategies that engage audiences, optimize conversions, and drive sustainable business growth.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/unnamed-dewan-nahin-raza-removebg-preview-1787993175.webp", "profileUrl": "trainer-profile.html?id=18825"}, {"id": 18672, "name": "Md. Solaiman Sheikh Nishan", "designation": "Sr. Trainer (Digital Marketing)", "experience": "4+ Yrs", "deptKey": "marketing", "deptLabel": "Digital Marketing", "note": "Strategic Digital Marketing specialist dedicated to driving brand growth through data-backed SEO, PPC, and social media campaigns. Expert in optimizing conversion rates and delivering measurable ROI through innovative, multi-channel strategies.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/e-learning-and-earning-ltd-857374-Md Solaiman Sheikh Nishan.webp", "profileUrl": ""}, {"id": 18762, "name": "Nishith Kumar Roy", "designation": "Sr. Trainer (Graphic Design)", "experience": "10+ Yrs", "deptKey": "design", "deptLabel": "Graphic & Motion", "note": "Creative Graphic Design expert specializing in high-impact visual storytelling and brand identity. Proven track record of delivering innovative design solutions that elevate brand presence and drive measurable audience engagement.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/508343460-4369326063295340-2188575041029001359-n-nishith-roy-removebg-preview-1787992993.webp", "profileUrl": "trainer-profile.html?id=18762"}, {"id": 18739, "name": "Md. Shihab Ali", "designation": "Trainer Digital Marketing", "experience": "5+ Yrs", "deptKey": "marketing", "deptLabel": "Digital Marketing", "note": "Digital Marketing expert specialized in CPA strategies and Google AdSense. Proven success in driving high-quality traffic and maximizing ROI through data-driven campaign optimization and strategic monetization techniques.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/whatsapp-image-2026-08-10-at-55845-pm-shihab-khan-removebg-preview-1787992947.webp", "profileUrl": ""}, {"id": 18662, "name": "Md. Kabir Hossain", "designation": "Trainer - Networking", "experience": "7+ Yrs", "deptKey": "tech", "deptLabel": "Leadership & Tech", "note": "Skilled Network and Systems Administrator with expertise in Windows and Linux server configuration, administration, and Mikrotik router management. Dedicated to optimizing network infrastructure and ensuring robust system performance.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/kabbbiir-removebg-preview-1787992836.webp", "profileUrl": ""}, {"id": 18669, "name": "Md. Shah Rabbi", "designation": "Trainer Digital Marketing", "experience": "4+ Yrs", "deptKey": "marketing", "deptLabel": "Digital Marketing", "note": "Results-oriented Digital Marketer specializing in SEO, SEM, and advanced analytics setups like GA4 and Pixel CAPI. Expert in leveraging AI prompts and rapid decision-making to scale online presence and optimize marketing performance.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/e-learning-and-earning-ltd-307616-MD Shah Rabbi.webp", "profileUrl": ""}, {"id": 18667, "name": "Md. Sourov Sarker", "designation": "Trainer - Web & Computer Operation", "experience": "5+ Yrs", "deptKey": "web", "deptLabel": "Web & Software", "note": "Versatile Front-end Developer and WordPress specialist skilled in responsive design and modern CSS frameworks. Proactive problem-solver with strong communication skills, dedicated to optimizing website performance and delivering creative solutions.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/img-20260827-wa0012-sourov-sarker-removebg-preview-1787993104.webp", "profileUrl": ""}, {"id": 18670, "name": "Md. Likhon Mia", "designation": "Trainer - Motion Graphics & Video Editing", "experience": "6+ Yrs", "deptKey": "design", "deptLabel": "Graphic & Motion", "note": "Creative professional with expertise in graphic design, motion graphics, and video editing. Dedicated to producing high-impact visual content and dynamic multimedia narratives that elevate brand identity and drive audience engagement.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/photo-likhon-ahamed-removebg-preview-1787992668.webp", "profileUrl": ""}, {"id": 18666, "name": "Abir Mahamud", "designation": "Trainer Web Development", "experience": "4+ Yrs", "deptKey": "web", "deptLabel": "Web & Software", "note": "Full-stack developer skilled in PHP, Laravel, and MySQL. I build responsive, high-performance web applications using JavaScript, Tailwind, and Bootstrap, focusing on clean code and seamless user experiences from back-end logic to front-end design.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/300x300-abir-mahamud-removebg-preview-1787993055.webp", "profileUrl": ""}, {"id": 19591, "name": "Md. Masud Rana", "designation": "Trainer Digital Marketing", "experience": "5+ Yrs", "deptKey": "marketing", "deptLabel": "Digital Marketing", "note": "Dedicated faculty member at E-Learning & Earning Ltd., mentoring students through hands-on practical labs, portfolio projects, and global freelance career guidance.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/masud-rana-shihab-ali-removebg-preview-1787994416.webp", "profileUrl": ""}, {"id": 18703, "name": "Riaj Hossain", "designation": "Trainer Digital Marketing", "experience": "Mentor", "deptKey": "marketing", "deptLabel": "Digital Marketing", "note": "Versatile IT professional specializing in computer operations, technical support, and graphic design. Dedicated to streamlining digital workflows and delivering high-quality visual solutions to enhance organizational efficiency.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/e-learning-and-earning-ltd-978219-Riaj Hossain.webp", "profileUrl": ""}, {"id": 18704, "name": "Iqbal Hossain", "designation": "Trainer Digital Marketing", "experience": "Mentor", "deptKey": "marketing", "deptLabel": "Digital Marketing", "note": "Strategic Digital Marketer proficient in comprehensive SEO, SEM, and Social Media. Expert in Lead Generation, Email Marketing, and AI-driven Content Writing. Committed to scaling brands through optimized WordPress sites and data-backed growth.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/e-learning-and-earning-ltd-856985-Iqbal Hossain.webp", "profileUrl": ""}, {"id": 19739, "name": "Himel Mia", "designation": "Trainer - Graphic Design", "experience": "Mentor", "deptKey": "design", "deptLabel": "Graphic & Motion", "note": "Dedicated faculty member at E-Learning & Earning Ltd., mentoring students through hands-on practical labs, portfolio projects, and global freelance career guidance.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/himel-removebg-preview-1788583957.webp", "profileUrl": ""}, {"id": 19790, "name": "Md. Roni Mahbub", "designation": "Trainer - Artificial Intelligence", "experience": "Mentor", "deptKey": "ai", "deptLabel": "AI & Automation", "note": "Dedicated faculty member at E-Learning & Earning Ltd., mentoring students through hands-on practical labs, portfolio projects, and global freelance career guidance.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/rony-removebg-preview-1789897605.webp", "profileUrl": ""}, {"id": 19580, "name": "Nazia Binte Habib", "designation": "IELTS instructor", "experience": "Mentor", "deptKey": "tech", "deptLabel": "Leadership & Tech", "note": "Dedicated faculty member at E-Learning & Earning Ltd., mentoring students through hands-on practical labs, portfolio projects, and global freelance career guidance.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/1-1787997741.webp", "profileUrl": ""}, {"id": 18651, "name": "Shobo Rai", "designation": "Trainer - Graphic Design", "experience": "3+ Yrs", "deptKey": "design", "deptLabel": "Graphic & Motion", "note": "Expert in training and mentorship, dedicated to empowering teams through strategic coaching. Proven ability to foster professional growth, optimize performance, and cultivate leadership excellence within cross-functional environments.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/officer-884252-Shobo Rai.webp", "profileUrl": ""}, {"id": 19355, "name": "Md Habibur rahman", "designation": "Asst. Trainer - Digital Marketing", "experience": "1+ Yrs", "deptKey": "marketing", "deptLabel": "Digital Marketing", "note": "NSDA level 3 & 4 certified", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/habib-1784006683.webp", "profileUrl": ""}, {"id": 18366, "name": "Md Mafujur Rahman", "designation": "Trainer - Digital Marketing", "experience": "Mentor", "deptKey": "marketing", "deptLabel": "Digital Marketing", "note": "Dedicated faculty member at E-Learning & Earning Ltd., mentoring students through hands-on practical labs, portfolio projects, and global freelance career guidance.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/01817829559_63343_user_image.webp", "profileUrl": ""}, {"id": 18659, "name": "Sabrina Akter", "designation": "Trainer Digital Marketing", "experience": "Mentor", "deptKey": "marketing", "deptLabel": "Digital Marketing", "note": "Strategic digital marketer specializing in SEO, WordPress, SEM, and social media ads. Proven track record in boosting organic reach and scaling paid campaigns to deliver measurable ROI and enhanced brand authority.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/e-learning-and-earning-ltd-812839-Sabrina Akter.webp", "profileUrl": ""}, {"id": 37168, "name": "Sheikh Nafijul Hakim", "designation": "Trainer - Artificial Intelligence", "experience": "Mentor", "deptKey": "ai", "deptLabel": "AI & Automation", "note": "Dedicated faculty member at E-Learning & Earning Ltd., mentoring students through hands-on practical labs, portfolio projects, and global freelance career guidance.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/524358.webp", "profileUrl": ""}, {"id": 18655, "name": "Md. Sowrav Ahmed", "designation": "Trainer Digital Marketing", "experience": "7+ Yrs", "deptKey": "marketing", "deptLabel": "Digital Marketing", "note": "My name is Md Sowrav Ahmed, and I am a digital marketing trainer. I have 7+ years of experience in this field. Versatile digital marketing expert specializing in SEO, SMM, and affiliate strategies. Proven success driving traffic through blogging, email campaigns, and Google AdSense to maximize online visibility and revenue growth.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/officer-417423-Md Sowrav Ahmed.webp", "profileUrl": ""}, {"id": 19406, "name": "Jannatul Bashar", "designation": "Trainer Digital Marketing", "experience": "4+ Yrs", "deptKey": "marketing", "deptLabel": "Digital Marketing", "note": "4 Years Experience in Digital marketing.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/jannatul-bashar-1784109615.webp", "profileUrl": ""}, {"id": 19396, "name": "Sadia Akter", "designation": "Trainer - Graphic Design", "experience": "3+ Yrs", "deptKey": "design", "deptLabel": "Graphic & Motion", "note": "Experience is Fantastic.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/sadia-1784106684.webp", "profileUrl": ""}, {"id": 19386, "name": "Shuvo Mandol", "designation": "Asst. Trainer - Digital Marketing", "experience": "4+ Yrs", "deptKey": "marketing", "deptLabel": "Digital Marketing", "note": "Experienced Digital Marketing Trainer skilled in SEO, Google Ads, Social Media, Content, Email Marketing & Analytics. Delivering practical, hands-on training.", "image": "https://erp-back.e-laeltd.com/storage/images/users/profile/shuvo-mandol-pic-shuvo-shivam-mandol-1784103752.webp", "profileUrl": ""}];
+    let activeDept = 'all';
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      if (menu) menu.classList.toggle('hidden');
+    }
+
+    function applyTrainerFilters() {
+      const q = (document.getElementById('trainer-search')?.value || '').trim().toLowerCase();
+      const cards = document.querySelectorAll('.trainer-card');
+      let visible = 0;
+
+      cards.forEach(card => {
+        const dept = card.getAttribute('data-dept');
+        const haystack = card.getAttribute('data-search') || '';
+        const matchDept = activeDept === 'all' || dept === activeDept;
+        const matchQuery = !q || haystack.includes(q);
+        if (matchDept && matchQuery) {
+          card.classList.remove('hidden');
+          visible++;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      const label = document.getElementById('trainer-count-label');
+      if (label) label.textContent = `Showing ${visible} of ${cards.length} trainers`;
+
+      const empty = document.getElementById('trainers-empty');
+      if (empty) empty.classList.toggle('hidden', visible > 0);
+
+      const resetBtn = document.getElementById('trainer-reset-btn');
+      if (resetBtn) resetBtn.classList.toggle('hidden', activeDept === 'all' && !q);
+    }
+
+    function resetTrainerFilters() {
+      activeDept = 'all';
+      const searchEl = document.getElementById('trainer-search');
+      if (searchEl) searchEl.value = '';
+      document.querySelectorAll('.dept-tab').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-filter') === 'all');
+      });
+      applyTrainerFilters();
+    }
+
+    function openTrainerModal(index) {
+      const t = TRAINERS_LIST[index];
+      if (!t) return;
+      document.getElementById('modal-trainer-img').src = t.image;
+      document.getElementById('modal-trainer-img').alt = t.name;
+      document.getElementById('modal-trainer-dept').textContent = t.deptLabel;
+      document.getElementById('modal-trainer-name').textContent = t.name;
+      document.getElementById('modal-trainer-desig').textContent = t.designation;
+      document.getElementById('modal-trainer-exp').textContent = t.experience;
+      document.getElementById('modal-trainer-note').textContent = t.note;
+      const modal = document.getElementById('trainer-bio-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeTrainerModal() {
+      const modal = document.getElementById('trainer-bio-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+
+      const searchEl = document.getElementById('trainer-search');
+      if (searchEl) searchEl.addEventListener('input', applyTrainerFilters);
+
+      document.querySelectorAll('.dept-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeDept = btn.getAttribute('data-filter') || 'all';
+          document.querySelectorAll('.dept-tab').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          applyTrainerFilters();
+        });
+      });
+
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') closeTrainerModal();
+      });
+    });
+  </script>
+</body>
+
+</html>

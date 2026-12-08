@@ -252,12 +252,6 @@
             <img src="assets/logo.webp" alt="e-Learning & Earning Ltd."
               class="h-8 sm:h-8.5 xl:h-9 w-auto object-contain transition-transform group-hover:scale-105">
           </a>
-
-          <div
-            class="hidden 2xl:flex items-center pl-3.5 border-l border-slate-200 text-[11px] text-slate-500 leading-tight">
-            <i data-lucide="shield-check" class="w-4 h-4 text-brand-emerald mr-1.5 flex-shrink-0"></i>
-            <span>Govt. Aligned &amp;<br>NSDA Registered</span>
-          </div>
         </div>
 
         <!-- Desktop Navigation Links (Single Line, Container-Aligned, Full-Width Mega Menu) -->
@@ -621,7 +615,7 @@
           </div>
 
           <!-- 4. FACULTY & MENTORS -->
-          <a href="trainer-profile.html"
+          <a href="trainers.html"
             class="px-2.5 xl:px-3 py-2 text-xs xl:text-[13.5px] font-bold text-slate-700 hover:text-brand-forest hover:bg-slate-100/70 rounded-xl transition whitespace-nowrap">
             Faculty &amp; Mentors
           </a>
@@ -717,7 +711,7 @@
         class="flex items-center gap-2.5 px-3 py-2 rounded-xl font-bold text-slate-800 hover:bg-slate-100">
         <i data-lucide="star" class="w-4 h-4 text-brand-emerald"></i> Success Stories
       </a>
-      <a href="trainer-profile.html" onclick="toggleMobileMenu()"
+      <a href="trainers.html" onclick="toggleMobileMenu()"
         class="flex items-center gap-2.5 px-3 py-2 rounded-xl font-bold text-slate-800 hover:bg-slate-100">
         <i data-lucide="users" class="w-4 h-4 text-brand-emerald"></i> Faculty Mentors
       </a>
@@ -1215,9 +1209,9 @@
                   <span class="w-1.5 h-1.5 rounded-full bg-red-600 animate-pulse"></span>
                   Only 14 Seats Left in Batch 42
                 </span>
-                <span class="font-medium text-[11px] text-slate-500 flex items-center gap-1">
-                  <i data-lucide="clock" class="w-3.5 h-3.5 text-slate-400"></i>
-                  4 Months (48 Classes)
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200/80 font-bold text-[10.5px] shrink-0 whitespace-nowrap">
+                  <i data-lucide="monitor-smartphone" class="w-3 h-3 text-emerald-600"></i>
+                  Offline + Online
                 </span>
               </div>
 
@@ -1234,22 +1228,25 @@
               </p>
 
               <!-- Row 4: Review Rating & Course Enrollment (Clean Single Line) -->
-              <div class="flex items-center gap-2 mt-3 text-xs text-slate-500 font-medium">
-                <span class="flex items-center gap-1 text-slate-800 font-bold">
-                  <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400 text-amber-400"></i>
-                  4.9
-                  <span class="text-slate-400 font-normal text-[11px]">(1,420 Reviews)</span>
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-3 text-[13.5px] text-slate-600 font-medium">
+                <span class="inline-flex items-center gap-1.5 text-slate-900 font-bold">
+                  <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400 shrink-0"></i>
+                  <span>4.9</span>
+                  <span class="text-slate-500 font-normal text-[13px]">(1,420 Reviews)</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="users" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  3,850+ Enrolled
+                <span class="inline-flex items-center gap-1.5 text-slate-700 font-semibold text-[13px]">
+                  <i data-lucide="users" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                  <span>3,850+ Enrolled</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="layers" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  12 Projects
-                </span>
+              </div>
+
+              <!-- Row 5: Unified Deliverables Strip (Duration • Classes • Projects) -->
+              <div class="mt-3 pt-2.5 border-t border-slate-100 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13.5px] font-semibold text-slate-700">
+                <span>4 Months</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>48 Classes</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>12 Projects</span>
               </div>
             </div>
           </div>
@@ -1257,7 +1254,7 @@
           <!-- Bottom: Pricing Box & Action Buttons -->
           <div class="p-6 pt-0">
             <!-- Exact Pricing Box -->
-            <div class="bg-[#F8FAF9] rounded-2xl p-4 border border-slate-200/80 mb-4">
+            <div class="bg-[#F8FAF9] rounded-2xl px-4 py-3 border border-slate-200/80 mb-3.5">
               <!-- Top Row: Price Stack + Old Price + Discount -->
               <div class="flex items-center justify-between gap-2">
                 <div class="flex items-start gap-1">
@@ -1270,22 +1267,6 @@
                   <span
                     class="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200/80 px-1.5 py-0.5 rounded">
                     40% OFF
-                  </span>
-                </div>
-              </div>
-
-              <!-- Bottom Row: Installment Details -->
-              <div class="mt-3 pt-2.5 border-t border-slate-200/70 flex items-center justify-between text-xs">
-                <div class="flex items-center gap-1.5 text-slate-500 text-[11px]">
-                  <i data-lucide="credit-card" class="w-3.5 h-3.5 text-slate-400"></i>
-                  <span>Installment Available:</span>
-                </div>
-                <div class="flex items-center gap-1.5 text-[11px]">
-                  <span class="font-bold text-slate-800">3 x <strong
-                      class="text-emerald-700 font-extrabold">৳4,000</strong>/mo</span>
-                  <span
-                    class="text-[10px] font-extrabold text-emerald-800 bg-emerald-100/80 border border-emerald-200/80 px-1.5 py-0.2 rounded">
-                    0% Interest
                   </span>
                 </div>
               </div>
@@ -1353,9 +1334,9 @@
                   <span class="w-1.5 h-1.5 rounded-full bg-red-600 animate-pulse"></span>
                   Only 9 Seats Left in Batch 38
                 </span>
-                <span class="font-medium text-[11px] text-slate-500 flex items-center gap-1">
-                  <i data-lucide="clock" class="w-3.5 h-3.5 text-slate-400"></i>
-                  3.5 Months (42 Classes)
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200/80 font-bold text-[10.5px] shrink-0 whitespace-nowrap">
+                  <i data-lucide="monitor-smartphone" class="w-3 h-3 text-emerald-600"></i>
+                  Offline + Online
                 </span>
               </div>
 
@@ -1372,22 +1353,25 @@
               </p>
 
               <!-- Row 4: Review Rating & Course Enrollment (Clean Single Line) -->
-              <div class="flex items-center gap-2 mt-3 text-xs text-slate-500 font-medium">
-                <span class="flex items-center gap-1 text-slate-800 font-bold">
-                  <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400 text-amber-400"></i>
-                  4.8
-                  <span class="text-slate-400 font-normal text-[11px]">(1,150 Reviews)</span>
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-3 text-[13.5px] text-slate-600 font-medium">
+                <span class="inline-flex items-center gap-1.5 text-slate-900 font-bold">
+                  <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400 shrink-0"></i>
+                  <span>4.8</span>
+                  <span class="text-slate-500 font-normal text-[13px]">(1,150 Reviews)</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="users" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  4,200+ Enrolled
+                <span class="inline-flex items-center gap-1.5 text-slate-700 font-semibold text-[13px]">
+                  <i data-lucide="users" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                  <span>4,200+ Enrolled</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="layers" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  8 Live Campaigns
-                </span>
+              </div>
+
+              <!-- Row 5: Unified Deliverables Strip (Duration • Classes • Projects) -->
+              <div class="mt-3 pt-2.5 border-t border-slate-100 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13.5px] font-semibold text-slate-700">
+                <span>3.5 Months</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>42 Classes</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>8 Campaigns</span>
               </div>
             </div>
           </div>
@@ -1395,7 +1379,7 @@
           <!-- Bottom: Pricing Box & Action Buttons -->
           <div class="p-6 pt-0">
             <!-- Exact Pricing Box -->
-            <div class="bg-[#F8FAF9] rounded-2xl p-4 border border-slate-200/80 mb-4">
+            <div class="bg-[#F8FAF9] rounded-2xl px-4 py-3 border border-slate-200/80 mb-3.5">
               <!-- Top Row: Price Stack + Old Price + Discount -->
               <div class="flex items-center justify-between gap-2">
                 <div class="flex items-start gap-1">
@@ -1408,22 +1392,6 @@
                   <span
                     class="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200/80 px-1.5 py-0.5 rounded">
                     38% OFF
-                  </span>
-                </div>
-              </div>
-
-              <!-- Bottom Row: Installment Details -->
-              <div class="mt-3 pt-2.5 border-t border-slate-200/70 flex items-center justify-between text-xs">
-                <div class="flex items-center gap-1.5 text-slate-500 text-[11px]">
-                  <i data-lucide="credit-card" class="w-3.5 h-3.5 text-slate-400"></i>
-                  <span>Installment Available:</span>
-                </div>
-                <div class="flex items-center gap-1.5 text-[11px]">
-                  <span class="font-bold text-slate-800">2 x <strong
-                      class="text-emerald-700 font-extrabold">৳5,000</strong>/mo</span>
-                  <span
-                    class="text-[10px] font-extrabold text-emerald-800 bg-emerald-100/80 border border-emerald-200/80 px-1.5 py-0.2 rounded">
-                    0% Interest
                   </span>
                 </div>
               </div>
@@ -1490,9 +1458,9 @@
                   <span class="w-1.5 h-1.5 rounded-full bg-red-600 animate-pulse"></span>
                   Only 11 Seats Left in Batch 51
                 </span>
-                <span class="font-medium text-[11px] text-slate-500 flex items-center gap-1">
-                  <i data-lucide="clock" class="w-3.5 h-3.5 text-slate-400"></i>
-                  4 Months (48 Classes)
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200/80 font-bold text-[10.5px] shrink-0 whitespace-nowrap">
+                  <i data-lucide="monitor-smartphone" class="w-3 h-3 text-emerald-600"></i>
+                  Offline + Online
                 </span>
               </div>
 
@@ -1509,22 +1477,25 @@
               </p>
 
               <!-- Row 4: Review Rating & Course Enrollment (Clean Single Line) -->
-              <div class="flex items-center gap-2 mt-3 text-xs text-slate-500 font-medium">
-                <span class="flex items-center gap-1 text-slate-800 font-bold">
-                  <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400 text-amber-400"></i>
-                  4.9
-                  <span class="text-slate-400 font-normal text-[11px]">(1,890 Reviews)</span>
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-3 text-[13.5px] text-slate-600 font-medium">
+                <span class="inline-flex items-center gap-1.5 text-slate-900 font-bold">
+                  <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400 shrink-0"></i>
+                  <span>4.9</span>
+                  <span class="text-slate-500 font-normal text-[13px]">(1,890 Reviews)</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="users" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  5,100+ Enrolled
+                <span class="inline-flex items-center gap-1.5 text-slate-700 font-semibold text-[13px]">
+                  <i data-lucide="users" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                  <span>5,100+ Enrolled</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="layers" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  15 Case Studies
-                </span>
+              </div>
+
+              <!-- Row 5: Unified Deliverables Strip (Duration • Classes • Projects) -->
+              <div class="mt-3 pt-2.5 border-t border-slate-100 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13.5px] font-semibold text-slate-700">
+                <span>4 Months</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>48 Classes</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>15 Projects</span>
               </div>
             </div>
           </div>
@@ -1532,7 +1503,7 @@
           <!-- Bottom: Pricing Box & Action Buttons -->
           <div class="p-6 pt-0">
             <!-- Exact Pricing Box -->
-            <div class="bg-[#F8FAF9] rounded-2xl p-4 border border-slate-200/80 mb-4">
+            <div class="bg-[#F8FAF9] rounded-2xl px-4 py-3 border border-slate-200/80 mb-3.5">
               <!-- Top Row: Price Stack + Old Price + Discount -->
               <div class="flex items-center justify-between gap-2">
                 <div class="flex items-start gap-1">
@@ -1545,22 +1516,6 @@
                   <span
                     class="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200/80 px-1.5 py-0.5 rounded">
                     39% OFF
-                  </span>
-                </div>
-              </div>
-
-              <!-- Bottom Row: Installment Details -->
-              <div class="mt-3 pt-2.5 border-t border-slate-200/70 flex items-center justify-between text-xs">
-                <div class="flex items-center gap-1.5 text-slate-500 text-[11px]">
-                  <i data-lucide="credit-card" class="w-3.5 h-3.5 text-slate-400"></i>
-                  <span>Installment Available:</span>
-                </div>
-                <div class="flex items-center gap-1.5 text-[11px]">
-                  <span class="font-bold text-slate-800">3 x <strong
-                      class="text-emerald-700 font-extrabold">৳3,666</strong>/mo</span>
-                  <span
-                    class="text-[10px] font-extrabold text-emerald-800 bg-emerald-100/80 border border-emerald-200/80 px-1.5 py-0.2 rounded">
-                    0% Interest
                   </span>
                 </div>
               </div>
@@ -1628,9 +1583,9 @@
                   <span class="w-1.5 h-1.5 rounded-full bg-red-600 animate-pulse"></span>
                   Only 6 Seats Left in Batch 29
                 </span>
-                <span class="font-medium text-[11px] text-slate-500 flex items-center gap-1">
-                  <i data-lucide="clock" class="w-3.5 h-3.5 text-slate-400"></i>
-                  4.5 Months (54 Classes)
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200/80 font-bold text-[10.5px] shrink-0 whitespace-nowrap">
+                  <i data-lucide="monitor-smartphone" class="w-3 h-3 text-emerald-600"></i>
+                  Offline + Online
                 </span>
               </div>
 
@@ -1647,22 +1602,25 @@
               </p>
 
               <!-- Row 4: Review Rating & Course Enrollment (Clean Single Line) -->
-              <div class="flex items-center gap-2 mt-3 text-xs text-slate-500 font-medium">
-                <span class="flex items-center gap-1 text-slate-800 font-bold">
-                  <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400 text-amber-400"></i>
-                  4.9
-                  <span class="text-slate-400 font-normal text-[11px]">(980 Reviews)</span>
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-3 text-[13.5px] text-slate-600 font-medium">
+                <span class="inline-flex items-center gap-1.5 text-slate-900 font-bold">
+                  <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400 shrink-0"></i>
+                  <span>4.9</span>
+                  <span class="text-slate-500 font-normal text-[13px]">(980 Reviews)</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="users" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  2,300+ Enrolled
+                <span class="inline-flex items-center gap-1.5 text-slate-700 font-semibold text-[13px]">
+                  <i data-lucide="users" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                  <span>2,300+ Enrolled</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="layers" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  10 Lab Simulations
-                </span>
+              </div>
+
+              <!-- Row 5: Unified Deliverables Strip (Duration • Classes • Projects) -->
+              <div class="mt-3 pt-2.5 border-t border-slate-100 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13.5px] font-semibold text-slate-700">
+                <span>4.5 Months</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>54 Classes</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>10 Labs</span>
               </div>
             </div>
           </div>
@@ -1670,7 +1628,7 @@
           <!-- Bottom: Pricing Box & Action Buttons -->
           <div class="p-6 pt-0">
             <!-- Exact Pricing Box -->
-            <div class="bg-[#F8FAF9] rounded-2xl p-4 border border-slate-200/80 mb-4">
+            <div class="bg-[#F8FAF9] rounded-2xl px-4 py-3 border border-slate-200/80 mb-3.5">
               <!-- Top Row: Price Stack + Old Price + Discount -->
               <div class="flex items-center justify-between gap-2">
                 <div class="flex items-start gap-1">
@@ -1683,22 +1641,6 @@
                   <span
                     class="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200/80 px-1.5 py-0.5 rounded">
                     40% OFF
-                  </span>
-                </div>
-              </div>
-
-              <!-- Bottom Row: Installment Details -->
-              <div class="mt-3 pt-2.5 border-t border-slate-200/70 flex items-center justify-between text-xs">
-                <div class="flex items-center gap-1.5 text-slate-500 text-[11px]">
-                  <i data-lucide="credit-card" class="w-3.5 h-3.5 text-slate-400"></i>
-                  <span>Installment Available:</span>
-                </div>
-                <div class="flex items-center gap-1.5 text-[11px]">
-                  <span class="font-bold text-slate-800">3 x <strong
-                      class="text-emerald-700 font-extrabold">৳5,000</strong>/mo</span>
-                  <span
-                    class="text-[10px] font-extrabold text-emerald-800 bg-emerald-100/80 border border-emerald-200/80 px-1.5 py-0.2 rounded">
-                    0% Interest
                   </span>
                 </div>
               </div>
@@ -1766,9 +1708,9 @@
                   <span class="w-1.5 h-1.5 rounded-full bg-red-600 animate-pulse"></span>
                   Only 8 Seats Left in Batch 33
                 </span>
-                <span class="font-medium text-[11px] text-slate-500 flex items-center gap-1">
-                  <i data-lucide="clock" class="w-3.5 h-3.5 text-slate-400"></i>
-                  4 Months (48 Classes)
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200/80 font-bold text-[10.5px] shrink-0 whitespace-nowrap">
+                  <i data-lucide="monitor-smartphone" class="w-3 h-3 text-emerald-600"></i>
+                  Offline + Online
                 </span>
               </div>
 
@@ -1785,22 +1727,25 @@
               </p>
 
               <!-- Row 4: Review Rating & Course Enrollment (Clean Single Line) -->
-              <div class="flex items-center gap-2 mt-3 text-xs text-slate-500 font-medium">
-                <span class="flex items-center gap-1 text-slate-800 font-bold">
-                  <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400 text-amber-400"></i>
-                  4.8
-                  <span class="text-slate-400 font-normal text-[11px]">(870 Reviews)</span>
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-3 text-[13.5px] text-slate-600 font-medium">
+                <span class="inline-flex items-center gap-1.5 text-slate-900 font-bold">
+                  <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400 shrink-0"></i>
+                  <span>4.8</span>
+                  <span class="text-slate-500 font-normal text-[13px]">(870 Reviews)</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="users" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  2,150+ Enrolled
+                <span class="inline-flex items-center gap-1.5 text-slate-700 font-semibold text-[13px]">
+                  <i data-lucide="users" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                  <span>2,150+ Enrolled</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="layers" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  14 Video Projects
-                </span>
+              </div>
+
+              <!-- Row 5: Unified Deliverables Strip (Duration • Classes • Projects) -->
+              <div class="mt-3 pt-2.5 border-t border-slate-100 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13.5px] font-semibold text-slate-700">
+                <span>4 Months</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>48 Classes</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>14 Projects</span>
               </div>
             </div>
           </div>
@@ -1808,7 +1753,7 @@
           <!-- Bottom: Pricing Box & Action Buttons -->
           <div class="p-6 pt-0">
             <!-- Exact Pricing Box -->
-            <div class="bg-[#F8FAF9] rounded-2xl p-4 border border-slate-200/80 mb-4">
+            <div class="bg-[#F8FAF9] rounded-2xl px-4 py-3 border border-slate-200/80 mb-3.5">
               <!-- Top Row: Price Stack + Old Price + Discount -->
               <div class="flex items-center justify-between gap-2">
                 <div class="flex items-start gap-1">
@@ -1821,22 +1766,6 @@
                   <span
                     class="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200/80 px-1.5 py-0.5 rounded">
                     41% OFF
-                  </span>
-                </div>
-              </div>
-
-              <!-- Bottom Row: Installment Details -->
-              <div class="mt-3 pt-2.5 border-t border-slate-200/70 flex items-center justify-between text-xs">
-                <div class="flex items-center gap-1.5 text-slate-500 text-[11px]">
-                  <i data-lucide="credit-card" class="w-3.5 h-3.5 text-slate-400"></i>
-                  <span>Installment Available:</span>
-                </div>
-                <div class="flex items-center gap-1.5 text-[11px]">
-                  <span class="font-bold text-slate-800">3 x <strong
-                      class="text-emerald-700 font-extrabold">৳4,333</strong>/mo</span>
-                  <span
-                    class="text-[10px] font-extrabold text-emerald-800 bg-emerald-100/80 border border-emerald-200/80 px-1.5 py-0.2 rounded">
-                    0% Interest
                   </span>
                 </div>
               </div>
@@ -1903,9 +1832,9 @@
                   <span class="w-1.5 h-1.5 rounded-full bg-red-600 animate-pulse"></span>
                   Only 12 Seats Left in Batch 12
                 </span>
-                <span class="font-medium text-[11px] text-slate-500 flex items-center gap-1">
-                  <i data-lucide="clock" class="w-3.5 h-3.5 text-slate-400"></i>
-                  3 Months (36 Classes)
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200/80 font-bold text-[10.5px] shrink-0 whitespace-nowrap">
+                  <i data-lucide="monitor-smartphone" class="w-3 h-3 text-emerald-600"></i>
+                  Offline + Online
                 </span>
               </div>
 
@@ -1922,22 +1851,25 @@
               </p>
 
               <!-- Row 4: Review Rating & Course Enrollment (Clean Single Line) -->
-              <div class="flex items-center gap-2 mt-3 text-xs text-slate-500 font-medium">
-                <span class="flex items-center gap-1 text-slate-800 font-bold">
-                  <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400 text-amber-400"></i>
-                  5.0
-                  <span class="text-slate-400 font-normal text-[11px]">(620 Reviews)</span>
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-3 text-[13.5px] text-slate-600 font-medium">
+                <span class="inline-flex items-center gap-1.5 text-slate-900 font-bold">
+                  <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400 shrink-0"></i>
+                  <span>5.0</span>
+                  <span class="text-slate-500 font-normal text-[13px]">(620 Reviews)</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="users" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  1,400+ Enrolled
+                <span class="inline-flex items-center gap-1.5 text-slate-700 font-semibold text-[13px]">
+                  <i data-lucide="users" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                  <span>1,400+ Enrolled</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="layers" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  9 Production Bots
-                </span>
+              </div>
+
+              <!-- Row 5: Unified Deliverables Strip (Duration • Classes • Projects) -->
+              <div class="mt-3 pt-2.5 border-t border-slate-100 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13.5px] font-semibold text-slate-700">
+                <span>3 Months</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>36 Classes</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>9 Production Bots</span>
               </div>
             </div>
           </div>
@@ -1945,7 +1877,7 @@
           <!-- Bottom: Pricing Box & Action Buttons -->
           <div class="p-6 pt-0">
             <!-- Exact Pricing Box -->
-            <div class="bg-[#F8FAF9] rounded-2xl p-4 border border-slate-200/80 mb-4">
+            <div class="bg-[#F8FAF9] rounded-2xl px-4 py-3 border border-slate-200/80 mb-3.5">
               <!-- Top Row: Price Stack + Old Price + Discount -->
               <div class="flex items-center justify-between gap-2">
                 <div class="flex items-start gap-1">
@@ -1958,22 +1890,6 @@
                   <span
                     class="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200/80 px-1.5 py-0.5 rounded">
                     42% OFF
-                  </span>
-                </div>
-              </div>
-
-              <!-- Bottom Row: Installment Details -->
-              <div class="mt-3 pt-2.5 border-t border-slate-200/70 flex items-center justify-between text-xs">
-                <div class="flex items-center gap-1.5 text-slate-500 text-[11px]">
-                  <i data-lucide="credit-card" class="w-3.5 h-3.5 text-slate-400"></i>
-                  <span>Installment Available:</span>
-                </div>
-                <div class="flex items-center gap-1.5 text-[11px]">
-                  <span class="font-bold text-slate-800">3 x <strong
-                      class="text-emerald-700 font-extrabold">৳4,666</strong>/mo</span>
-                  <span
-                    class="text-[10px] font-extrabold text-emerald-800 bg-emerald-100/80 border border-emerald-200/80 px-1.5 py-0.2 rounded">
-                    0% Interest
                   </span>
                 </div>
               </div>
@@ -2040,9 +1956,9 @@
                   <span class="w-1.5 h-1.5 rounded-full bg-red-600 animate-pulse"></span>
                   Only 10 Seats Left in Batch 24
                 </span>
-                <span class="font-medium text-[11px] text-slate-500 flex items-center gap-1">
-                  <i data-lucide="clock" class="w-3.5 h-3.5 text-slate-400"></i>
-                  4.5 Months (52 Classes)
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200/80 font-bold text-[10.5px] shrink-0 whitespace-nowrap">
+                  <i data-lucide="monitor-smartphone" class="w-3 h-3 text-emerald-600"></i>
+                  Offline + Online
                 </span>
               </div>
 
@@ -2059,22 +1975,25 @@
               </p>
 
               <!-- Row 4: Review Rating & Course Enrollment (Clean Single Line) -->
-              <div class="flex items-center gap-2 mt-3 text-xs text-slate-500 font-medium">
-                <span class="flex items-center gap-1 text-slate-800 font-bold">
-                  <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400 text-amber-400"></i>
-                  4.9
-                  <span class="text-slate-400 font-normal text-[11px]">(780 Reviews)</span>
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-3 text-[13.5px] text-slate-600 font-medium">
+                <span class="inline-flex items-center gap-1.5 text-slate-900 font-bold">
+                  <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400 shrink-0"></i>
+                  <span>4.9</span>
+                  <span class="text-slate-500 font-normal text-[13px]">(780 Reviews)</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="users" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  1,950+ Enrolled
+                <span class="inline-flex items-center gap-1.5 text-slate-700 font-semibold text-[13px]">
+                  <i data-lucide="users" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                  <span>1,950+ Enrolled</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="layers" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  7 Mobile Apps
-                </span>
+              </div>
+
+              <!-- Row 5: Unified Deliverables Strip (Duration • Classes • Projects) -->
+              <div class="mt-3 pt-2.5 border-t border-slate-100 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13.5px] font-semibold text-slate-700">
+                <span>4.5 Months</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>52 Classes</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>7 Mobile Apps</span>
               </div>
             </div>
           </div>
@@ -2082,7 +2001,7 @@
           <!-- Bottom: Pricing Box & Action Buttons -->
           <div class="p-6 pt-0">
             <!-- Exact Pricing Box -->
-            <div class="bg-[#F8FAF9] rounded-2xl p-4 border border-slate-200/80 mb-4">
+            <div class="bg-[#F8FAF9] rounded-2xl px-4 py-3 border border-slate-200/80 mb-3.5">
               <!-- Top Row: Price Stack + Old Price + Discount -->
               <div class="flex items-center justify-between gap-2">
                 <div class="flex items-start gap-1">
@@ -2095,22 +2014,6 @@
                   <span
                     class="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200/80 px-1.5 py-0.5 rounded">
                     38% OFF
-                  </span>
-                </div>
-              </div>
-
-              <!-- Bottom Row: Installment Details -->
-              <div class="mt-3 pt-2.5 border-t border-slate-200/70 flex items-center justify-between text-xs">
-                <div class="flex items-center gap-1.5 text-slate-500 text-[11px]">
-                  <i data-lucide="credit-card" class="w-3.5 h-3.5 text-slate-400"></i>
-                  <span>Installment Available:</span>
-                </div>
-                <div class="flex items-center gap-1.5 text-[11px]">
-                  <span class="font-bold text-slate-800">3 x <strong
-                      class="text-emerald-700 font-extrabold">৳4,500</strong>/mo</span>
-                  <span
-                    class="text-[10px] font-extrabold text-emerald-800 bg-emerald-100/80 border border-emerald-200/80 px-1.5 py-0.2 rounded">
-                    0% Interest
                   </span>
                 </div>
               </div>
@@ -2177,9 +2080,9 @@
                   <span class="w-1.5 h-1.5 rounded-full bg-red-600 animate-pulse"></span>
                   Only 7 Seats Left in Batch 39
                 </span>
-                <span class="font-medium text-[11px] text-slate-500 flex items-center gap-1">
-                  <i data-lucide="clock" class="w-3.5 h-3.5 text-slate-400"></i>
-                  4 Months (48 Classes)
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200/80 font-bold text-[10.5px] shrink-0 whitespace-nowrap">
+                  <i data-lucide="monitor-smartphone" class="w-3 h-3 text-emerald-600"></i>
+                  Offline + Online
                 </span>
               </div>
 
@@ -2196,22 +2099,25 @@
               </p>
 
               <!-- Row 4: Review Rating & Course Enrollment (Clean Single Line) -->
-              <div class="flex items-center gap-2 mt-3 text-xs text-slate-500 font-medium">
-                <span class="flex items-center gap-1 text-slate-800 font-bold">
-                  <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400 text-amber-400"></i>
-                  4.8
-                  <span class="text-slate-400 font-normal text-[11px]">(1,340 Reviews)</span>
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-3 text-[13.5px] text-slate-600 font-medium">
+                <span class="inline-flex items-center gap-1.5 text-slate-900 font-bold">
+                  <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400 shrink-0"></i>
+                  <span>4.8</span>
+                  <span class="text-slate-500 font-normal text-[13px]">(1,340 Reviews)</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="users" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  3,200+ Enrolled
+                <span class="inline-flex items-center gap-1.5 text-slate-700 font-semibold text-[13px]">
+                  <i data-lucide="users" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                  <span>3,200+ Enrolled</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="layers" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  10 Web Apps
-                </span>
+              </div>
+
+              <!-- Row 5: Unified Deliverables Strip (Duration • Classes • Projects) -->
+              <div class="mt-3 pt-2.5 border-t border-slate-100 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13.5px] font-semibold text-slate-700">
+                <span>4 Months</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>48 Classes</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>10 Web Apps</span>
               </div>
             </div>
           </div>
@@ -2219,7 +2125,7 @@
           <!-- Bottom: Pricing Box & Action Buttons -->
           <div class="p-6 pt-0">
             <!-- Exact Pricing Box -->
-            <div class="bg-[#F8FAF9] rounded-2xl p-4 border border-slate-200/80 mb-4">
+            <div class="bg-[#F8FAF9] rounded-2xl px-4 py-3 border border-slate-200/80 mb-3.5">
               <!-- Top Row: Price Stack + Old Price + Discount -->
               <div class="flex items-center justify-between gap-2">
                 <div class="flex items-start gap-1">
@@ -2232,22 +2138,6 @@
                   <span
                     class="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200/80 px-1.5 py-0.5 rounded">
                     39% OFF
-                  </span>
-                </div>
-              </div>
-
-              <!-- Bottom Row: Installment Details -->
-              <div class="mt-3 pt-2.5 border-t border-slate-200/70 flex items-center justify-between text-xs">
-                <div class="flex items-center gap-1.5 text-slate-500 text-[11px]">
-                  <i data-lucide="credit-card" class="w-3.5 h-3.5 text-slate-400"></i>
-                  <span>Installment Available:</span>
-                </div>
-                <div class="flex items-center gap-1.5 text-[11px]">
-                  <span class="font-bold text-slate-800">3 x <strong
-                      class="text-emerald-700 font-extrabold">৳3,833</strong>/mo</span>
-                  <span
-                    class="text-[10px] font-extrabold text-emerald-800 bg-emerald-100/80 border border-emerald-200/80 px-1.5 py-0.2 rounded">
-                    0% Interest
                   </span>
                 </div>
               </div>
@@ -2314,9 +2204,9 @@
                   <span class="w-1.5 h-1.5 rounded-full bg-red-600 animate-pulse"></span>
                   Only 5 Seats Left in Batch 18
                 </span>
-                <span class="font-medium text-[11px] text-slate-500 flex items-center gap-1">
-                  <i data-lucide="clock" class="w-3.5 h-3.5 text-slate-400"></i>
-                  5 Months (60 Classes)
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200/80 font-bold text-[10.5px] shrink-0 whitespace-nowrap">
+                  <i data-lucide="monitor-smartphone" class="w-3 h-3 text-emerald-600"></i>
+                  Offline + Online
                 </span>
               </div>
 
@@ -2333,22 +2223,25 @@
               </p>
 
               <!-- Row 4: Review Rating & Course Enrollment (Clean Single Line) -->
-              <div class="flex items-center gap-2 mt-3 text-xs text-slate-500 font-medium">
-                <span class="flex items-center gap-1 text-slate-800 font-bold">
-                  <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400 text-amber-400"></i>
-                  5.0
-                  <span class="text-slate-400 font-normal text-[11px]">(520 Reviews)</span>
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-3 text-[13.5px] text-slate-600 font-medium">
+                <span class="inline-flex items-center gap-1.5 text-slate-900 font-bold">
+                  <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400 shrink-0"></i>
+                  <span>5.0</span>
+                  <span class="text-slate-500 font-normal text-[13px]">(520 Reviews)</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="users" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  1,100+ Enrolled
+                <span class="inline-flex items-center gap-1.5 text-slate-700 font-semibold text-[13px]">
+                  <i data-lucide="users" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                  <span>1,100+ Enrolled</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="layers" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  12 Live Pentest Labs
-                </span>
+              </div>
+
+              <!-- Row 5: Unified Deliverables Strip (Duration • Classes • Projects) -->
+              <div class="mt-3 pt-2.5 border-t border-slate-100 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13.5px] font-semibold text-slate-700">
+                <span>5 Months</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>60 Classes</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>12 Live Pentest Labs</span>
               </div>
             </div>
           </div>
@@ -2356,7 +2249,7 @@
           <!-- Bottom: Pricing Box & Action Buttons -->
           <div class="p-6 pt-0">
             <!-- Exact Pricing Box -->
-            <div class="bg-[#F8FAF9] rounded-2xl p-4 border border-slate-200/80 mb-4">
+            <div class="bg-[#F8FAF9] rounded-2xl px-4 py-3 border border-slate-200/80 mb-3.5">
               <!-- Top Row: Price Stack + Old Price + Discount -->
               <div class="flex items-center justify-between gap-2">
                 <div class="flex items-start gap-1">
@@ -2369,22 +2262,6 @@
                   <span
                     class="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200/80 px-1.5 py-0.5 rounded">
                     40% OFF
-                  </span>
-                </div>
-              </div>
-
-              <!-- Bottom Row: Installment Details -->
-              <div class="mt-3 pt-2.5 border-t border-slate-200/70 flex items-center justify-between text-xs">
-                <div class="flex items-center gap-1.5 text-slate-500 text-[11px]">
-                  <i data-lucide="credit-card" class="w-3.5 h-3.5 text-slate-400"></i>
-                  <span>Installment Available:</span>
-                </div>
-                <div class="flex items-center gap-1.5 text-[11px]">
-                  <span class="font-bold text-slate-800">3 x <strong
-                      class="text-emerald-700 font-extrabold">৳6,000</strong>/mo</span>
-                  <span
-                    class="text-[10px] font-extrabold text-emerald-800 bg-emerald-100/80 border border-emerald-200/80 px-1.5 py-0.2 rounded">
-                    0% Interest
                   </span>
                 </div>
               </div>
@@ -2452,9 +2329,9 @@
                   <span class="w-1.5 h-1.5 rounded-full bg-red-600 animate-pulse"></span>
                   Only 9 Seats Left in Batch 26
                 </span>
-                <span class="font-medium text-[11px] text-slate-500 flex items-center gap-1">
-                  <i data-lucide="clock" class="w-3.5 h-3.5 text-slate-400"></i>
-                  3.5 Months (42 Classes)
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200/80 font-bold text-[10.5px] shrink-0 whitespace-nowrap">
+                  <i data-lucide="monitor-smartphone" class="w-3 h-3 text-emerald-600"></i>
+                  Offline + Online
                 </span>
               </div>
 
@@ -2471,22 +2348,25 @@
               </p>
 
               <!-- Row 4: Review Rating & Course Enrollment (Clean Single Line) -->
-              <div class="flex items-center gap-2 mt-3 text-xs text-slate-500 font-medium">
-                <span class="flex items-center gap-1 text-slate-800 font-bold">
-                  <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400 text-amber-400"></i>
-                  4.9
-                  <span class="text-slate-400 font-normal text-[11px]">(940 Reviews)</span>
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-3 text-[13.5px] text-slate-600 font-medium">
+                <span class="inline-flex items-center gap-1.5 text-slate-900 font-bold">
+                  <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400 shrink-0"></i>
+                  <span>4.9</span>
+                  <span class="text-slate-500 font-normal text-[13px]">(940 Reviews)</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="users" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  2,600+ Enrolled
+                <span class="inline-flex items-center gap-1.5 text-slate-700 font-semibold text-[13px]">
+                  <i data-lucide="users" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                  <span>2,600+ Enrolled</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="layers" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  8 Product Case Studies
-                </span>
+              </div>
+
+              <!-- Row 5: Unified Deliverables Strip (Duration • Classes • Projects) -->
+              <div class="mt-3 pt-2.5 border-t border-slate-100 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13.5px] font-semibold text-slate-700">
+                <span>3.5 Months</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>42 Classes</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>8 Product Case Studies</span>
               </div>
             </div>
           </div>
@@ -2494,7 +2374,7 @@
           <!-- Bottom: Pricing Box & Action Buttons -->
           <div class="p-6 pt-0">
             <!-- Exact Pricing Box -->
-            <div class="bg-[#F8FAF9] rounded-2xl p-4 border border-slate-200/80 mb-4">
+            <div class="bg-[#F8FAF9] rounded-2xl px-4 py-3 border border-slate-200/80 mb-3.5">
               <!-- Top Row: Price Stack + Old Price + Discount -->
               <div class="flex items-center justify-between gap-2">
                 <div class="flex items-start gap-1">
@@ -2507,22 +2387,6 @@
                   <span
                     class="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200/80 px-1.5 py-0.5 rounded">
                     37% OFF
-                  </span>
-                </div>
-              </div>
-
-              <!-- Bottom Row: Installment Details -->
-              <div class="mt-3 pt-2.5 border-t border-slate-200/70 flex items-center justify-between text-xs">
-                <div class="flex items-center gap-1.5 text-slate-500 text-[11px]">
-                  <i data-lucide="credit-card" class="w-3.5 h-3.5 text-slate-400"></i>
-                  <span>Installment Available:</span>
-                </div>
-                <div class="flex items-center gap-1.5 text-[11px]">
-                  <span class="font-bold text-slate-800">3 x <strong
-                      class="text-emerald-700 font-extrabold">৳4,166</strong>/mo</span>
-                  <span
-                    class="text-[10px] font-extrabold text-emerald-800 bg-emerald-100/80 border border-emerald-200/80 px-1.5 py-0.2 rounded">
-                    0% Interest
                   </span>
                 </div>
               </div>
@@ -2589,9 +2453,9 @@
                   <span class="w-1.5 h-1.5 rounded-full bg-red-600 animate-pulse"></span>
                   Only 12 Seats Left in Batch 31
                 </span>
-                <span class="font-medium text-[11px] text-slate-500 flex items-center gap-1">
-                  <i data-lucide="clock" class="w-3.5 h-3.5 text-slate-400"></i>
-                  3.5 Months (42 Classes)
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200/80 font-bold text-[10.5px] shrink-0 whitespace-nowrap">
+                  <i data-lucide="monitor-smartphone" class="w-3 h-3 text-emerald-600"></i>
+                  Offline + Online
                 </span>
               </div>
 
@@ -2608,22 +2472,25 @@
               </p>
 
               <!-- Row 4: Review Rating & Course Enrollment (Clean Single Line) -->
-              <div class="flex items-center gap-2 mt-3 text-xs text-slate-500 font-medium">
-                <span class="flex items-center gap-1 text-slate-800 font-bold">
-                  <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400 text-amber-400"></i>
-                  4.8
-                  <span class="text-slate-400 font-normal text-[11px]">(890 Reviews)</span>
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-3 text-[13.5px] text-slate-600 font-medium">
+                <span class="inline-flex items-center gap-1.5 text-slate-900 font-bold">
+                  <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400 shrink-0"></i>
+                  <span>4.8</span>
+                  <span class="text-slate-500 font-normal text-[13px]">(890 Reviews)</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="users" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  2,450+ Enrolled
+                <span class="inline-flex items-center gap-1.5 text-slate-700 font-semibold text-[13px]">
+                  <i data-lucide="users" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                  <span>2,450+ Enrolled</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="layers" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  11 Frontend Projects
-                </span>
+              </div>
+
+              <!-- Row 5: Unified Deliverables Strip (Duration • Classes • Projects) -->
+              <div class="mt-3 pt-2.5 border-t border-slate-100 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13.5px] font-semibold text-slate-700">
+                <span>3.5 Months</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>42 Classes</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>11 Frontend Projects</span>
               </div>
             </div>
           </div>
@@ -2631,7 +2498,7 @@
           <!-- Bottom: Pricing Box & Action Buttons -->
           <div class="p-6 pt-0">
             <!-- Exact Pricing Box -->
-            <div class="bg-[#F8FAF9] rounded-2xl p-4 border border-slate-200/80 mb-4">
+            <div class="bg-[#F8FAF9] rounded-2xl px-4 py-3 border border-slate-200/80 mb-3.5">
               <!-- Top Row: Price Stack + Old Price + Discount -->
               <div class="flex items-center justify-between gap-2">
                 <div class="flex items-start gap-1">
@@ -2644,22 +2511,6 @@
                   <span
                     class="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200/80 px-1.5 py-0.5 rounded">
                     40% OFF
-                  </span>
-                </div>
-              </div>
-
-              <!-- Bottom Row: Installment Details -->
-              <div class="mt-3 pt-2.5 border-t border-slate-200/70 flex items-center justify-between text-xs">
-                <div class="flex items-center gap-1.5 text-slate-500 text-[11px]">
-                  <i data-lucide="credit-card" class="w-3.5 h-3.5 text-slate-400"></i>
-                  <span>Installment Available:</span>
-                </div>
-                <div class="flex items-center gap-1.5 text-[11px]">
-                  <span class="font-bold text-slate-800">3 x <strong
-                      class="text-emerald-700 font-extrabold">৳3,500</strong>/mo</span>
-                  <span
-                    class="text-[10px] font-extrabold text-emerald-800 bg-emerald-100/80 border border-emerald-200/80 px-1.5 py-0.2 rounded">
-                    0% Interest
                   </span>
                 </div>
               </div>
@@ -2727,9 +2578,9 @@
                   <span class="w-1.5 h-1.5 rounded-full bg-red-600 animate-pulse"></span>
                   Only 15 Seats Left in Batch 19
                 </span>
-                <span class="font-medium text-[11px] text-slate-500 flex items-center gap-1">
-                  <i data-lucide="clock" class="w-3.5 h-3.5 text-slate-400"></i>
-                  2.5 Months (30 Classes)
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200/80 font-bold text-[10.5px] shrink-0 whitespace-nowrap">
+                  <i data-lucide="monitor-smartphone" class="w-3 h-3 text-emerald-600"></i>
+                  Offline + Online
                 </span>
               </div>
 
@@ -2746,22 +2597,25 @@
               </p>
 
               <!-- Row 4: Review Rating & Course Enrollment (Clean Single Line) -->
-              <div class="flex items-center gap-2 mt-3 text-xs text-slate-500 font-medium">
-                <span class="flex items-center gap-1 text-slate-800 font-bold">
-                  <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400 text-amber-400"></i>
-                  4.8
-                  <span class="text-slate-400 font-normal text-[11px]">(640 Reviews)</span>
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-3 text-[13.5px] text-slate-600 font-medium">
+                <span class="inline-flex items-center gap-1.5 text-slate-900 font-bold">
+                  <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400 shrink-0"></i>
+                  <span>4.8</span>
+                  <span class="text-slate-500 font-normal text-[13px]">(640 Reviews)</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="users" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  1,750+ Enrolled
+                <span class="inline-flex items-center gap-1.5 text-slate-700 font-semibold text-[13px]">
+                  <i data-lucide="users" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                  <span>1,750+ Enrolled</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="layers" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  6 Channel Launches
-                </span>
+              </div>
+
+              <!-- Row 5: Unified Deliverables Strip (Duration • Classes • Projects) -->
+              <div class="mt-3 pt-2.5 border-t border-slate-100 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13.5px] font-semibold text-slate-700">
+                <span>2.5 Months</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>30 Classes</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>6 Channel Launches</span>
               </div>
             </div>
           </div>
@@ -2769,7 +2623,7 @@
           <!-- Bottom: Pricing Box & Action Buttons -->
           <div class="p-6 pt-0">
             <!-- Exact Pricing Box -->
-            <div class="bg-[#F8FAF9] rounded-2xl p-4 border border-slate-200/80 mb-4">
+            <div class="bg-[#F8FAF9] rounded-2xl px-4 py-3 border border-slate-200/80 mb-3.5">
               <!-- Top Row: Price Stack + Old Price + Discount -->
               <div class="flex items-center justify-between gap-2">
                 <div class="flex items-start gap-1">
@@ -2782,22 +2636,6 @@
                   <span
                     class="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200/80 px-1.5 py-0.5 rounded">
                     40% OFF
-                  </span>
-                </div>
-              </div>
-
-              <!-- Bottom Row: Installment Details -->
-              <div class="mt-3 pt-2.5 border-t border-slate-200/70 flex items-center justify-between text-xs">
-                <div class="flex items-center gap-1.5 text-slate-500 text-[11px]">
-                  <i data-lucide="credit-card" class="w-3.5 h-3.5 text-slate-400"></i>
-                  <span>Installment Available:</span>
-                </div>
-                <div class="flex items-center gap-1.5 text-[11px]">
-                  <span class="font-bold text-slate-800">2 x <strong
-                      class="text-emerald-700 font-extrabold">৳4,500</strong>/mo</span>
-                  <span
-                    class="text-[10px] font-extrabold text-emerald-800 bg-emerald-100/80 border border-emerald-200/80 px-1.5 py-0.2 rounded">
-                    0% Interest
                   </span>
                 </div>
               </div>
@@ -2865,9 +2703,9 @@
                   <span class="w-1.5 h-1.5 rounded-full bg-red-600 animate-pulse"></span>
                   Only 18 Seats Left in Batch 45
                 </span>
-                <span class="font-medium text-[11px] text-slate-500 flex items-center gap-1">
-                  <i data-lucide="clock" class="w-3.5 h-3.5 text-slate-400"></i>
-                  2.5 Months (30 Classes)
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200/80 font-bold text-[10.5px] shrink-0 whitespace-nowrap">
+                  <i data-lucide="monitor-smartphone" class="w-3 h-3 text-emerald-600"></i>
+                  Offline + Online
                 </span>
               </div>
 
@@ -2884,22 +2722,25 @@
               </p>
 
               <!-- Row 4: Review Rating & Course Enrollment (Clean Single Line) -->
-              <div class="flex items-center gap-2 mt-3 text-xs text-slate-500 font-medium">
-                <span class="flex items-center gap-1 text-slate-800 font-bold">
-                  <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400 text-amber-400"></i>
-                  4.9
-                  <span class="text-slate-400 font-normal text-[11px]">(1,650 Reviews)</span>
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-3 text-[13.5px] text-slate-600 font-medium">
+                <span class="inline-flex items-center gap-1.5 text-slate-900 font-bold">
+                  <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400 shrink-0"></i>
+                  <span>4.9</span>
+                  <span class="text-slate-500 font-normal text-[13px]">(1,650 Reviews)</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="users" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  4,800+ Enrolled
+                <span class="inline-flex items-center gap-1.5 text-slate-700 font-semibold text-[13px]">
+                  <i data-lucide="users" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                  <span>4,800+ Enrolled</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="layers" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  12 Business Worksheets
-                </span>
+              </div>
+
+              <!-- Row 5: Unified Deliverables Strip (Duration • Classes • Projects) -->
+              <div class="mt-3 pt-2.5 border-t border-slate-100 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13.5px] font-semibold text-slate-700">
+                <span>2.5 Months</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>30 Classes</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>12 Business Worksheets</span>
               </div>
             </div>
           </div>
@@ -2907,7 +2748,7 @@
           <!-- Bottom: Pricing Box & Action Buttons -->
           <div class="p-6 pt-0">
             <!-- Exact Pricing Box -->
-            <div class="bg-[#F8FAF9] rounded-2xl p-4 border border-slate-200/80 mb-4">
+            <div class="bg-[#F8FAF9] rounded-2xl px-4 py-3 border border-slate-200/80 mb-3.5">
               <!-- Top Row: Price Stack + Old Price + Discount -->
               <div class="flex items-center justify-between gap-2">
                 <div class="flex items-start gap-1">
@@ -2920,22 +2761,6 @@
                   <span
                     class="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200/80 px-1.5 py-0.5 rounded">
                     37% OFF
-                  </span>
-                </div>
-              </div>
-
-              <!-- Bottom Row: Installment Details -->
-              <div class="mt-3 pt-2.5 border-t border-slate-200/70 flex items-center justify-between text-xs">
-                <div class="flex items-center gap-1.5 text-slate-500 text-[11px]">
-                  <i data-lucide="credit-card" class="w-3.5 h-3.5 text-slate-400"></i>
-                  <span>Installment Available:</span>
-                </div>
-                <div class="flex items-center gap-1.5 text-[11px]">
-                  <span class="font-bold text-slate-800">2 x <strong
-                      class="text-emerald-700 font-extrabold">৳3,750</strong>/mo</span>
-                  <span
-                    class="text-[10px] font-extrabold text-emerald-800 bg-emerald-100/80 border border-emerald-200/80 px-1.5 py-0.2 rounded">
-                    0% Interest
                   </span>
                 </div>
               </div>
@@ -3003,9 +2828,9 @@
                   <span class="w-1.5 h-1.5 rounded-full bg-red-600 animate-pulse"></span>
                   Only 6 Seats Left in Batch 15
                 </span>
-                <span class="font-medium text-[11px] text-slate-500 flex items-center gap-1">
-                  <i data-lucide="clock" class="w-3.5 h-3.5 text-slate-400"></i>
-                  3 Months (36 Classes)
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200/80 font-bold text-[10.5px] shrink-0 whitespace-nowrap">
+                  <i data-lucide="monitor-smartphone" class="w-3 h-3 text-emerald-600"></i>
+                  Offline + Online
                 </span>
               </div>
 
@@ -3022,22 +2847,25 @@
               </p>
 
               <!-- Row 4: Review Rating & Course Enrollment (Clean Single Line) -->
-              <div class="flex items-center gap-2 mt-3 text-xs text-slate-500 font-medium">
-                <span class="flex items-center gap-1 text-slate-800 font-bold">
-                  <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400 text-amber-400"></i>
-                  4.9
-                  <span class="text-slate-400 font-normal text-[11px]">(720 Reviews)</span>
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-3 text-[13.5px] text-slate-600 font-medium">
+                <span class="inline-flex items-center gap-1.5 text-slate-900 font-bold">
+                  <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400 shrink-0"></i>
+                  <span>4.9</span>
+                  <span class="text-slate-500 font-normal text-[13px]">(720 Reviews)</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="users" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  1,800+ Enrolled
+                <span class="inline-flex items-center gap-1.5 text-slate-700 font-semibold text-[13px]">
+                  <i data-lucide="users" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                  <span>1,800+ Enrolled</span>
                 </span>
-                <span class="text-slate-300">•</span>
-                <span class="flex items-center gap-1 text-slate-600 font-semibold text-[11px]">
-                  <i data-lucide="layers" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  Govt. Standard Portfolio
-                </span>
+              </div>
+
+              <!-- Row 5: Unified Deliverables Strip (Duration • Classes • Projects) -->
+              <div class="mt-3 pt-2.5 border-t border-slate-100 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13.5px] font-semibold text-slate-700">
+                <span>3 Months</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>36 Classes</span>
+                <span class="text-slate-300 font-normal" aria-hidden="true">|</span>
+                <span>Govt. Standard Portfolio</span>
               </div>
             </div>
           </div>
@@ -3045,7 +2873,7 @@
           <!-- Bottom: Pricing Box & Action Buttons -->
           <div class="p-6 pt-0">
             <!-- Exact Pricing Box -->
-            <div class="bg-[#F8FAF9] rounded-2xl p-4 border border-slate-200/80 mb-4">
+            <div class="bg-[#F8FAF9] rounded-2xl px-4 py-3 border border-slate-200/80 mb-3.5">
               <!-- Top Row: Price Stack + Old Price + Discount -->
               <div class="flex items-center justify-between gap-2">
                 <div class="flex items-start gap-1">
@@ -3058,22 +2886,6 @@
                   <span
                     class="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200/80 px-1.5 py-0.5 rounded">
                     37% OFF
-                  </span>
-                </div>
-              </div>
-
-              <!-- Bottom Row: Installment Details -->
-              <div class="mt-3 pt-2.5 border-t border-slate-200/70 flex items-center justify-between text-xs">
-                <div class="flex items-center gap-1.5 text-slate-500 text-[11px]">
-                  <i data-lucide="credit-card" class="w-3.5 h-3.5 text-slate-400"></i>
-                  <span>Installment Available:</span>
-                </div>
-                <div class="flex items-center gap-1.5 text-[11px]">
-                  <span class="font-bold text-slate-800">3 x <strong
-                      class="text-emerald-700 font-extrabold">৳4,166</strong>/mo</span>
-                  <span
-                    class="text-[10px] font-extrabold text-emerald-800 bg-emerald-100/80 border border-emerald-200/80 px-1.5 py-0.2 rounded">
-                    0% Interest
                   </span>
                 </div>
               </div>
@@ -3225,7 +3037,7 @@
           <h4 class="text-sm font-bold text-white uppercase tracking-wider">Institution</h4>
           <ul class="space-y-2 text-xs">
             <li><a href="#district-section" class="hover:text-brand-emerald transition">64 District Campuses</a></li>
-            <li><a href="#mentors-section" class="hover:text-brand-emerald transition">Faculty &amp; Trainers</a></li>
+            <li><a href="trainers.html" class="hover:text-brand-emerald transition">Faculty &amp; Trainers</a></li>
             <li><a href="#success-section" class="hover:text-brand-emerald transition">Success Stories (450+)</a></li>
             <li><a href="#seminar-section" class="hover:text-brand-emerald transition">Free Live Seminars</a></li>
             <li><a href="#blog-section" class="hover:text-brand-emerald transition">Research &amp; News</a></li>
