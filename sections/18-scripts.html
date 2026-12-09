@@ -167,7 +167,6 @@
         oldPrice: "৳ 22,000",
         newPrice: "৳ 14,000",
         discount: "36% Scholarship Applied",
-        installment: "0% EMI: 3x ৳4,666/mo Available",
         enrollTrack: "Full-Stack Web Development"
       },
       graphics: {
@@ -178,7 +177,6 @@
         oldPrice: "৳ 18,000",
         newPrice: "৳ 12,000",
         discount: "33% Scholarship Applied",
-        installment: "0% EMI: 3x ৳4,000/mo Available",
         enrollTrack: "Graphic Design & UI/UX"
       },
       marketing: {
@@ -189,7 +187,6 @@
         oldPrice: "৳ 18,000",
         newPrice: "৳ 11,000",
         discount: "39% Scholarship Applied",
-        installment: "0% EMI: 2x ৳5,500/mo Available",
         enrollTrack: "Digital Marketing & AI"
       },
       cyber: {
@@ -200,7 +197,6 @@
         oldPrice: "৳ 22,000",
         newPrice: "৳ 14,000",
         discount: "36% Scholarship Applied",
-        installment: "0% EMI: 3x ৳4,666/mo Available",
         enrollTrack: "Cyber Security & Networking"
       },
       cbta: {
@@ -211,7 +207,6 @@
         oldPrice: "৳ 15,000",
         newPrice: "৳ 8,500",
         discount: "43% Scholarship Applied",
-        installment: "0% EMI: 2x ৳4,250/mo Available",
         enrollTrack: "Competency-Based Training (NSDA)"
       },
       institute: {
@@ -222,7 +217,6 @@
         oldPrice: "৳ 20,000",
         newPrice: "৳ 12,500",
         discount: "37% Scholarship Applied",
-        installment: "0% EMI: 2x ৳6,250/mo Available",
         enrollTrack: "Institute Programs & AI"
       }
     };
@@ -285,7 +279,6 @@
       const oldPriceEl = document.getElementById('result-old-price');
       const newPriceEl = document.getElementById('result-new-price');
       const discountEl = document.getElementById('result-discount-badge');
-      const installmentEl = document.getElementById('result-installment-text');
       const enrollBtn = document.getElementById('result-enroll-btn');
 
       if (titleEl) titleEl.textContent = course.title;
@@ -295,7 +288,6 @@
       if (oldPriceEl) oldPriceEl.textContent = course.oldPrice;
       if (newPriceEl) newPriceEl.textContent = course.newPrice;
       if (discountEl) discountEl.textContent = course.discount;
-      if (installmentEl) installmentEl.textContent = course.installment;
 
       if (enrollBtn) {
         enrollBtn.onclick = function () {

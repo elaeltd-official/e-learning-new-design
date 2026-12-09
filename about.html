@@ -71,6 +71,9 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap"
     rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800;900&text=%E0%A7%A6%E0%A7%A7%E0%A7%A8%E0%A7%A9%E0%A7%AA%E0%A7%AB%E0%A7%AC%E0%A7%AD%E0%A7%AE%E0%A7%AF&display=swap"
+    rel="stylesheet">
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -91,8 +94,8 @@
             }
           },
           fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'Inter', '"Hind Siliguri"', 'sans-serif'],
-            bengali: ['"Hind Siliguri"', 'sans-serif']
+            sans: ['"Plus Jakarta Sans"', 'Inter', '"Noto Sans Bengali"', '"Hind Siliguri"', 'sans-serif'],
+            bengali: ['"Noto Sans Bengali"', '"Hind Siliguri"', 'sans-serif']
           }
         }
       }
@@ -177,6 +180,7 @@
     .no-scrollbar::-webkit-scrollbar {
       display: none;
     }
+
     .no-scrollbar {
       -ms-overflow-style: none;
       scrollbar-width: none;
@@ -715,14 +719,6 @@
       </div>
 
       <div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <!-- Breadcrumb -->
-        <nav class="flex items-center justify-center gap-2 text-xs font-bold text-slate-600 mb-5"
-          aria-label="Breadcrumb">
-          <a href="index.html" class="hover:text-brand-forest transition">Home</a>
-          <span class="text-slate-400">/</span>
-          <span class="text-brand-forest">About e-Learning &amp; Earning Ltd.</span>
-        </nav>
-
         <div class="text-center max-w-3xl mx-auto">
           <h1 class="text-3xl sm:text-5xl lg:text-[54px] font-black text-slate-950 tracking-tight leading-[1.16]">
             Empowering Bangladesh's Youth Through <span
@@ -812,17 +808,20 @@
     <section id="leadership" class="py-14 sm:py-20 bg-white border-b border-slate-200/80 overflow-x-clip">
       <div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-2xl mx-auto mb-10">
-          <span class="text-xs font-extrabold uppercase tracking-widest text-brand-emerald">Institutional Leadership</span>
+          <span class="text-xs font-extrabold uppercase tracking-widest text-brand-emerald">Institutional
+            Leadership</span>
           <h2 class="text-2xl sm:text-4xl font-black text-slate-900 tracking-tight mt-1">
             Messages from Our Executive Board
           </h2>
           <p class="text-sm sm:text-base text-slate-600 mt-2">
-            Guided by experienced leaders committed to national digital transformation, quality assurance, and youth employment.
+            Guided by experienced leaders committed to national digital transformation, quality assurance, and youth
+            employment.
           </p>
         </div>
 
         <!-- Horizontal Snap Slider Track -->
-        <div id="leadership-slider" class="flex overflow-x-auto snap-x snap-mandatory scroll-smooth no-scrollbar gap-6 pb-2">
+        <div id="leadership-slider"
+          class="flex overflow-x-auto snap-x snap-mandatory scroll-smooth no-scrollbar gap-6 pb-2">
 
           <article
             class="leader-slide w-full shrink-0 snap-center rounded-3xl bg-white border border-slate-200/90 shadow-xs transition-all duration-300 overflow-hidden">
@@ -845,10 +844,12 @@
                 <div>
                   <div class="flex items-center gap-2 text-brand-emerald mb-2">
                     <i data-lucide="quote" class="w-5 h-5"></i>
-                    <span class="text-xs font-extrabold uppercase tracking-widest">Message from the Managing Director</span>
+                    <span class="text-xs font-extrabold uppercase tracking-widest">Message from the Managing
+                      Director</span>
                   </div>
                   <h3 class="text-2xl sm:text-[26px] font-black text-slate-900 tracking-tight">Masud Alam</h3>
-                  <p class="text-sm font-bold text-brand-forest mt-0.5">Managing Director, e-Learning &amp; Earning Ltd.</p>
+                  <p class="text-sm font-bold text-brand-forest mt-0.5">Managing Director, e-Learning &amp; Earning Ltd.
+                  </p>
                   <div class="mt-5 space-y-3.5">
                     <p class="text-sm sm:text-[15px] text-slate-600 leading-relaxed">At e‑Learning &amp; Earning Ltd.,
                       our mission is to empower the youth of Bangladesh with practical, future‑ready ICT skills that
@@ -868,7 +869,7 @@
                 </div>
                 <div
                   class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500 font-semibold">
-                  <span>e-Learning &amp; Earning Ltd. Leadership</span>
+                  <span>e-Learning &amp; Earning Ltd.</span>
                   <span class="text-brand-forest font-bold">Dhaka Headquarters</span>
                 </div>
               </div>
@@ -899,7 +900,8 @@
                     <span class="text-xs font-extrabold uppercase tracking-widest">Message from the CEO</span>
                   </div>
                   <h3 class="text-2xl sm:text-[26px] font-black text-slate-900 tracking-tight">Asikur Rahman</h3>
-                  <p class="text-sm font-bold text-brand-forest mt-0.5">Chief Executive Officer, e-Learning &amp; Earning Ltd.</p>
+                  <p class="text-sm font-bold text-brand-forest mt-0.5">Chief Executive Officer, e-Learning &amp;
+                    Earning Ltd.</p>
                   <div class="mt-5 space-y-3.5">
                     <p class="text-sm sm:text-[15px] text-slate-600 leading-relaxed">Our vision is to create a future
                       where every learner in Bangladesh has access to practical, world‑class ICT education. From the
@@ -916,7 +918,7 @@
                 </div>
                 <div
                   class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500 font-semibold">
-                  <span>e-Learning &amp; Earning Ltd. Leadership</span>
+                  <span>e-Learning &amp; Earning Ltd.</span>
                   <span class="text-brand-forest font-bold">Dhaka Headquarters</span>
                 </div>
               </div>
@@ -944,10 +946,13 @@
                 <div>
                   <div class="flex items-center gap-2 text-brand-emerald mb-2">
                     <i data-lucide="quote" class="w-5 h-5"></i>
-                    <span class="text-xs font-extrabold uppercase tracking-widest">Message from the Executive Director</span>
+                    <span class="text-xs font-extrabold uppercase tracking-widest">Message from the Executive
+                      Director</span>
                   </div>
-                  <h3 class="text-2xl sm:text-[26px] font-black text-slate-900 tracking-tight">Colonel Gazi Md. Ahsanuzzaman</h3>
-                  <p class="text-sm font-bold text-brand-forest mt-0.5">Executive Director, e-Learning &amp; Earning Ltd.</p>
+                  <h3 class="text-2xl sm:text-[26px] font-black text-slate-900 tracking-tight">Colonel Gazi Md.
+                    Ahsanuzzaman</h3>
+                  <p class="text-sm font-bold text-brand-forest mt-0.5">Executive Director, e-Learning &amp; Earning
+                    Ltd.</p>
                   <div class="mt-5 space-y-3.5">
                     <p class="text-sm sm:text-[15px] text-slate-600 leading-relaxed">At e‑Learning &amp; Earning Ltd.,
                       we see education not just as training, but as transformation. Our journey has been defined by
@@ -964,7 +969,7 @@
                 </div>
                 <div
                   class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500 font-semibold">
-                  <span>e-Learning &amp; Earning Ltd. Leadership</span>
+                  <span>e-Learning &amp; Earning Ltd.</span>
                   <span class="text-brand-forest font-bold">Dhaka Headquarters</span>
                 </div>
               </div>
@@ -1069,15 +1074,14 @@
             </h2>
             <p class="text-[15px] sm:text-base text-slate-600 leading-relaxed">
               e-Learning &amp; Earning Ltd. was founded with a singular conviction: world-class IT and freelancing
-              education should never be restricted to Dhaka alone. Today, we operate <strong class="text-slate-900">66
-                physical computer labs across all 64 districts</strong> alongside interactive live online tracks, giving
+              education should never be restricted to Dhaka alone. Today, we operate 66
+              physical computer labs across all 64 districts alongside interactive live online tracks, giving
               students everywhere equal access to modern hardware, fiber connectivity, and practicing industry mentors.
             </p>
             <p class="text-[15px] sm:text-base text-slate-600 leading-relaxed">
-              In strategic collaboration with the <strong class="text-slate-900">Ministry of Youth &amp;
-                Sports</strong>, <strong class="text-slate-900">Department of Youth Development (DYD)</strong>, <strong
-                class="text-slate-900">ICT Division</strong>, <strong class="text-slate-900">NSDA</strong>, and <strong
-                class="text-slate-900">Bangladesh Army</strong>, we have trained over 100,000 learners in Software
+              In strategic collaboration with the Ministry of Youth &amp;
+              Sports, Department of Youth Development (DYD), ICT Division, NSDA, and Bangladesh Army, we have trained
+              over 100,000 learners in Software
               Development, AI Automation, Digital Marketing, UI/UX Design, Cybersecurity, and Networking — turning
               ambition into verifiable remittance and global employment.
             </p>
